@@ -27,6 +27,8 @@
  },
  "php-news": {
   "seen": [
+   "https://www.php.net/archive/2026.php#2026-11-26-1",
+   "https://www.php.net/archive/2026.php#2026-11-25-1",
    "https://www.php.net/archive/2026.php#2026-11-20-1",
    "https://www.php.net/archive/2026.php#2026-11-19-5",
    "https://www.php.net/archive/2026.php#2026-11-19-4",
@@ -87,8 +89,6 @@
    "https://www.php.net/archive/2026.php#2026-05-07-1",
    "https://www.php.net/archive/2026.php#2026-05-04-1",
    "https://www.php.net/archive/2026.php#2026-04-09-2",
-   "https://www.php.net/archive/2026.php#2026-11-26-1",
-   "https://www.php.net/archive/2026.php#2026-11-25-1",
    "https://www.php.net/archive/2026.php#2026-04-09-1",
    "https://www.php.net/archive/2026.php#2026-03-12-2",
    "https://www.php.net/archive/2026.php#2026-03-12-1",
@@ -104,15 +104,15 @@
   ],
   "recent": [
    {
-    "title": "PHP Conference Kansai 2026 (JAPAN)",
-    "link": "https://www.php.net/conferences/index.php#2026-11-20-1",
-    "date": "20 Nov 2026"
+    "title": "phpday 2027 - Call for Papers",
+    "link": "https://www.php.net/conferences/index.php?view=cfps#2026-11-26-1",
+    "date": "26 Nov 2026"
    }
   ],
   "latest": {
-   "title": "PHP Conference Kansai 2026 (JAPAN)",
-   "link": "https://www.php.net/conferences/index.php#2026-11-20-1",
-   "date": "20 Nov 2026"
+   "title": "phpday 2027 - Call for Papers",
+   "link": "https://www.php.net/conferences/index.php?view=cfps#2026-11-26-1",
+   "date": "26 Nov 2026"
   },
   "fails": 0
  },
@@ -473,28 +473,34 @@
  },
  "aws-whats-new": {
   "seen": [
+   "743953f5cef9e36c0b82ed4870692a9fdfd49efc",
    "0d111d63f43a91e29959b59563c566933686b97c",
    "f1163dd2ad9ca8c322bcc1246a41576907febcfb",
    "a029d5c0d5218e3c90e5596d33816629f88f36c0",
+   "3b2dfae84e7819ca32e0cf423461e790c5479f9d",
+   "8e046605585136550577e3d93dce961103b94150",
    "57d19caf5f01c5d55c8d4e916f5a8e10bb63b160",
-   "c1da27aa50cbff208e088dc9a6ceb808d32b3e95",
    "dc2f3a1183e122265696062d9530a4613e8e4a82",
    "ff32c5d8d9cbdeb2ca440285d3e45a00004a015d",
    "68a5a98c05a0581b7303ab3ffdefceefcc024161",
-   "5fa7304803fbf69be058d810900aefb981fb3f41",
-   "6db8d0d2153e47ff46dd07a5466a44fd26c616c6",
    "66fa79ab3a2eda85b36fa81fc5f6f6c780888472",
+   "5fa7304803fbf69be058d810900aefb981fb3f41",
    "bdf9286e5f7652b766de2d58249749de5ac68cf9",
+   "6db8d0d2153e47ff46dd07a5466a44fd26c616c6",
    "d400cb9ef884dc9c9a1c0b7e073ba29bb37f0099",
-   "46e1717fe00cb76c5a4657f3913a931c7906c756",
    "fb45cf476813771bd99aaf14c4e849950ad2f6c3",
+   "46e1717fe00cb76c5a4657f3913a931c7906c756",
    "50bc2247c97e37a4a3216ce25474445c626d0f6f",
    "095e966a6366b3eeba0660c885d142686ae431bd",
    "6d8a9fea5a424168239314953b46a2326ea6b9b5",
+   "c75483b669b3d9452cec50972cac5072184d93f3",
+   "b705c72d9721c5fc38782ae09a1886c05fad4f6c",
    "d875955581ccf5ead6f2c06c60f79133bed0464a",
    "441c541bddbd866147bb0258b459863ef860a297",
    "6ce591c256ebb4b99b439eccf229dd7984a29d2e",
+   "bbf90530db20f48dd012173061b75f76b1c9ffc7",
    "647d7df44ca53ba5d73f1722f943f64eddd3ea06",
+   "a950a772af1cd368d95757547e643fee4632263a",
    "f82b6a73d7963aa2dcc57fa4665f9f895fa9fe01",
    "ad888ce29bb4e1de4cc3b13aa35875711a943d3f",
    "3ddf3191777c0543ebaa706c71a5da44bfb6a5c1",
@@ -527,6 +533,7 @@
    "716919cf5c6de019c7a1af326e40a7f57890ce81",
    "aaa7db14a954ddf9213b6a82bfc4017099fef3f3",
    "eb2d6d8ec8640fc023d9b4e40e2b09e2c984facb",
+   "c1da27aa50cbff208e088dc9a6ceb808d32b3e95",
    "115deab71d8dd377725ba6c832970a8c8e516663",
    "aa2d3c5393a359c75385eb93f466177017cbe9c7",
    "4776b278cf3413b5ff56c184b7a13095cffd901a",
@@ -765,16 +772,14 @@
    "02c4b0f3d7760a614205e08049ad911640f1e97e",
    "10ed1900b12f46289e7f4b8e041221dbd8e3d743",
    "9c4b61d3e80a1ec945c96f969a705e3daf9fee21",
-   "0f0ddec92791f095a33dd34d5d7f8e9fdab5104c",
-   "a844d6e8feb78be28266fd051c461e111593145e",
-   "8aa1b903ca7a798169ce5bbb52f9df7cda4fc1f1",
-   "bf807b647999e23f4e6b0e6393414f30eab79adb",
-   "8bc36fad49393a8146e3a7910694db10c12619ba",
-   "ebb8b452e844f26898a6a3040900673bad67c9e7",
-   "523e763c24ced7bde8f1cab4eddb1eb45ba8f761",
-   "c7e628225658ce647a7042ac0041ba065edf9e27"
+   "0f0ddec92791f095a33dd34d5d7f8e9fdab5104c"
   ],
   "recent": [
+   {
+    "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
+    "date": "29 Nov 2026"
+   },
    {
     "title": "AWS Certificate Manager announces Essentials and Pro plans",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/",
@@ -791,13 +796,18 @@
     "date": "29 Nov 2026"
    },
    {
-    "title": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/",
+    "title": "Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/",
     "date": "29 Nov 2026"
    },
    {
-    "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-for-analytics-and-storage",
+    "title": "Amazon S3 Files now supports mounting from agents outside your VPC",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/",
+    "date": "29 Nov 2026"
+   },
+   {
+    "title": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/",
     "date": "29 Nov 2026"
    },
    {
@@ -814,26 +824,16 @@
     "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/",
     "date": "29 Nov 2026"
-   },
-   {
-    "title": "Amazon S3 Storage Lens now supports metrics for S3 Tables",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-storage-lens-supports-s3-tables-metrics/",
-    "date": "29 Nov 2026"
-   },
-   {
-    "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/",
-    "date": "29 Nov 2026"
    }
   ],
   "latest": {
-   "title": "AWS Certificate Manager announces Essentials and Pro plans",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/",
+   "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
    "date": "29 Nov 2026"
   },
   "fails": 0,
   "pending": [],
-  "digest_date": "29 Nov 2026"
+  "digest_date": "30 Nov 2026"
  },
  "apple-dev-releases": {
   "seen": [
