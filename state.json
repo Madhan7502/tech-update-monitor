@@ -473,34 +473,59 @@
  },
  "aws-whats-new": {
   "seen": [
+   "ecabf4b5744a5c1f90a0b89456522780ad24c0de",
+   "fb43089c537d5295da01b827a3c9e690f4fe2dbe",
+   "06a0c96c5ea2fa496bb0a14dfaf05f12acef779e",
+   "3f72feed1c7e79a141773a0ca8b8b680bd516498",
    "743953f5cef9e36c0b82ed4870692a9fdfd49efc",
    "0d111d63f43a91e29959b59563c566933686b97c",
-   "f1163dd2ad9ca8c322bcc1246a41576907febcfb",
    "a029d5c0d5218e3c90e5596d33816629f88f36c0",
+   "f1163dd2ad9ca8c322bcc1246a41576907febcfb",
    "3b2dfae84e7819ca32e0cf423461e790c5479f9d",
    "8e046605585136550577e3d93dce961103b94150",
+   "c897da73fae4450e863eece08c6c19f44604ce4a",
    "57d19caf5f01c5d55c8d4e916f5a8e10bb63b160",
    "dc2f3a1183e122265696062d9530a4613e8e4a82",
    "ff32c5d8d9cbdeb2ca440285d3e45a00004a015d",
+   "a6f3802d2fae52aa33b6f94b5c789aa48eed36a6",
+   "a8561a6711c1cd04f7472dc72db326338369daad",
+   "cfed43f4a5379759e8a9a32ae32cd06f60f7a11a",
+   "3ae4a543a7497e2e1ec41aa560ff6e8be8849b74",
    "68a5a98c05a0581b7303ab3ffdefceefcc024161",
+   "24ef2df281f222140d4a8b20c7a57d44f774bc34",
    "66fa79ab3a2eda85b36fa81fc5f6f6c780888472",
-   "5fa7304803fbf69be058d810900aefb981fb3f41",
-   "bdf9286e5f7652b766de2d58249749de5ac68cf9",
    "6db8d0d2153e47ff46dd07a5466a44fd26c616c6",
+   "bdf9286e5f7652b766de2d58249749de5ac68cf9",
+   "5fa7304803fbf69be058d810900aefb981fb3f41",
+   "2c8323d998f5691bd9c8af99ab2f6a1095aba17b",
+   "f8c7df1c53e262a26b2a0895cf3f6e6afe757bee",
+   "129765b7a790b608f44e2d12336bc6a6e0f8dd8d",
+   "fd9c908fa82524dcba8eda5c30e30fb94e40b7bd",
+   "992eb4a3bea56469eca8eb16f6a6f1ce39dda70e",
    "d400cb9ef884dc9c9a1c0b7e073ba29bb37f0099",
    "fb45cf476813771bd99aaf14c4e849950ad2f6c3",
+   "8c5aaf9a05ca938b0a8287d0295017ddd15cf10c",
    "46e1717fe00cb76c5a4657f3913a931c7906c756",
    "50bc2247c97e37a4a3216ce25474445c626d0f6f",
    "095e966a6366b3eeba0660c885d142686ae431bd",
    "6d8a9fea5a424168239314953b46a2326ea6b9b5",
    "c75483b669b3d9452cec50972cac5072184d93f3",
-   "b705c72d9721c5fc38782ae09a1886c05fad4f6c",
    "d875955581ccf5ead6f2c06c60f79133bed0464a",
+   "b705c72d9721c5fc38782ae09a1886c05fad4f6c",
+   "e36ab93f7760abc0b3c56f94fbdcad03c0f89f70",
+   "6127e74446ca575d4d63b44ffb33292232c41cfd",
+   "c4aa24651f7a2372e75955879ddc722399b9e6be",
+   "576e65e2bd914c374f8695156ef411a14be88b6e",
+   "38000f92cbdbe24ca831b3099c7e153960dc23cd",
+   "d78f7e848f3d6cc51e6d06cf837d70ebbece5a07",
+   "dfeaef37b9bc071123f8ef0a11f1695814fba6f3",
+   "5a2ad7dc20e4b4d298b97877b318a7bab8621249",
    "441c541bddbd866147bb0258b459863ef860a297",
    "6ce591c256ebb4b99b439eccf229dd7984a29d2e",
-   "bbf90530db20f48dd012173061b75f76b1c9ffc7",
    "647d7df44ca53ba5d73f1722f943f64eddd3ea06",
+   "bbf90530db20f48dd012173061b75f76b1c9ffc7",
    "a950a772af1cd368d95757547e643fee4632263a",
+   "04e555953405083feb2836bb5744932cf4010ab4",
    "f82b6a73d7963aa2dcc57fa4665f9f895fa9fe01",
    "ad888ce29bb4e1de4cc3b13aa35875711a943d3f",
    "3ddf3191777c0543ebaa706c71a5da44bfb6a5c1",
@@ -747,34 +772,29 @@
    "3058da9264ccfc1996482b9e5943a21115172fdb",
    "9c85e14af0fc5cd101a7cae2599f17185e3de708",
    "e06ee3bfd27af410260e9993136b38c2c7cc2d80",
-   "6d93802cee82980ee97e5ed1fd0cccfe62831c57",
-   "89ce060b87899ad75599ebc53b84756342c78966",
-   "60f9ee66e6264de9426ec7f90720ddc308ae9828",
-   "b592aa3ca52f5a6095742b2961d342b77766b8bc",
-   "2fd03c8a49a69bf155ae3e81c52201e6e2549c08",
-   "2b1b86cf51136abd60abec9e4e53bd0a7cec1ec6",
-   "4099f5310e7a5ead7ecaab53635ccceceb8e01bd",
-   "4816cab1177d1626b6bf0c611df71cdd607834f1",
-   "7965338fd39b7f41f872cc127c80eeaf1bbf3973",
-   "4676d8ce01693aab85a77cdd8ca0c92a115fff8e",
-   "e574e68611c1298671e34d0391fedbf58f930584",
-   "c364dbc74871edd6bcd7c24e90948489be5a7f19",
-   "0fd5641650668df6dad512d7fdc082dc59b48fe0",
-   "a428c88e38b6d07a9e56485f614b72f7c7dd785d",
-   "7076abb8a48f687d18be4f96b678486b4d33340c",
-   "040eb57268976d2f70c567ed42370207c4f61df8",
-   "5e3e9d594324dbf3b1ded8f532b0ca4ad124a141",
-   "219b324141c75d68b150bcd97ee60002d2aaff33",
-   "70f77ff31521866a8d49308c7e1fbed595c9e6e6",
-   "5a8135356af8cfb6402661eaca567aa7638ca0cb",
-   "9404c7c1c3337a96ca8c8e953d8b33fc0c496a5a",
-   "d31c84b56987ea1ac529f4ff8c21d7cd2caaec95",
-   "02c4b0f3d7760a614205e08049ad911640f1e97e",
-   "10ed1900b12f46289e7f4b8e041221dbd8e3d743",
-   "9c4b61d3e80a1ec945c96f969a705e3daf9fee21",
-   "0f0ddec92791f095a33dd34d5d7f8e9fdab5104c"
+   "6d93802cee82980ee97e5ed1fd0cccfe62831c57"
   ],
   "recent": [
+   {
+    "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+    "date": "30 Nov 2026"
+   },
+   {
+    "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
+    "date": "30 Nov 2026"
+   },
+   {
+    "title": "New features for AWS Quick include Kiro integration and a shared license",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
+    "date": "30 Nov 2026"
+   },
+   {
+    "title": "Find, buy, and pull premium container content on Amazon ECR Public",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
+    "date": "29 Nov 2026"
+   },
    {
     "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
@@ -786,13 +806,13 @@
     "date": "29 Nov 2026"
    },
    {
-    "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+    "title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/",
     "date": "29 Nov 2026"
    },
    {
-    "title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/",
+    "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
     "date": "29 Nov 2026"
    },
    {
@@ -804,35 +824,141 @@
     "title": "Amazon S3 Files now supports mounting from agents outside your VPC",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/",
     "date": "29 Nov 2026"
-   },
-   {
-    "title": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/",
-    "date": "29 Nov 2026"
-   },
-   {
-    "title": "AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/",
-    "date": "29 Nov 2026"
-   },
-   {
-    "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
-    "date": "29 Nov 2026"
-   },
-   {
-    "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/",
-    "date": "29 Nov 2026"
    }
   ],
   "latest": {
-   "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
-   "date": "29 Nov 2026"
+   "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+   "date": "30 Nov 2026"
   },
   "fails": 0,
-  "pending": [],
+  "pending": [
+   {
+    "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+    "summary": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK pr…"
+   },
+   {
+    "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
+    "summary": "Today, AWS announces that AWS Quick now proactively assists with the changes that affect your work, catching what matters and doing the follow-up the way you would without needing a prompt. Quick already answers your que…"
+   },
+   {
+    "title": "New features for AWS Quick include Kiro integration and a shared license",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
+    "summary": "Today, AWS launches a deeper integration between AWS Quick and Kiro, making it easier for every user to do their best work with the right tool for each task. Kiro is the agentic engineering system for developers who care…"
+   },
+   {
+    "title": "Find, buy, and pull premium container content on Amazon ECR Public",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
+    "summary": "Amazon Elastic Container Registry (Amazon ECR) Public now supports premium content, so customers can find, buy, and pull paid container images in the same registry they already use. Software publishers sell these images …"
+   },
+   {
+    "title": "Amazon SageMaker AI announces SageMaker AI optimizer, an agent-guided experience to evaluate, improve, and monitor models",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/",
+    "summary": "Amazon SageMaker AI now offers SageMaker AI optimizer, an agent-guided experience that helps ML engineers and data scientists find or build a model that meets your quality, latency, and cost criteria. It also keeps that …"
+   },
+   {
+    "title": "Amazon Connect Customer now attributes evaluation scores to specific self-service AI agents",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-attributes-evaluation-scores-self-service-ai-agents/",
+    "summary": "Amazon Connect Customer can now separately evaluate each AI agent that worked on a contact, providing managers with insight on which agents perform well and which need improvement. Managers can set up automated evaluatio…"
+   },
+   {
+    "title": "AWS publishes an open-source Terraform provider for agentic CX designer",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider/",
+    "summary": "AWS has published an open-source Terraform provider for agentic CX designer in Amazon Connect Customer. A Terraform provider connects Terraform to a service, allowing you to define and manage agentic CX designer resource…"
+   },
+   {
+    "title": "AWS Quick for legal teams (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-legal-preview/",
+    "summary": "Announcing legal capabilities for AWS Quick, available through specialized plugins that brings legal work into one governed workspace. Legal professionals have long coordinated across disconnected systems, re-establishin…"
+   },
+   {
+    "title": "AWS Quick now includes Quick Docs (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/",
+    "summary": "AWS Quick now offers Quick Docs in preview, AI-native documents where your team and agents work from first draft to final version in one place. Most work starts with one person and finishes with many, but drafts often lo…"
+   },
+   {
+    "title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/",
+    "summary": "Amazon Bedrock Guardrails now offers stateful guardrails in gated preview for multi-turn chat assistants and AI agents. Stateful guardrails evaluate each request with the application’s system prompt and the relevant sess…"
+   },
+   {
+    "title": "Simplified external tool integration for AgentCore harness is now available in preview",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/",
+    "summary": "Amazon Bedrock AgentCore now provides a simplified console experience for connecting AgentCore harness agents to external tools in preview. Previously, developers needed to manage complex gateway constructions directly i…"
+   },
+   {
+    "title": "AgentCore payments introduces agentic commerce capabilities, with Stripe, Paypal and Amazon Pay",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
+    "summary": "Today, AWS introduces AgentCore payments for agentic e-commerce purchases as part of Amazon Bedrock AgentCore. Shopping agents on merchants' websites and apps already help buyers find products, but when it's time to pay,…"
+   },
+   {
+    "title": "Amazon Connect Customer helps agents resolve cases faster with AI-powered case assistance",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-ai-case-assistance/",
+    "summary": "Amazon Connect Customer launches AI-powered case assistance that helps agents resolve cases faster, with less time spent piecing together case history or re-entering details. The agent workspace recommends the next best …"
+   },
+   {
+    "title": "Announcing Amazon EC2 M9i instances (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-m9i-instances-preview/",
+    "summary": "Starting today, new general purpose Amazon Elastic Compute Cloud (Amazon EC2) M9i instances, powered by Intel Next-Gen Xeon processors (codenamed Diamond Rapids), are available in preview. These instances deliver up to 4…"
+   },
+   {
+    "title": "Amazon Bedrock AgentCore Runtime adds x86 support",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support/",
+    "summary": "Today, Amazon Bedrock AgentCore Runtime v2 supports agents built for x86 (x86_64). Until now, agents on Runtime had to run on ARM64, so teams whose agents depend on x86-native code (such as compiled libraries, vendor bin…"
+   },
+   {
+    "title": "Announcing new Amazon EC2 compute optimized C9a instances (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-c9a-instances-preview/",
+    "summary": "Starting today, new compute optimized Amazon Elastic Compute Cloud (Amazon EC2) C9a instances, powered by sixth generation AMD EPYC processors, are available in preview. These instances deliver up to 20% higher compute p…"
+   },
+   {
+    "title": "Amazon Connect Customer Profiles announces predictive insights with new intent signals",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-predictive-intent-signals/",
+    "summary": "Today, Amazon Connect Customer Profiles is announcing the general availability of AI-powered predictive insights capabilities that anticipate what customers need before they ask, designed to help human and AI agents to r…"
+   },
+   {
+    "title": "AWS expands system tables to 20 AWS services and adds analytics visualizations",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-expands-system-tables-20-services/",
+    "summary": "AWS now publishes metadata from 20 AWS services as more than 100 system tables that you can query as open Apache Iceberg tables. The tables include data from storage, database, streaming, analytics, and machine learning …"
+   },
+   {
+    "title": "Amazon SageMaker Unified Studio introduces system tables for domain resources and user profiles",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables/",
+    "summary": "Amazon SageMaker Unified Studio now offers system tables with daily snapshots of the projects, user profiles, and resources in each of your SageMaker Unified Studio domains, stored as Apache Iceberg tables in Amazon S3 T…"
+   },
+   {
+    "title": "Amazon Connect Customer now offers an AI-driven experience in the agent workspace",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-ai-agent-workspace/",
+    "summary": "Amazon Connect Customer now provides an AI-driven experience in the agent workspace, where AI agents organize what your contact center agents see around each customer problem as the conversation unfolds. Contact center a…"
+   },
+   {
+    "title": "Amazon Connect Customer now supports embedding step-by-step guides on your website",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-embed-guides-website/",
+    "summary": "Amazon Connect Customer now lets you embed step-by-step guides in pages on your website, giving your customers a full-page experience for workflows such as claims submissions and loan applications. Step-by-step guides wa…"
+   },
+   {
+    "title": "Amazon Connect Customer now enables you to validate experiences with simulated end-customers",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-simulate-synthetic-customers/",
+    "summary": "Amazon Connect Customer now enables you to test and validate agentic voice and chat experiences with an AI agent that simulates an end customer. You can now define a persona that describes the end customer's communicatio…"
+   },
+   {
+    "title": "Amazon Connect Customer agent workspace now supports real-time data integration",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-realtime-data-integration/",
+    "summary": "Amazon Connect Customer agent workspace now offers real-time data integration, enabling agents to access and update customer information directly within the workspace without switching between applications. This new capa…"
+   },
+   {
+    "title": "Chatting with your data in Amazon Connect Customer is now generally available",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-chat-with-data-ga/",
+    "summary": "Amazon Connect Customer's ability to let managers chat with their data in plain language is now generally available. Managers can go beyond more than 150 metrics across self-service, agent, and queue performance. They ca…"
+   },
+   {
+    "title": "AWS Quick now includes specialized plugins, agents, skills, and connectors for industry verticals (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview/",
+    "summary": "AWS Quick now offers a growing catalog of industry-specific plugins, agents, skills, and connectors in preview across life sciences, telecommunications, oil & gas, power & utilities, financial services, automotive, and l…"
+   }
+  ],
   "digest_date": "30 Nov 2026"
  },
  "apple-dev-releases": {
