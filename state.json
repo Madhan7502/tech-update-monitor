@@ -197,6 +197,8 @@
  },
  "node-releases": {
   "seen": [
+   "/blog/release/v24.23.0?1796080114608",
+   "/blog/release/v26.14.0?1796080098588",
    "/blog/release/v27.0.0-alpha.0.2.0?1795689016201",
    "/blog/release/v27.0.0-alpha.0.1.1?1794904867602",
    "/blog/release/v27.0.0-alpha.0.1.0?1794490570130",
@@ -269,15 +271,15 @@
   ],
   "recent": [
    {
-    "title": "Node.js 27.0.0-alpha.0.2.0 (Alpha)",
-    "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.2.0",
-    "date": "26 Nov 2026"
+    "title": "Node.js 24.23.0 (LTS)",
+    "link": "https://nodejs.org/en/blog/release/v24.23.0",
+    "date": "30 Nov 2026"
    }
   ],
   "latest": {
-   "title": "Node.js 27.0.0-alpha.0.2.0 (Alpha)",
-   "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.2.0",
-   "date": "26 Nov 2026"
+   "title": "Node.js 24.23.0 (LTS)",
+   "link": "https://nodejs.org/en/blog/release/v24.23.0",
+   "date": "30 Nov 2026"
   },
   "fails": 0
  },
@@ -384,6 +386,7 @@
    "9dc239af4c7c042dbd17e3d3b2839e9f1cbf1ec2",
    "9b270cdae1efe7fb2670de7243cf455ac4fdc705",
    "03b8e5415a84f10f40f3c028b5672da74c360f5b",
+   "301f9fb3aad7770755b621802a7ed8afd52f016f",
    "d01e56f4bafc001da89c0b9537a406966dd9391b",
    "ce739a2fd25a20b69f9eb0d414e486fc62b0eeff",
    "29e6500de55a9c2d65f4fbbac801e0e7474aa9f7",
@@ -459,28 +462,35 @@
   ],
   "recent": [
    {
-    "title": "CVE-2026-134070 - Improper input sanitization in the AWS Config remediation runbook AWSConfigRemediation-EnableSystemsManagerSessionManagerAuditLogsToS3",
-    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-203-aws/",
-    "date": "25 Nov 2026"
+    "title": "CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools",
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/",
+    "date": "30 Nov 2026"
    }
   ],
   "latest": {
-   "title": "CVE-2026-134070 - Improper input sanitization in the AWS Config remediation runbook AWSConfigRemediation-EnableSystemsManagerSessionManagerAuditLogsToS3",
-   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-203-aws/",
-   "date": "25 Nov 2026"
+   "title": "CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools",
+   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/",
+   "date": "30 Nov 2026"
   },
   "fails": 0
  },
  "aws-whats-new": {
   "seen": [
+   "25399461a546310607d7cce4fb1174dabc7bbbf7",
+   "19962168bf7d399998b1d64f99ff87371a6847c5",
+   "b4b62f69de1db70e56aa6d73139ff7b1a812b840",
+   "d471e2568489f4a212bba131b10c577dd40fed1a",
+   "330cf5d9b49145ee3c2da5d02b1dc116b1273015",
+   "4f0a56198e3bd3c3e868ea629dc9dd6f480c6b19",
+   "23da3a9cb1e0e158296a5862a3583af343a965a2",
    "ecabf4b5744a5c1f90a0b89456522780ad24c0de",
    "fb43089c537d5295da01b827a3c9e690f4fe2dbe",
    "06a0c96c5ea2fa496bb0a14dfaf05f12acef779e",
    "3f72feed1c7e79a141773a0ca8b8b680bd516498",
    "743953f5cef9e36c0b82ed4870692a9fdfd49efc",
    "0d111d63f43a91e29959b59563c566933686b97c",
-   "a029d5c0d5218e3c90e5596d33816629f88f36c0",
    "f1163dd2ad9ca8c322bcc1246a41576907febcfb",
+   "a029d5c0d5218e3c90e5596d33816629f88f36c0",
    "3b2dfae84e7819ca32e0cf423461e790c5479f9d",
    "8e046605585136550577e3d93dce961103b94150",
    "c897da73fae4450e863eece08c6c19f44604ce4a",
@@ -489,17 +499,16 @@
    "ff32c5d8d9cbdeb2ca440285d3e45a00004a015d",
    "a6f3802d2fae52aa33b6f94b5c789aa48eed36a6",
    "a8561a6711c1cd04f7472dc72db326338369daad",
-   "cfed43f4a5379759e8a9a32ae32cd06f60f7a11a",
    "3ae4a543a7497e2e1ec41aa560ff6e8be8849b74",
    "68a5a98c05a0581b7303ab3ffdefceefcc024161",
    "24ef2df281f222140d4a8b20c7a57d44f774bc34",
    "66fa79ab3a2eda85b36fa81fc5f6f6c780888472",
-   "6db8d0d2153e47ff46dd07a5466a44fd26c616c6",
-   "bdf9286e5f7652b766de2d58249749de5ac68cf9",
    "5fa7304803fbf69be058d810900aefb981fb3f41",
-   "2c8323d998f5691bd9c8af99ab2f6a1095aba17b",
+   "bdf9286e5f7652b766de2d58249749de5ac68cf9",
+   "6db8d0d2153e47ff46dd07a5466a44fd26c616c6",
    "f8c7df1c53e262a26b2a0895cf3f6e6afe757bee",
    "129765b7a790b608f44e2d12336bc6a6e0f8dd8d",
+   "2c8323d998f5691bd9c8af99ab2f6a1095aba17b",
    "fd9c908fa82524dcba8eda5c30e30fb94e40b7bd",
    "992eb4a3bea56469eca8eb16f6a6f1ce39dda70e",
    "d400cb9ef884dc9c9a1c0b7e073ba29bb37f0099",
@@ -510,23 +519,24 @@
    "095e966a6366b3eeba0660c885d142686ae431bd",
    "6d8a9fea5a424168239314953b46a2326ea6b9b5",
    "c75483b669b3d9452cec50972cac5072184d93f3",
-   "d875955581ccf5ead6f2c06c60f79133bed0464a",
    "b705c72d9721c5fc38782ae09a1886c05fad4f6c",
+   "d875955581ccf5ead6f2c06c60f79133bed0464a",
+   "d78f7e848f3d6cc51e6d06cf837d70ebbece5a07",
    "e36ab93f7760abc0b3c56f94fbdcad03c0f89f70",
    "6127e74446ca575d4d63b44ffb33292232c41cfd",
    "c4aa24651f7a2372e75955879ddc722399b9e6be",
+   "dfeaef37b9bc071123f8ef0a11f1695814fba6f3",
    "576e65e2bd914c374f8695156ef411a14be88b6e",
    "38000f92cbdbe24ca831b3099c7e153960dc23cd",
-   "d78f7e848f3d6cc51e6d06cf837d70ebbece5a07",
-   "dfeaef37b9bc071123f8ef0a11f1695814fba6f3",
    "5a2ad7dc20e4b4d298b97877b318a7bab8621249",
    "441c541bddbd866147bb0258b459863ef860a297",
    "6ce591c256ebb4b99b439eccf229dd7984a29d2e",
-   "647d7df44ca53ba5d73f1722f943f64eddd3ea06",
    "bbf90530db20f48dd012173061b75f76b1c9ffc7",
+   "647d7df44ca53ba5d73f1722f943f64eddd3ea06",
    "a950a772af1cd368d95757547e643fee4632263a",
    "04e555953405083feb2836bb5744932cf4010ab4",
    "f82b6a73d7963aa2dcc57fa4665f9f895fa9fe01",
+   "cfed43f4a5379759e8a9a32ae32cd06f60f7a11a",
    "ad888ce29bb4e1de4cc3b13aa35875711a943d3f",
    "3ddf3191777c0543ebaa706c71a5da44bfb6a5c1",
    "5e572f9a5e41dd283a793052533ac15a33ae08dd",
@@ -765,17 +775,45 @@
    "012b4678d105a75fd3c6b4b94439ead2ea81e388",
    "68a5687addd248056c6fcf280b7971d27fa92d93",
    "e66545c4cd27f85019af7c727bf2b59118fbf195",
-   "56bff82d685c15b1b6090e307929c3fd01a2256a",
-   "db88f419854d484316df6b66ab397cf874bc59cf",
-   "5c82b52ee969fbb6d8ef53e0911817511c8d9810",
-   "ab144c3651830376fb751168722fbe3fa83e7db6",
-   "3058da9264ccfc1996482b9e5943a21115172fdb",
-   "9c85e14af0fc5cd101a7cae2599f17185e3de708",
-   "e06ee3bfd27af410260e9993136b38c2c7cc2d80",
-   "6d93802cee82980ee97e5ed1fd0cccfe62831c57"
+   "56bff82d685c15b1b6090e307929c3fd01a2256a"
   ],
   "recent": [
    {
+    "title": "AWS Interconnect - last mile is now generally available with AT&T",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
+    "date": "30 Nov 2026"
+   },
+   {
+    "title": "Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes",
+    "date": "30 Nov 2026"
+   },
+   {
+    "title": "Amazon EBS now supports multi-Availability Zone volumes",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes",
+    "date": "30 Nov 2026"
+   },
+   {
+    "title": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/",
+    "date": "30 Nov 2026"
+   },
+   {
+    "title": "Reintroducing AWS Amplify for web apps that go live in under a minute",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/",
+    "date": "30 Nov 2026"
+   },
+   {
+    "title": "Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/",
+    "date": "30 Nov 2026"
+   },
+   {
+    "title": "AWS Transform now supports EBS Adaptive Volumes",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes/",
+    "date": "30 Nov 2026"
+   },
+   {
     "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
     "date": "30 Nov 2026"
@@ -789,180 +827,79 @@
     "title": "New features for AWS Quick include Kiro integration and a shared license",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
     "date": "30 Nov 2026"
-   },
-   {
-    "title": "Find, buy, and pull premium container content on Amazon ECR Public",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
-    "date": "29 Nov 2026"
-   },
-   {
-    "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
-    "date": "29 Nov 2026"
-   },
-   {
-    "title": "AWS Certificate Manager announces Essentials and Pro plans",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/",
-    "date": "29 Nov 2026"
-   },
-   {
-    "title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/",
-    "date": "29 Nov 2026"
-   },
-   {
-    "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
-    "date": "29 Nov 2026"
-   },
-   {
-    "title": "Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/",
-    "date": "29 Nov 2026"
-   },
-   {
-    "title": "Amazon S3 Files now supports mounting from agents outside your VPC",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/",
-    "date": "29 Nov 2026"
    }
   ],
   "latest": {
-   "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+   "title": "AWS Interconnect - last mile is now generally available with AT&T",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
    "date": "30 Nov 2026"
   },
   "fails": 0,
-  "pending": [
-   {
-    "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
-    "summary": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK pr…"
-   },
-   {
-    "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
-    "summary": "Today, AWS announces that AWS Quick now proactively assists with the changes that affect your work, catching what matters and doing the follow-up the way you would without needing a prompt. Quick already answers your que…"
-   },
-   {
-    "title": "New features for AWS Quick include Kiro integration and a shared license",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
-    "summary": "Today, AWS launches a deeper integration between AWS Quick and Kiro, making it easier for every user to do their best work with the right tool for each task. Kiro is the agentic engineering system for developers who care…"
-   },
-   {
-    "title": "Find, buy, and pull premium container content on Amazon ECR Public",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
-    "summary": "Amazon Elastic Container Registry (Amazon ECR) Public now supports premium content, so customers can find, buy, and pull paid container images in the same registry they already use. Software publishers sell these images …"
-   },
-   {
-    "title": "Amazon SageMaker AI announces SageMaker AI optimizer, an agent-guided experience to evaluate, improve, and monitor models",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/",
-    "summary": "Amazon SageMaker AI now offers SageMaker AI optimizer, an agent-guided experience that helps ML engineers and data scientists find or build a model that meets your quality, latency, and cost criteria. It also keeps that …"
-   },
-   {
-    "title": "Amazon Connect Customer now attributes evaluation scores to specific self-service AI agents",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-attributes-evaluation-scores-self-service-ai-agents/",
-    "summary": "Amazon Connect Customer can now separately evaluate each AI agent that worked on a contact, providing managers with insight on which agents perform well and which need improvement. Managers can set up automated evaluatio…"
-   },
-   {
-    "title": "AWS publishes an open-source Terraform provider for agentic CX designer",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider/",
-    "summary": "AWS has published an open-source Terraform provider for agentic CX designer in Amazon Connect Customer. A Terraform provider connects Terraform to a service, allowing you to define and manage agentic CX designer resource…"
-   },
-   {
-    "title": "AWS Quick for legal teams (Preview)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-legal-preview/",
-    "summary": "Announcing legal capabilities for AWS Quick, available through specialized plugins that brings legal work into one governed workspace. Legal professionals have long coordinated across disconnected systems, re-establishin…"
-   },
-   {
-    "title": "AWS Quick now includes Quick Docs (Preview)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/",
-    "summary": "AWS Quick now offers Quick Docs in preview, AI-native documents where your team and agents work from first draft to final version in one place. Most work starts with one person and finishes with many, but drafts often lo…"
-   },
-   {
-    "title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/",
-    "summary": "Amazon Bedrock Guardrails now offers stateful guardrails in gated preview for multi-turn chat assistants and AI agents. Stateful guardrails evaluate each request with the application’s system prompt and the relevant sess…"
-   },
-   {
-    "title": "Simplified external tool integration for AgentCore harness is now available in preview",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/",
-    "summary": "Amazon Bedrock AgentCore now provides a simplified console experience for connecting AgentCore harness agents to external tools in preview. Previously, developers needed to manage complex gateway constructions directly i…"
-   },
-   {
-    "title": "AgentCore payments introduces agentic commerce capabilities, with Stripe, Paypal and Amazon Pay",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
-    "summary": "Today, AWS introduces AgentCore payments for agentic e-commerce purchases as part of Amazon Bedrock AgentCore. Shopping agents on merchants' websites and apps already help buyers find products, but when it's time to pay,…"
-   },
-   {
-    "title": "Amazon Connect Customer helps agents resolve cases faster with AI-powered case assistance",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-ai-case-assistance/",
-    "summary": "Amazon Connect Customer launches AI-powered case assistance that helps agents resolve cases faster, with less time spent piecing together case history or re-entering details. The agent workspace recommends the next best …"
-   },
-   {
-    "title": "Announcing Amazon EC2 M9i instances (Preview)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-m9i-instances-preview/",
-    "summary": "Starting today, new general purpose Amazon Elastic Compute Cloud (Amazon EC2) M9i instances, powered by Intel Next-Gen Xeon processors (codenamed Diamond Rapids), are available in preview. These instances deliver up to 4…"
-   },
-   {
-    "title": "Amazon Bedrock AgentCore Runtime adds x86 support",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support/",
-    "summary": "Today, Amazon Bedrock AgentCore Runtime v2 supports agents built for x86 (x86_64). Until now, agents on Runtime had to run on ARM64, so teams whose agents depend on x86-native code (such as compiled libraries, vendor bin…"
-   },
-   {
-    "title": "Announcing new Amazon EC2 compute optimized C9a instances (Preview)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-c9a-instances-preview/",
-    "summary": "Starting today, new compute optimized Amazon Elastic Compute Cloud (Amazon EC2) C9a instances, powered by sixth generation AMD EPYC processors, are available in preview. These instances deliver up to 20% higher compute p…"
-   },
-   {
-    "title": "Amazon Connect Customer Profiles announces predictive insights with new intent signals",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-predictive-intent-signals/",
-    "summary": "Today, Amazon Connect Customer Profiles is announcing the general availability of AI-powered predictive insights capabilities that anticipate what customers need before they ask, designed to help human and AI agents to r…"
-   },
-   {
-    "title": "AWS expands system tables to 20 AWS services and adds analytics visualizations",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-expands-system-tables-20-services/",
-    "summary": "AWS now publishes metadata from 20 AWS services as more than 100 system tables that you can query as open Apache Iceberg tables. The tables include data from storage, database, streaming, analytics, and machine learning …"
-   },
-   {
-    "title": "Amazon SageMaker Unified Studio introduces system tables for domain resources and user profiles",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables/",
-    "summary": "Amazon SageMaker Unified Studio now offers system tables with daily snapshots of the projects, user profiles, and resources in each of your SageMaker Unified Studio domains, stored as Apache Iceberg tables in Amazon S3 T…"
-   },
-   {
-    "title": "Amazon Connect Customer now offers an AI-driven experience in the agent workspace",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-ai-agent-workspace/",
-    "summary": "Amazon Connect Customer now provides an AI-driven experience in the agent workspace, where AI agents organize what your contact center agents see around each customer problem as the conversation unfolds. Contact center a…"
-   },
-   {
-    "title": "Amazon Connect Customer now supports embedding step-by-step guides on your website",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-embed-guides-website/",
-    "summary": "Amazon Connect Customer now lets you embed step-by-step guides in pages on your website, giving your customers a full-page experience for workflows such as claims submissions and loan applications. Step-by-step guides wa…"
-   },
-   {
-    "title": "Amazon Connect Customer now enables you to validate experiences with simulated end-customers",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-simulate-synthetic-customers/",
-    "summary": "Amazon Connect Customer now enables you to test and validate agentic voice and chat experiences with an AI agent that simulates an end customer. You can now define a persona that describes the end customer's communicatio…"
-   },
-   {
-    "title": "Amazon Connect Customer agent workspace now supports real-time data integration",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-realtime-data-integration/",
-    "summary": "Amazon Connect Customer agent workspace now offers real-time data integration, enabling agents to access and update customer information directly within the workspace without switching between applications. This new capa…"
-   },
-   {
-    "title": "Chatting with your data in Amazon Connect Customer is now generally available",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-chat-with-data-ga/",
-    "summary": "Amazon Connect Customer's ability to let managers chat with their data in plain language is now generally available. Managers can go beyond more than 150 metrics across self-service, agent, and queue performance. They ca…"
-   },
-   {
-    "title": "AWS Quick now includes specialized plugins, agents, skills, and connectors for industry verticals (Preview)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview/",
-    "summary": "AWS Quick now offers a growing catalog of industry-specific plugins, agents, skills, and connectors in preview across life sciences, telecommunications, oil & gas, power & utilities, financial services, automotive, and l…"
-   }
-  ],
-  "digest_date": "30 Nov 2026"
+  "pending": [],
+  "digest_date": "01 Dec 2026"
  },
  "apple-dev-releases": {
   "seen": [
+   "https://developer.apple.com/news/releases/release-20261130f/",
+   "https://developer.apple.com/news/releases/release-20261130e/",
+   "https://developer.apple.com/news/releases/release-20261130d/",
+   "https://developer.apple.com/news/releases/release-20261130c/",
+   "https://developer.apple.com/news/releases/release-20261130b/",
+   "https://developer.apple.com/news/releases/release-20261130a/",
+   "https://developer.apple.com/news/releases/release-20261119b/",
+   "https://developer.apple.com/news/releases/release-20261119a/",
+   "https://developer.apple.com/news/releases/release-20261118b/",
+   "https://developer.apple.com/news/releases/release-20261118a/",
+   "https://developer.apple.com/news/releases/release-20261116h/",
+   "https://developer.apple.com/news/releases/release-20261116g/",
+   "https://developer.apple.com/news/releases/release-20261116f/",
+   "https://developer.apple.com/news/releases/release-20261116e/",
+   "https://developer.apple.com/news/releases/release-20261116d/",
+   "https://developer.apple.com/news/releases/release-20261116c/",
+   "https://developer.apple.com/news/releases/release-20261116b/",
+   "https://developer.apple.com/news/releases/release-20261116a/",
+   "https://developer.apple.com/news/releases/release-20261113a/",
+   "https://developer.apple.com/news/releases/release-20261112a/",
+   "https://developer.apple.com/news/releases/release-20261109i/",
+   "https://developer.apple.com/news/releases/release-20261109h/",
+   "https://developer.apple.com/news/releases/release-20261109g/",
+   "https://developer.apple.com/news/releases/release-20261109f/",
+   "https://developer.apple.com/news/releases/release-20261109e/",
+   "https://developer.apple.com/news/releases/release-20261109d/",
+   "https://developer.apple.com/news/releases/release-20261109c/",
+   "https://developer.apple.com/news/releases/release-20261109b/",
+   "https://developer.apple.com/news/releases/release-20261109a/",
+   "https://developer.apple.com/news/releases/release-20261104b/",
+   "https://developer.apple.com/news/releases/release-20261104a/",
+   "https://developer.apple.com/news/releases/release-20261103h/",
+   "https://developer.apple.com/news/releases/release-20261103g/",
+   "https://developer.apple.com/news/releases/release-20261103f/",
+   "https://developer.apple.com/news/releases/release-20261103e/",
+   "https://developer.apple.com/news/releases/release-20261103d/",
+   "https://developer.apple.com/news/releases/release-20261103c/",
+   "https://developer.apple.com/news/releases/release-20261103b/",
+   "https://developer.apple.com/news/releases/release-20261103a/",
+   "https://developer.apple.com/news/releases/release-20261030a/",
+   "https://developer.apple.com/news/releases/release-20261029a/",
+   "https://developer.apple.com/news/releases/release-20261026j/",
+   "https://developer.apple.com/news/releases/release-20261026i/",
+   "https://developer.apple.com/news/releases/release-20261026h/",
+   "https://developer.apple.com/news/releases/release-20261026g/",
+   "https://developer.apple.com/news/releases/release-20261026f/",
+   "https://developer.apple.com/news/releases/release-20261026e/",
+   "https://developer.apple.com/news/releases/release-20261026d/",
+   "https://developer.apple.com/news/releases/release-20261026c/",
+   "https://developer.apple.com/news/releases/release-20261026b/",
+   "https://developer.apple.com/news/releases/release-20261026a/",
+   "https://developer.apple.com/news/releases/release-20261022a/",
+   "https://developer.apple.com/news/releases/release-20261020a/",
+   "https://developer.apple.com/news/releases/release-20261019g/",
+   "https://developer.apple.com/news/releases/release-20261019f/",
+   "https://developer.apple.com/news/releases/release-20261019e/",
+   "https://developer.apple.com/news/releases/release-20261019d/",
+   "https://developer.apple.com/news/releases/release-20261019c/",
+   "https://developer.apple.com/news/releases/release-20261019b/",
+   "https://developer.apple.com/news/releases/release-20261019a/",
    "https://developer.apple.com/news/releases/?id=11192026a",
    "https://developer.apple.com/news/releases/?id=11192026b",
    "https://developer.apple.com/news/releases/?id=11182026b",
@@ -1053,15 +990,15 @@
   ],
   "recent": [
    {
-    "title": "iOS 27.3 beta 2 v2 (24C5049f)",
-    "link": "https://developer.apple.com/news/releases/?id=11192026a",
-    "date": "19 Nov 2026"
+    "title": "iOS 27.3 beta 3 (24C5058a)",
+    "link": "https://developer.apple.com/news/releases/release-20261130f/",
+    "date": "30 Nov 2026"
    }
   ],
   "latest": {
-   "title": "iOS 27.3 beta 2 v2 (24C5049f)",
-   "link": "https://developer.apple.com/news/releases/?id=11192026a",
-   "date": "19 Nov 2026"
+   "title": "iOS 27.3 beta 3 (24C5058a)",
+   "link": "https://developer.apple.com/news/releases/release-20261130f/",
+   "date": "30 Nov 2026"
   },
   "fails": 0
  },
@@ -1120,7 +1057,6 @@
    "https://developer.apple.com/news/?id=q7tgn1rr",
    "https://developer.apple.com/news/?id=tu7pk9oy",
    "https://developer.apple.com/news/?id=yrrb45pw",
-   "https://developer.apple.com/news/?id=8t3j66i7",
    "https://developer.apple.com/news/?id=7lcnqgxp",
    "https://developer.apple.com/news/?id=qtzr82f0",
    "https://developer.apple.com/news/?id=sw8ldfjk",
@@ -1128,6 +1064,7 @@
    "https://developer.apple.com/news/?id=9lhp8vcj",
    "https://developer.apple.com/news/?id=agq42lxe",
    "https://developer.apple.com/news/?id=5t9gew40",
+   "https://developer.apple.com/news/?id=8t3j66i7",
    "https://developer.apple.com/news/?id=e1ssia6m",
    "https://developer.apple.com/news/?id=9mgkwjnm",
    "https://developer.apple.com/news/?id=cmd9p4g7",
@@ -1229,11 +1166,11 @@
   "fails": 0
  },
  "play-target-api": {
-  "hash": "ec872e56392b41538721ab86564bf55730846ff3e1feb4ce698535875e7b037a",
-  "text": "Android Developers\nGoogle Play\nOther Play guides\nMeet Google Play's target API level requirement\nStay organized with collections\nSave and categorize content based on your preferences.\nWhen you upload an APK, it must meet Google Play's\ntarget API level\nrequirements\n.\nStarting August 31 2026:\nNew apps and app updates must target Android 16 (API level 36) or higher to be\nsubmitted to Google Play; except for Wear OS and Android Automotive OS apps,\nwhich must target Android 15 (API level 35) or higher, and Android TV and\nAndroid XR apps, which must target Android 14 (API level 34) or higher.\nExisting apps must target Android 15 (API level 35) or higher to remain\navailable to new users on devices running Android OS higher than your app's\ntarget API level. Apps that target Android 14 (API level 34) or lower,\nincluding Android 13 (API level 33) or lower for Wear OS, Android TV, and\nAndroid XR, and Android 12 (API level 31) or lower for Android\nAutomotive OS, will only be available on devices running Android OS that\nare the same or lower than your app's target API level.\nIf you need more time to update your app, you'll be able to request an\nextension to November 1, 2026. You'll be able to access your app's extension\nforms in Play Console later this year.\nExceptions to these requirements include:\nPermanently private apps that are restricted to users in a specific\norganization and intended for internal distribution only.\nNote:\nOut-of-date apps are unavailable to new users of devices that run newer\nversions of Android. For more information, see the \"App availability\nrequirements\" section in the\nTarget API level requirements for Google Play\napps\narticle in the Play Console Help.\nWhy target newer SDKs?\nEvery new Android version introduces changes that bring security and performance\nimprovements and enhance the Android user experience. Some of these changes only\napply to apps that explicitly declare support through their\ntargetSdkVersion\nmanifest attribute (also known as the target API level).\nConfiguring your app to target a recent API level ensures that users can benefit\nfrom these improvements, while your app can still run on older Android versions.\nTargeting a recent API level also allows your app to take advantage of the\nplatform's\nlatest features\nto delight your users. Furthermore, as of\nAndroid 10 (API level 29), users\nsee a warning\nwhen they start an app for\nthe first time if the app targets Android 5.1 (API level 22) or lower.\nThis document highlights important points you need to know in updating your\ntarget API level to meet the\nGoogle Play requirement\n. See the instructions\nin the following sections, depending on which version you are migrating to.\nNote:\nIf your Gradle file contains manifest entries, you can confirm or change\nthe current value of\ntargetSdkVersion\nin your app's Gradle file, as described\nin\nConfigure your build\n. Alternatively, you can use the\nandroid:targetSdkVersion\nattribute in the manifest file, as described in the\ndocumentation for the\n<uses-sdk>\nmanifest element.\nMigrate from Android 12 and higher (API level 31) to a more recent version\nTo update your app to target a more recent version of Android, follow the\nrelevant behavior changes list:\nAndroid 13 behavior changes\nAndroid 14 behavior changes\nAndroid 15 behavior changes\nAndroid 16 behavior changes\nMigrate from Android 11 (API level 30) to Android 12 (API level 31)\nSecurity and Permissions\nBluetooth\n: You must replace declarations for the\nBLUETOOTH\nand\nBLUETOOTH_ADMIN\npermissions with\nBLUETOOTH_SCAN\n,\nBLUETOOTH_ADVERTISE\n, or\nBLUETOOTH_CONNECT\npermissions. You\nno longer need to make\nLOCATION\nruntime permission requests for Bluetooth\noperations.\nLocation: Users can request apps to retrieve only approximate location\ninformation. You must request the\nACCESS_COARSE_LOCATION\npermission\nany time you request\nACCESS_FINE_LOCATION\n.\nIntent filters: If your app contains\nactivities\n,\nservices\n,\nor\nbroadcast receivers\nthat use\nintent filters\n, you must\nexplicitly declare the\nandroid:exported\nattribute for these\ncomponents.\nHibernation: Apps may be put into hibernation mode if they are not used over\na period of time. In hibernation mode your app's runtime permissions and\ncache are reset, and you can't run jobs or alerts. You can check your\napp's\nhibernation status\n.\nPending intent mutability\n: You must specify the mutability of each\nPendingIntent object that your app creates.\nUser Experience\nCustom notifications\n: Notifications with custom content views will no\nlonger use the full notification area; instead, the system applies a\nstandard template. This template ensures that custom notifications have the\nsame decoration as other notifications in all states. This behavior is\nnearly identical to the behavior of\nNotification.DecoratedCustomViewStyle\n.\nAndroid App Links verification changes\n: When using Android App Link\nverification, make sure that your intent filters include the BROWSABLE\ncategory and support the HTTPS scheme.\nPerformance\nForeground service launch restrictions\n: To target Android 12 or\nhigher, your app can't start foreground services while it runs in the\nbackground, except for a few special cases. If an app attempts to start a\nforeground service while running in the background, an exception occurs\n(except for the few special cases).\nConsider using WorkManager to schedule and start\nexpedited work\nwhile\nyour app runs in the background. To complete time-sensitive actions that the\nuser requests, start foreground services within an exact alarm.\nNotification trampoline restrictions\n: When users tap notifications,\nsome apps respond by launching an app component that starts the activity\nthat the user sees and interacts with. This app component is known as a\nnotification trampoline.\nApps must not start activities from services or broadcast receivers that are\nused as notification trampolines. After a user taps on a notification or\naction button within the notification, your app cannot call\nstartActivity()\ninside of a service or broadcast receiver.\nView the complete set of\nchanges that affect apps targeting Android 12 (API\nlevel 31)\n.\nMigrate from lower than Android 11 (API level 30)\nSelect the version of Android you will be migrating from:\nMigrate to Android 5 (API level 21)\nSee the respective Behavior Changes page for each of the following releases to ensure your that your app has accounted for changes introduced in these releases:\nAndroid 5.0 (API level 21)\nAndroid 4.4 (API level 19)\n.\nAndroid 4.1.x (API level 16)\n.\nContinue by following the instructions in the next section.\nMigrate to Android 6 (API level 23)\nThe following considerations apply to apps targeting Android 6.0 and higher versions of the platform:\nRuntime Permissions\nDangerous permissions are only granted at runtime. Your UI flows must provide affordances for granting these permissions.\nWherever possible, ensure your app is prepared to handle rejection of permission requests. For example, if a user declines a request to access the device's GPS, ensure your app has another way to proceed.\nFor an exhaustive list of changes introduced in Android 6.0 (API level 23), see the\nBehavior Changes\npage for that version of the platform.\nContinue by following the instructions in the next section.\nMigrate to Android 7 (API level 24)\nThe following considerations apply to apps targeting Android 7.0 and higher versions of the platform:\nDoze and App Standby\nDesign for behaviors described in\nOptimizing for Doze and App Standby\n, which encompasses incremental changes introduced across several platform releases.\nWhen a device is in Doze and App Standby Mode, the system behaves as follows:\nRestricts network access\nDefers alarms, syncs, and jobs\nRestricts GPS and Wi-Fi scans\nRestricts normal-priority\nFirebase Cloud Messaging\nmessages.\nPermission Changes\nThe system restricts access to app private directories.\nExposing a\nfile://\nURI outside of your app triggers a\nFileUriExposedException\n. If you need to share files outside of your app, implement\nFileProvider\nThe system\nforbids linking\nto non-NDK libraries.\nFor an exhaustive list of changes introduced in Android 7.0 (API level 24), see the\nBehavior Changes\npage for that version of the platform.\nContinue by following the instructions in the next section.\nMigrate to Android 8 (API level 26)\nThe following considerations apply to apps targeting Android 8.0 and higher versions of the platform:\nBackground Execution Limits\nThe system restricts services for apps not running in the foreground.\nstartService()\nnow throws an exception when an app tries to invoke it while\nstartService()\nis\nprohibited.\nTo start foreground services, an app must use\nstartForeground()\nand\nstartForegroundService()\n.\nCarefully review the changes made to the JobScheduler API, as documented on the Android 8.0 (API level 26)\nBehavior Changes page\n.\nFirebase Cloud Messaging\nrequires\nversion 10.2.1\nof the\nGoogle Play services SDK\n, or higher.\nWhen using\nFirebase Cloud Messaging\n, message delivery is subject to background execution limits. When background work is necessary upon message receipt, such\nas to perform background data sync, your app should schedule jobs using Firebase Job Dispatcher or JobIntentService instead. For more information, see the\nFirebase Cloud Messaging documentation\n.\nImplicit broadcasts\nImplicit broadcasts are restricted. For information about handling background events, see the documentation for the\nJobScheduler\nAPI.\nBackground Location Limits\nApps running in the background have limited access to location data.\nOn devices with Google Play services, use the\nfused location provider\nto get periodic location\nupdates.\nNotification Channels\nYou should define\nnotification interruption properties\non a per-channel basis.\nYou must assign notifications to a channel for the notifications to appear.\nThis version of the platform supports\nNotificationCompat.Builder\n.\nPrivacy\nANDROID_ID\nis scoped per app signing key.\nFor an exhaustive list of changes introduced in Android 8.0 (API level 26), see the\nBehavior Changes\npage for that version of the platform.\nMigrate from Android 8 (API 26) to Android 9 (API 28)\nPower Management\nApp Standby buckets\nbring new\nbackground restrictions based on app engagement, such as deferred jobs,\nalarms and quotas on high-priority messages\nBattery saver improvements\nincrease the limitations on app standby apps\nForeground service permission\nNeed to request the normal permission\nFOREGROUND_SERVICE\n(not runtime permission)\nPrivacy changes\nLimited access to background sensors\nRestricted access to call logs, now in\nCALL_LOG\npermission group\nRestricted access to phone numbers, requiring\nREAD_CALL_LOG\npermission\nRestricted access to Wi-Fi information\nFor an exhaustive list of changes introduced in Android 9.0 (API level\n28), see\nbehavior\nchanges\n.\nMigrate from Android 9 (API level 28) to Android 10 (API level 29)\nNotifications\nwith a full-screen intent\nNeed to request the normal permission\nUSE_FULL_SCREEN_INTENT\n(not runtime permission).\nSupport for\nfoldables\nand large\nscreen devices\nMultiple activities can now be in the \"resumed\" state at the same time, but only one actually has focus.\nThis change affects\nonResume()\nand\nonPause()\nbehavior.\nNew lifecycle concept of \"topmost resumed\" which can be detected\nby subscribing to\nonTopResumedActivityChanged()\n.\nOnly one activity can be \"topmost resumed.\"\nWhen\nresizeableActivity\nis set to\nfalse\n, apps can additionally specify a\nminAspectRatio\nwhich automatically letterboxes the app on narrower aspect ratios.\nPrivacy changes\nScoped storage\nExternal storage access is limited only to an app-specific\ndirectory and to specific types of media that the app has\ncreated.\nRestricted access to location while the app is in the background,\nrequiring\nACCESS_BACKGROUND_LOCATION\npermission.\nRestricted access to non-resettable identifiers such as IMEI and\nserial number.\nRestricted access to physical activity information such as the\nuser's step count, requiring\nACTIVITY_RECOGNITION\npermission.\nRestricted access to\nsome\ntelephony, Bluetooth, and Wi-Fi APIs\n, requiring\nACCESS_FINE_LOCATION\npermission.\nRestricted access to Wi-Fi settings\nApps can no longer directly enable or disable Wi-Fi and need to\ndo it\nusing\nsettings panels\n.\nRestrictions on initiating a connection to a Wi-Fi network,\nrequiring the use of either\nWifiNetworkSpecifier\nor\nWifiNetworkSuggestion\n.\nMigrate from Android 10 (API level 29) to Android 11 (API level 30)\nPrivacy\nScoped storage enforcement\n: Apps should adopt the scoped storage model where app-specific, media, and other file types are saved and accessed using dedicated locations.\nPermissions auto-reset\n: If users\nhaven't interacted with an app for a few months, the system auto-resets the app's sensitive permissions.\nThis shouldn't affect most apps. If your app primarily works in the background without user interactions, you may\nconsider\nrequesting users to disable\nauto reset.\nBackground location access\n: Apps must\nrequest foreground and background location permission separately.\nGranting access to background location permission can only be done in app settings\ninstead of runtime permission dialogs.\nPackage Visibility\n: When an app queries\nfor the list of installed apps and services on the device, the returned list is filtered.\nIf you use\nText-to-speech\nor\nSpeech Recognition\nservices,\nyou will need to add queries elements for services to the manifest file.\nSecurity\nCompressed `resource.arsc` files\nare no longer supported\nAPK Signature Scheme v2 now required.\nFor backward compatibility reasons, developers should also continue to sign with APK Signature Scheme v1.\nNon-SDK interface restriction. Using non-SDK interfaces is not recommended for apps targeting API level 30,\nas some of these non-SDK interfaces are now blocked. See\nNon-SDK interfaces that\nare now blocked in Android 11\nfor a comprehensive list of blocked non-SDK interfaces.\nFor an exhaustive list of changes introduced in Android 11 (API level 30), see\nthe\nBehavior Changes\npage.\nContinue to update to API 31 by following the instructions in\nthe previous section\n.\nModernize your apps\nAs you update the target API level for your apps, consider adopting recent\nplatform features to modernize your apps and delight your users.\nConsider using\nCameraX\n, which is in Beta, to make the most of using\nthe camera.\nUse\nJetpack\ncomponents to help you follow best practices, free you\nfrom writing boilerplate code, and simplify complex tasks so that you can\nfocus on the code you care about.\nUse\nKotlin\nto write better apps faster, and with less code.\nEnsure you are following\nprivacy\nrequirements and best practices.\nAdd\ndark theme\nsupport to your apps.\nAdd\ngesture navigation\nsupport to your apps.\nMigrate your app\nfrom Google Cloud Messaging (GCM) to the latest\nversion of Firebase Cloud Messaging.\nTake advantage of advanced window management.\nSupport larger aspect ratios (more than 16:9) to take advantage of\nrecent advances in hardware. Ensure that your app resizes to fill the\navailable screen space. Only declare a maximum aspect ratio as a last\nresort. For more information about maximum aspect ratios, see\nDeclare\nRestricted Screen Support\n.\nAdd\nmulti-window support\nto help your app increase productivity,\nand to manage\nmultiple displays\n.\nIf a great minimized app experience would improve the user experience,\nadd support for\nPicture-in-Picture\n.\nOptimize for devices with display cutout.\nDon't assume status bar height. Instead, use\nWindowInsets\nand\nView.OnApplyWindowInsetsListener\n. To learn more, see\nthe\ndroidcon NYC 2017\nvideo.\nfor an explanation.\nDon't assume that the app has the entire window. Instead, confirm\nits location by using\nView.getLocationInWindow()\n, not\nView.getLocationOnScreen()\n.\n*   When handling\nMotionEvent\n, use\nMotionEvent.getX()\nand\nMotionEvent.getY()\n, not\nMotionEvent.getRawX()\n,\nMotionEvent.getRawY()\n.\nCheck and update your SDKs and libraries\nMake sure that your third-party SDK dependencies support API 31: Some SDK\nproviders publish it in their manifest; others will require additional\ninvestigation. If you use an SDK that doesn't support API 31, make it a priority\nto work with the SDK provider to resolve the issue.\nAdditionally, note that your app or game's\ntargetSdkVersion\nmay restrict\naccess to private Android platform libraries; see\nNDK Apps Linking to Platform\nLibraries\nfor details.\nYou should also verify any restrictions that may exist in the version of the\nAndroid Support Library that you're using. As always, you must ensure\ncompatibility between the major version of Android Support Library and your\napp's\ncompileSdkVersion\n.\nWe recommend that you choose a\ntargetSdkVersion\nsmaller than or equal to the\nSupport Library's major version. We encourage you to update to a recent\ncompatible Support Library in order to take advantage of the latest\ncompatibility features and bug fixes.\nTest your app\nAfter you update your app's API level and features as appropriate, you should\ntest some core use cases. The following suggestions are not exhaustive, but aim\nto guide your testing process. We suggest testing:\nThat your app compiles to API 29 without errors or warnings.\nThat your app has a strategy for cases where the user rejects permission\nrequests, and prompts the user for permissions. To do so:\nGo to your app's App Info screen, and disable each permission.\nOpen the app and ensure no crashes.\nPerform core use case tests and ensure required permissions are\nre-prompted.\nHandles Doze with expected results and no errors.\nUsing adb, place your test device into Doze while your app is running.\nTest any use cases that trigger Firebase Cloud Messaging messages.\nTest any use cases that use Alarms or Jobs.\nEliminate any dependencies on background services.\nSet your app into App Standby\nTest any use cases that trigger Firebase Cloud Messaging messages.\nTest any use cases that use Alarms.\nHandles new photos / video being taken\nCheck that your app\nhandles the restricted\nACTION_NEW_PICTURE\nand\nACTION_NEW_VIDEO\nbroadcasts\ncorrectly (that is, moved to JobScheduler jobs).\nEnsure that any critical use cases that depend on these events still\nwork.\nHandles sharing files to other apps\n-   Test any use case that shares file data with any other app (even\nanother app by the same developer)\nTest the content is visible in the other app and doesn't trigger\ncrashes.\nFurther information\nOpt in to emails in the Google Play Console\nso that we can\nsend you important updates and announcements from Android and Google Play,\nincluding our monthly partner newsletter.\nContent and code samples on this page are subject to the licenses described in the\nContent License\n. Java and OpenJDK are trademarks or registered trademarks of Oracle and/or its affiliates.\nLast updated 2026-10-28 UTC.",
-  "changed_at": "28 Oct 2026",
+  "hash": "9058eb6fc7879f6ee5c304e8ac2ecbb513bcdce7fd9d7395de67fa347bfbb255",
+  "text": "Android Developers\nGoogle Play\nOther Play guides\nMeet Google Play's target API level requirement\nStay organized with collections\nSave and categorize content based on your preferences.\nWhen you upload an APK, it must meet Google Play's\ntarget API level\nrequirements\n.\nStarting August 31 2026:\nNew apps and app updates must target Android 16 (API level 36) or higher to be\nsubmitted to Google Play; except for Wear OS and Android Automotive OS apps,\nwhich must target Android 15 (API level 35) or higher, and Android TV and\nAndroid XR apps, which must target Android 14 (API level 34) or higher.\nExisting apps must target Android 15 (API level 35) or higher to remain\navailable to new users on devices running Android OS higher than your app's\ntarget API level. Apps that target Android 14 (API level 34) or lower,\nincluding Android 13 (API level 33) or lower for Wear OS, Android TV, and\nAndroid XR, and Android 12 (API level 31) or lower for Android\nAutomotive OS, will only be available on devices running Android OS that\nare the same or lower than your app's target API level.\nIf you need more time to update your app, you'll be able to request an\nextension to November 1, 2026. You'll be able to access your app's extension\nforms in Play Console later this year.\nExceptions to these requirements include:\nPermanently private apps that are restricted to users in a specific\norganization and intended for internal distribution only.\nNote:\nOut-of-date apps are unavailable to new users of devices that run newer\nversions of Android. For more information, see the \"App availability\nrequirements\" section in the\nTarget API level requirements for Google Play\napps\narticle in the Play Console Help.\nWhy target newer SDKs?\nEvery new Android version introduces changes that bring security and performance\nimprovements and enhance the Android user experience. Some of these changes only\napply to apps that explicitly declare support through their\ntargetSdkVersion\nmanifest attribute (also known as the target API level).\nConfiguring your app to target a recent API level ensures that users can benefit\nfrom these improvements, while your app can still run on older Android versions.\nTargeting a recent API level also allows your app to take advantage of the\nplatform's\nlatest features\nto delight your users. Furthermore, as of\nAndroid 10 (API level 29), users\nsee a warning\nwhen they start an app for\nthe first time if the app targets Android 5.1 (API level 22) or lower.\nThis document highlights important points you need to know in updating your\ntarget API level to meet the\nGoogle Play requirement\n. See the instructions\nin the following sections, depending on which version you are migrating to.\nNote:\nIf your Gradle file contains manifest entries, you can confirm or change\nthe current value of\ntargetSdkVersion\nin your app's Gradle file, as described\nin\nConfigure your build\n. Alternatively, you can use the\nandroid:targetSdkVersion\nattribute in the manifest file, as described in the\ndocumentation for the\n<uses-sdk>\nmanifest element.\nMigrate from Android 12 and higher (API level 31) to a more recent version\nTo update your app to target a more recent version of Android, follow the\nrelevant behavior changes list:\nAndroid 13 behavior changes\nAndroid 14 behavior changes\nAndroid 15 behavior changes\nAndroid 16 behavior changes\nMigrate from Android 11 (API level 30) to Android 12 (API level 31)\nSecurity and Permissions\nBluetooth\n: You must replace declarations for the\nBLUETOOTH\nand\nBLUETOOTH_ADMIN\npermissions with\nBLUETOOTH_SCAN\n,\nBLUETOOTH_ADVERTISE\n, or\nBLUETOOTH_CONNECT\npermissions. You\nno longer need to make\nLOCATION\nruntime permission requests for Bluetooth\noperations.\nLocation: Users can request apps to retrieve only approximate location\ninformation. You must request the\nACCESS_COARSE_LOCATION\npermission\nany time you request\nACCESS_FINE_LOCATION\n.\nIntent filters: If your app contains\nactivities\n,\nservices\n,\nor\nbroadcast receivers\nthat use\nintent filters\n, you must\nexplicitly declare the\nandroid:exported\nattribute for these\ncomponents.\nHibernation: Apps may be put into hibernation mode if they are not used over\na period of time. In hibernation mode your app's runtime permissions and\ncache are reset, and you can't run jobs or alerts. You can check your\napp's\nhibernation status\n.\nPending intent mutability\n: You must specify the mutability of each\nPendingIntent object that your app creates.\nUser Experience\nCustom notifications\n: Notifications with custom content views will no\nlonger use the full notification area; instead, the system applies a\nstandard template. This template ensures that custom notifications have the\nsame decoration as other notifications in all states. This behavior is\nnearly identical to the behavior of\nNotification.DecoratedCustomViewStyle\n.\nAndroid App Links verification changes\n: When using Android App Link\nverification, make sure that your intent filters include the BROWSABLE\ncategory and support the HTTPS scheme.\nPerformance\nForeground service launch restrictions\n: To target Android 12 or\nhigher, your app can't start foreground services while it runs in the\nbackground, except for a few special cases. If an app attempts to start a\nforeground service while running in the background, an exception occurs\n(except for the few special cases).\nConsider using WorkManager to schedule and start\nexpedited work\nwhile\nyour app runs in the background. To complete time-sensitive actions that the\nuser requests, start foreground services within an exact alarm.\nNotification trampoline restrictions\n: When users tap notifications,\nsome apps respond by launching an app component that starts the activity\nthat the user sees and interacts with. This app component is known as a\nnotification trampoline.\nApps must not start activities from services or broadcast receivers that are\nused as notification trampolines. After a user taps on a notification or\naction button within the notification, your app cannot call\nstartActivity()\ninside of a service or broadcast receiver.\nView the complete set of\nchanges that affect apps targeting Android 12 (API\nlevel 31)\n.\nMigrate from lower than Android 11 (API level 30)\nSelect the version of Android you will be migrating from:\nMigrate to Android 5 (API level 21)\nSee the respective Behavior Changes page for each of the following releases to ensure your that your app has accounted for changes introduced in these releases:\nAndroid 5.0 (API level 21)\nAndroid 4.4 (API level 19)\n.\nAndroid 4.1.x (API level 16)\n.\nContinue by following the instructions in the next section.\nMigrate to Android 6 (API level 23)\nThe following considerations apply to apps targeting Android 6.0 and higher versions of the platform:\nRuntime Permissions\nDangerous permissions are only granted at runtime. Your UI flows must provide affordances for granting these permissions.\nWherever possible, ensure your app is prepared to handle rejection of permission requests. For example, if a user declines a request to access the device's GPS, ensure your app has another way to proceed.\nFor an exhaustive list of changes introduced in Android 6.0 (API level 23), see the\nBehavior Changes\npage for that version of the platform.\nContinue by following the instructions in the next section.\nMigrate to Android 7 (API level 24)\nThe following considerations apply to apps targeting Android 7.0 and higher versions of the platform:\nDoze and App Standby\nDesign for behaviors described in\nOptimizing for Doze and App Standby\n, which encompasses incremental changes introduced across several platform releases.\nWhen a device is in Doze and App Standby Mode, the system behaves as follows:\nRestricts network access\nDefers alarms, syncs, and jobs\nRestricts GPS and Wi-Fi scans\nRestricts normal-priority\nFirebase Cloud Messaging\nmessages.\nPermission Changes\nThe system restricts access to app private directories.\nExposing a\nfile://\nURI outside of your app triggers a\nFileUriExposedException\n. If you need to share files outside of your app, implement\nFileProvider\nThe system\nforbids linking\nto non-NDK libraries.\nFor an exhaustive list of changes introduced in Android 7.0 (API level 24), see the\nBehavior Changes\npage for that version of the platform.\nContinue by following the instructions in the next section.\nMigrate to Android 8 (API level 26)\nThe following considerations apply to apps targeting Android 8.0 and higher versions of the platform:\nBackground Execution Limits\nThe system restricts services for apps not running in the foreground.\nstartService()\nnow throws an exception when an app tries to invoke it while\nstartService()\nis\nprohibited.\nTo start foreground services, an app must use\nstartForeground()\nand\nstartForegroundService()\n.\nCarefully review the changes made to the JobScheduler API, as documented on the Android 8.0 (API level 26)\nBehavior Changes page\n.\nFirebase Cloud Messaging\nrequires\nversion 10.2.1\nof the\nGoogle Play services SDK\n, or higher.\nWhen using\nFirebase Cloud Messaging\n, message delivery is subject to background execution limits. When background work is necessary upon message receipt, such\nas to perform background data sync, your app should schedule jobs using Firebase Job Dispatcher or JobIntentService instead. For more information, see the\nFirebase Cloud Messaging documentation\n.\nImplicit broadcasts\nImplicit broadcasts are restricted. For information about handling background events, see the documentation for the\nJobScheduler\nAPI.\nBackground Location Limits\nApps running in the background have limited access to location data.\nOn devices with Google Play services, use the\nfused location provider\nto get periodic location\nupdates.\nNotification Channels\nYou should define\nnotification interruption properties\non a per-channel basis.\nYou must assign notifications to a channel for the notifications to appear.\nThis version of the platform supports\nNotificationCompat.Builder\n.\nPrivacy\nANDROID_ID\nis scoped per app signing key.\nFor an exhaustive list of changes introduced in Android 8.0 (API level 26), see the\nBehavior Changes\npage for that version of the platform.\nMigrate from Android 8 (API 26) to Android 9 (API 28)\nPower Management\nApp Standby buckets\nbring new\nbackground restrictions based on app engagement, such as deferred jobs,\nalarms and quotas on high-priority messages\nBattery saver improvements\nincrease the limitations on app standby apps\nForeground service permission\nNeed to request the normal permission\nFOREGROUND_SERVICE\n(not runtime permission)\nPrivacy changes\nLimited access to background sensors\nRestricted access to call logs, now in\nCALL_LOG\npermission group\nRestricted access to phone numbers, requiring\nREAD_CALL_LOG\npermission\nRestricted access to Wi-Fi information\nFor an exhaustive list of changes introduced in Android 9.0 (API level\n28), see\nbehavior\nchanges\n.\nMigrate from Android 9 (API level 28) to Android 10 (API level 29)\nNotifications\nwith a full-screen intent\nNeed to request the normal permission\nUSE_FULL_SCREEN_INTENT\n(not runtime permission).\nSupport for\nfoldables\nand large\nscreen devices\nMultiple activities can now be in the \"resumed\" state at the same time, but only one actually has focus.\nThis change affects\nonResume()\nand\nonPause()\nbehavior.\nNew lifecycle concept of \"topmost resumed\" which can be detected\nby subscribing to\nonTopResumedActivityChanged()\n.\nOnly one activity can be \"topmost resumed.\"\nWhen\nresizeableActivity\nis set to\nfalse\n, apps can additionally specify a\nminAspectRatio\nwhich automatically letterboxes the app on narrower aspect ratios.\nPrivacy changes\nScoped storage\nExternal storage access is limited only to an app-specific\ndirectory and to specific types of media that the app has\ncreated.\nRestricted access to location while the app is in the background,\nrequiring\nACCESS_BACKGROUND_LOCATION\npermission.\nRestricted access to non-resettable identifiers such as IMEI and\nserial number.\nRestricted access to physical activity information such as the\nuser's step count, requiring\nACTIVITY_RECOGNITION\npermission.\nRestricted access to\nsome\ntelephony, Bluetooth, and Wi-Fi APIs\n, requiring\nACCESS_FINE_LOCATION\npermission.\nRestricted access to Wi-Fi settings\nApps can no longer directly enable or disable Wi-Fi and need to\ndo it\nusing\nsettings panels\n.\nRestrictions on initiating a connection to a Wi-Fi network,\nrequiring the use of either\nWifiNetworkSpecifier\nor\nWifiNetworkSuggestion\n.\nMigrate from Android 10 (API level 29) to Android 11 (API level 30)\nPrivacy\nScoped storage enforcement\n: Apps should adopt the scoped storage model where app-specific, media, and other file types are saved and accessed using dedicated locations.\nPermissions auto-reset\n: If users\nhaven't interacted with an app for a few months, the system auto-resets the app's sensitive permissions.\nThis shouldn't affect most apps. If your app primarily works in the background without user interactions, you may\nconsider\nrequesting users to disable\nauto reset.\nBackground location access\n: Apps must\nrequest foreground and background location permission separately.\nGranting access to background location permission can only be done in app settings\ninstead of runtime permission dialogs.\nPackage Visibility\n: When an app queries\nfor the list of installed apps and services on the device, the returned list is filtered.\nIf you use\nText-to-speech\nor\nSpeech Recognition\nservices,\nyou will need to add queries elements for services to the manifest file.\nSecurity\nCompressed `resource.arsc` files\nare no longer supported\nAPK Signature Scheme v2 now required.\nFor backward compatibility reasons, developers should also continue to sign with APK Signature Scheme v1.\nNon-SDK interface restriction. Using non-SDK interfaces is not recommended for apps targeting API level 30,\nas some of these non-SDK interfaces are now blocked. See\nNon-SDK interfaces that\nare now blocked in Android 11\nfor a comprehensive list of blocked non-SDK interfaces.\nFor an exhaustive list of changes introduced in Android 11 (API level 30), see\nthe\nBehavior Changes\npage.\nContinue to update to API 31 by following the instructions in\nthe previous section\n.\nModernize your apps\nAs you update the target API level for your apps, consider adopting recent\nplatform features to modernize your apps and delight your users.\nConsider using\nCameraX\n, which is in Beta, to make the most of using\nthe camera.\nUse\nJetpack\ncomponents to help you follow best practices, free you\nfrom writing boilerplate code, and simplify complex tasks so that you can\nfocus on the code you care about.\nUse\nKotlin\nto write better apps faster, and with less code.\nEnsure you are following\nprivacy\nrequirements and best practices.\nAdd\ndark theme\nsupport to your apps.\nAdd\ngesture navigation\nsupport to your apps.\nMigrate your app\nfrom Google Cloud Messaging (GCM) to the latest\nversion of Firebase Cloud Messaging.\nTake advantage of advanced window management.\nSupport larger aspect ratios (more than 16:9) to take advantage of\nrecent advances in hardware. Ensure that your app resizes to fill the\navailable screen space. Only declare a maximum aspect ratio as a last\nresort. For more information about maximum aspect ratios, see\nDeclare\nRestricted Screen Support\n.\nAdd\nmulti-window support\nto help your app increase productivity,\nand to manage\nmultiple displays\n.\nIf a great minimized app experience would improve the user experience,\nadd support for\nPicture-in-Picture\n.\nOptimize for devices with display cutout.\nDon't assume status bar height. Instead, use\nWindowInsets\nand\nView.OnApplyWindowInsetsListener\n. To learn more, see\nthe\ndroidcon NYC 2017\nvideo.\nfor an explanation.\nDon't assume that the app has the entire window. Instead, confirm\nits location by using\nView.getLocationInWindow()\n, not\nView.getLocationOnScreen()\n.\n*   When handling\nMotionEvent\n, use\nMotionEvent.getX()\nand\nMotionEvent.getY()\n, not\nMotionEvent.getRawX()\n,\nMotionEvent.getRawY()\n.\nCheck and update your SDKs and libraries\nMake sure that your third-party SDK dependencies support API 31: Some SDK\nproviders publish it in their manifest; others will require additional\ninvestigation. If you use an SDK that doesn't support API 31, make it a priority\nto work with the SDK provider to resolve the issue.\nAdditionally, note that your app or game's\ntargetSdkVersion\nmay restrict\naccess to private Android platform libraries; see\nNDK Apps Linking to Platform\nLibraries\nfor details.\nYou should also verify any restrictions that may exist in the version of the\nAndroid Support Library that you're using. As always, you must ensure\ncompatibility between the major version of Android Support Library and your\napp's\ncompileSdkVersion\n.\nWe recommend that you choose a\ntargetSdkVersion\nsmaller than or equal to the\nSupport Library's major version. We encourage you to update to a recent\ncompatible Support Library in order to take advantage of the latest\ncompatibility features and bug fixes.\nTest your app\nAfter you update your app's API level and features as appropriate, you should\ntest some core use cases. The following suggestions are not exhaustive, but aim\nto guide your testing process. We suggest testing:\nThat your app compiles to API 29 without errors or warnings.\nThat your app has a strategy for cases where the user rejects permission\nrequests, and prompts the user for permissions. To do so:\nGo to your app's App Info screen, and disable each permission.\nOpen the app and ensure no crashes.\nPerform core use case tests and ensure required permissions are\nre-prompted.\nHandles Doze with expected results and no errors.\nUsing adb, place your test device into Doze while your app is running.\nTest any use cases that trigger Firebase Cloud Messaging messages.\nTest any use cases that use Alarms or Jobs.\nEliminate any dependencies on background services.\nSet your app into App Standby\nTest any use cases that trigger Firebase Cloud Messaging messages.\nTest any use cases that use Alarms.\nHandles new photos / video being taken\nCheck that your app\nhandles the restricted\nACTION_NEW_PICTURE\nand\nACTION_NEW_VIDEO\nbroadcasts\ncorrectly (that is, moved to JobScheduler jobs).\nEnsure that any critical use cases that depend on these events still\nwork.\nHandles sharing files to other apps\n-   Test any use case that shares file data with any other app (even\nanother app by the same developer)\nTest the content is visible in the other app and doesn't trigger\ncrashes.\nFurther information\nOpt in to emails in the Google Play Console\nso that we can\nsend you important updates and announcements from Android and Google Play,\nincluding our monthly partner newsletter.\nContent and code samples on this page are subject to the licenses described in the\nContent License\n. Java and OpenJDK are trademarks or registered trademarks of Oracle and/or its affiliates.\nLast updated 2026-11-19 UTC.",
+  "changed_at": "01 Dec 2026",
   "latest": {
-   "title": "Watching page — last change detected 28 Oct 2026",
+   "title": "Watching page — last change detected 01 Dec 2026",
    "link": "https://developer.android.com/google/play/requirements/target-sdk",
    "date": ""
   },
@@ -2146,6 +2083,7 @@
  },
  "customerio-ios": {
   "seen": [
+   "tag:github.com,2008:Repository/355691505/5.4.0",
    "tag:github.com,2008:Repository/355691505/5.3.2",
    "tag:github.com,2008:Repository/355691505/5.3.1",
    "tag:github.com,2008:Repository/355691505/5.3.0",
@@ -2169,15 +2107,15 @@
   ],
   "recent": [
    {
-    "title": "5.3.2",
-    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.3.2",
-    "date": "27 Nov 2026"
+    "title": "5.4.0",
+    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.4.0",
+    "date": "30 Nov 2026"
    }
   ],
   "latest": {
-   "title": "5.3.2",
-   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.3.2",
-   "date": "27 Nov 2026"
+   "title": "5.4.0",
+   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.4.0",
+   "date": "30 Nov 2026"
   },
   "fails": 0
  }
