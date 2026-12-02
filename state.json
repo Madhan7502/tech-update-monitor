@@ -355,10 +355,6 @@
  },
  "aws-security": {
   "seen": [
-   "a58ae473469a46ce684fefcb4c3c22c888d06781",
-   "dec0a4afced6486c9fdc47cc2b9e0575ad21a9d5",
-   "bbb17114bf3fa34310841283a4ba6ec7541ffc44",
-   "721763cd6fe8947ddcbbadd646565d665db5d721",
    "c8658ed4fd285ad5eb27affa0f1faed90b789c5f",
    "994733f2d9a910e2112e532a60bd1f6cae666b03",
    "f92e3c008a9612ccddf297f58da43638cc8c2e62",
@@ -387,6 +383,12 @@
    "9b270cdae1efe7fb2670de7243cf455ac4fdc705",
    "03b8e5415a84f10f40f3c028b5672da74c360f5b",
    "301f9fb3aad7770755b621802a7ed8afd52f016f",
+   "6eca7f8d234e86659ea0d8e5f4fbe56e266ee52a",
+   "30e7f0996303be5c9708cf4dea67bd74b30915c3",
+   "a58ae473469a46ce684fefcb4c3c22c888d06781",
+   "dec0a4afced6486c9fdc47cc2b9e0575ad21a9d5",
+   "bbb17114bf3fa34310841283a4ba6ec7541ffc44",
+   "721763cd6fe8947ddcbbadd646565d665db5d721",
    "d01e56f4bafc001da89c0b9537a406966dd9391b",
    "ce739a2fd25a20b69f9eb0d414e486fc62b0eeff",
    "29e6500de55a9c2d65f4fbbac801e0e7474aa9f7",
@@ -462,20 +464,54 @@
   ],
   "recent": [
    {
-    "title": "CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools",
-    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/",
-    "date": "30 Nov 2026"
+    "title": "Issue with Language Servers for AWS - MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/",
+    "date": "01 Dec 2026"
    }
   ],
   "latest": {
-   "title": "CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools",
-   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/",
-   "date": "30 Nov 2026"
+   "title": "Issue with Language Servers for AWS - MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
+   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/",
+   "date": "01 Dec 2026"
   },
   "fails": 0
  },
  "aws-whats-new": {
   "seen": [
+   "ff93e417ac365c45311a1907c0598300cb8d8219",
+   "f0e3f49a7ddcb56f2cc754f1059ed7e77c84cf7f",
+   "8e73e95db6c21d7866e3aadc4c7c8a3b69a22527",
+   "43918637c45be14418a3f45f66758e6dfda20553",
+   "bb0382b63ccbe2feb24702a414bd9c5ba54812db",
+   "a986abb82ce2a730000b463b25e15caf2dcf5bdd",
+   "cb92a308c4ab20e52573869ae3703f1449149d08",
+   "a33d039b3d4f2fdf94e419052f63871baba8053e",
+   "ff2d869430eec35af26c94f67950bf37fd489565",
+   "70267e2cd21e1a2991f3edce2315cd328ab533fa",
+   "68f9e6adc8977d33981f5479d9df7fd4c9039687",
+   "793bca4d05c207e74a644a303444e277fb644734",
+   "113f563b82d5acd38cc561147a42737f59965061",
+   "b64365ad20e8baf05302b78bf3dd13da67f1ca20",
+   "440cc15aab065bf46553e169522d271624b68a8f",
+   "fa7475d21ad992c9f939bb0b8b2cfc812a7b94c2",
+   "47dffed795df052844457ef79bae328d8aaf424d",
+   "ea4dbd9f11c2096d1078d11a13a07fc0c2122e98",
+   "cb303bfff5ba475343806dbf0fbb88168a2b7fb5",
+   "871b0110d0bc3ae8e583d91578823c335aca87fd",
+   "f94e69b81441c96632b63a21c0526a6fb3abd507",
+   "846c677c9ac28b23864fc6ad05cdfbc95200f4b1",
+   "dafc15a2052624671080cc7bb0d7f185cfa06a10",
+   "e484979145977753aae6ba042b16c3fd11afe88a",
+   "21b88d24f9845b17fbba2acb0a94a1c411047823",
+   "8d87281fee35ce70ce9f62028fab711475db164d",
+   "8fc9a06be8cab25bae6669e96c6473607341d375",
+   "d6ad4dee49828e07cc5cc9c05984fc83d63c1e38",
+   "06e6971a654c8c126e35f837d2e4e6680c47ccef",
+   "74978cbf8264dd33316adccde02037561032d1f3",
+   "8570247c9d0753b5992a492a673471d8c640f007",
+   "d9f794faa529d0d738502dc54db3b45b0ca8ec26",
+   "f0f8dee6135a51e6931c014a23fef5b3edd1da8d",
+   "bf59030bb3eb0723d43e357eae434dc50bbba9e8",
    "25399461a546310607d7cce4fb1174dabc7bbbf7",
    "19962168bf7d399998b1d64f99ff87371a6847c5",
    "b4b62f69de1db70e56aa6d73139ff7b1a812b840",
@@ -741,102 +777,68 @@
    "b6c9587d3739ba882ee45b6a319fafc391dda6ea",
    "a49fe612a26bd0ce19d5f27f018e08e8f4f030b6",
    "defad3d34385f50f91b7ad8e1ba2494e88b4cb2e",
-   "8775386dc999173fada22cdf8e23b50f4d47f635",
-   "1bb58135317934bb9b331716a3d4af831980f8ea",
-   "26e1acefcdf1a4a7a66447ab6f07344b845f6099",
-   "feb63d7deb99241e71791db1e0e65baaa6cf851e",
-   "67df8e65945704eae05a003c08a5fd5d04e8742b",
-   "cbcd582728b7d428673546f0182c9a19a6fa5713",
-   "9c2f8a29e97c880fdc60e7882d32b02f160981dc",
-   "d06a0a33762520b10d0b4dac7c6d7bc4ef748c94",
-   "10d541c4ecaa51ecb9f44197be54193f28da4a64",
-   "27e8f52eb50c883c24483985176537dfcc02be2b",
-   "a354bb255087bba0756f9bec8d7bbb849c438cee",
-   "00ba5333ab93c982dff647e9f6d17ee6c883a6e5",
-   "eae15b3fe26d7e4636c34566eb8b19ba2b8949c8",
-   "557a8c90d55210daf2d42f39ba7d1a21de23e101",
-   "7118b7ae3743c14328f2ec32eabc48f9868dbc7f",
-   "b9c1771361764a2db757c5d9398fcbe028f42f84",
-   "773429e77ddfdf8677d5931ac9ba9ecc7aabd8f2",
-   "c8f09f31a713e1970966be83812310f8840eb8cf",
-   "58fbbf12ab0c111998a923f5107cba6ecec04c12",
-   "63047290b4aab88e93188116f0c0364034571340",
-   "f68a89b4487a9bf4fe4143a46ed71d7468f2521a",
-   "8282bcbea7784b4fd0ce3891bcff6fba226371bd",
-   "07132868ec690e4e2ee9833e0e7d367d04a85466",
-   "f46323467d49f5a2525fa830b8d463d95657028b",
-   "ff6c3aea61c8c412bb1ab1f7d8543da956d66b0a",
-   "acec5bd8c34e35f3eea13aa16db600e634ab5200",
-   "9768fdd60b7cfc6d41c3286fa165977a0c3ad1a6",
-   "e70c8a7e2cf584183b045d0b4f3fa3e33e55a0a5",
-   "41f24d4ceb9cbec4d75a7a68faf2c4b09a2d8cd7",
-   "15dc1502dc04257e278ddc1958608acf711c65c9",
-   "c66a2a9b0b7f952c095e86edb9a4dc69a3ac2c73",
-   "012b4678d105a75fd3c6b4b94439ead2ea81e388",
-   "68a5687addd248056c6fcf280b7971d27fa92d93",
-   "e66545c4cd27f85019af7c727bf2b59118fbf195",
-   "56bff82d685c15b1b6090e307929c3fd01a2256a"
+   "8775386dc999173fada22cdf8e23b50f4d47f635"
   ],
   "recent": [
    {
-    "title": "AWS Interconnect - last mile is now generally available with AT&T",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
-    "date": "30 Nov 2026"
+    "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+    "date": "01 Dec 2026"
    },
    {
-    "title": "Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes",
-    "date": "30 Nov 2026"
+    "title": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+    "date": "01 Dec 2026"
    },
    {
-    "title": "Amazon EBS now supports multi-Availability Zone volumes",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes",
-    "date": "30 Nov 2026"
+    "title": "Introducing AWS Continuum for software supply chain (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+    "date": "01 Dec 2026"
    },
    {
-    "title": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/",
-    "date": "30 Nov 2026"
+    "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+    "date": "01 Dec 2026"
    },
    {
-    "title": "Reintroducing AWS Amplify for web apps that go live in under a minute",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/",
-    "date": "30 Nov 2026"
+    "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+    "date": "01 Dec 2026"
    },
    {
-    "title": "Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/",
-    "date": "30 Nov 2026"
+    "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+    "date": "01 Dec 2026"
    },
    {
-    "title": "AWS Transform now supports EBS Adaptive Volumes",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes/",
-    "date": "30 Nov 2026"
+    "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+    "date": "01 Dec 2026"
    },
    {
-    "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
-    "date": "30 Nov 2026"
+    "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+    "date": "01 Dec 2026"
    },
    {
-    "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
-    "date": "30 Nov 2026"
+    "title": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
+    "date": "01 Dec 2026"
    },
    {
-    "title": "New features for AWS Quick include Kiro integration and a shared license",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
-    "date": "30 Nov 2026"
+    "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
+    "date": "01 Dec 2026"
    }
   ],
   "latest": {
-   "title": "AWS Interconnect - last mile is now generally available with AT&T",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
-   "date": "30 Nov 2026"
+   "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+   "date": "01 Dec 2026"
   },
   "fails": 0,
   "pending": [],
-  "digest_date": "01 Dec 2026"
+  "digest_date": "02 Dec 2026"
  },
  "apple-dev-releases": {
   "seen": [
@@ -1166,11 +1168,11 @@
   "fails": 0
  },
  "play-target-api": {
-  "hash": "9058eb6fc7879f6ee5c304e8ac2ecbb513bcdce7fd9d7395de67fa347bfbb255",
-  "text": "Android Developers\nGoogle Play\nOther Play guides\nMeet Google Play's target API level requirement\nStay organized with collections\nSave and categorize content based on your preferences.\nWhen you upload an APK, it must meet Google Play's\ntarget API level\nrequirements\n.\nStarting August 31 2026:\nNew apps and app updates must target Android 16 (API level 36) or higher to be\nsubmitted to Google Play; except for Wear OS and Android Automotive OS apps,\nwhich must target Android 15 (API level 35) or higher, and Android TV and\nAndroid XR apps, which must target Android 14 (API level 34) or higher.\nExisting apps must target Android 15 (API level 35) or higher to remain\navailable to new users on devices running Android OS higher than your app's\ntarget API level. Apps that target Android 14 (API level 34) or lower,\nincluding Android 13 (API level 33) or lower for Wear OS, Android TV, and\nAndroid XR, and Android 12 (API level 31) or lower for Android\nAutomotive OS, will only be available on devices running Android OS that\nare the same or lower than your app's target API level.\nIf you need more time to update your app, you'll be able to request an\nextension to November 1, 2026. You'll be able to access your app's extension\nforms in Play Console later this year.\nExceptions to these requirements include:\nPermanently private apps that are restricted to users in a specific\norganization and intended for internal distribution only.\nNote:\nOut-of-date apps are unavailable to new users of devices that run newer\nversions of Android. For more information, see the \"App availability\nrequirements\" section in the\nTarget API level requirements for Google Play\napps\narticle in the Play Console Help.\nWhy target newer SDKs?\nEvery new Android version introduces changes that bring security and performance\nimprovements and enhance the Android user experience. Some of these changes only\napply to apps that explicitly declare support through their\ntargetSdkVersion\nmanifest attribute (also known as the target API level).\nConfiguring your app to target a recent API level ensures that users can benefit\nfrom these improvements, while your app can still run on older Android versions.\nTargeting a recent API level also allows your app to take advantage of the\nplatform's\nlatest features\nto delight your users. Furthermore, as of\nAndroid 10 (API level 29), users\nsee a warning\nwhen they start an app for\nthe first time if the app targets Android 5.1 (API level 22) or lower.\nThis document highlights important points you need to know in updating your\ntarget API level to meet the\nGoogle Play requirement\n. See the instructions\nin the following sections, depending on which version you are migrating to.\nNote:\nIf your Gradle file contains manifest entries, you can confirm or change\nthe current value of\ntargetSdkVersion\nin your app's Gradle file, as described\nin\nConfigure your build\n. Alternatively, you can use the\nandroid:targetSdkVersion\nattribute in the manifest file, as described in the\ndocumentation for the\n<uses-sdk>\nmanifest element.\nMigrate from Android 12 and higher (API level 31) to a more recent version\nTo update your app to target a more recent version of Android, follow the\nrelevant behavior changes list:\nAndroid 13 behavior changes\nAndroid 14 behavior changes\nAndroid 15 behavior changes\nAndroid 16 behavior changes\nMigrate from Android 11 (API level 30) to Android 12 (API level 31)\nSecurity and Permissions\nBluetooth\n: You must replace declarations for the\nBLUETOOTH\nand\nBLUETOOTH_ADMIN\npermissions with\nBLUETOOTH_SCAN\n,\nBLUETOOTH_ADVERTISE\n, or\nBLUETOOTH_CONNECT\npermissions. You\nno longer need to make\nLOCATION\nruntime permission requests for Bluetooth\noperations.\nLocation: Users can request apps to retrieve only approximate location\ninformation. You must request the\nACCESS_COARSE_LOCATION\npermission\nany time you request\nACCESS_FINE_LOCATION\n.\nIntent filters: If your app contains\nactivities\n,\nservices\n,\nor\nbroadcast receivers\nthat use\nintent filters\n, you must\nexplicitly declare the\nandroid:exported\nattribute for these\ncomponents.\nHibernation: Apps may be put into hibernation mode if they are not used over\na period of time. In hibernation mode your app's runtime permissions and\ncache are reset, and you can't run jobs or alerts. You can check your\napp's\nhibernation status\n.\nPending intent mutability\n: You must specify the mutability of each\nPendingIntent object that your app creates.\nUser Experience\nCustom notifications\n: Notifications with custom content views will no\nlonger use the full notification area; instead, the system applies a\nstandard template. This template ensures that custom notifications have the\nsame decoration as other notifications in all states. This behavior is\nnearly identical to the behavior of\nNotification.DecoratedCustomViewStyle\n.\nAndroid App Links verification changes\n: When using Android App Link\nverification, make sure that your intent filters include the BROWSABLE\ncategory and support the HTTPS scheme.\nPerformance\nForeground service launch restrictions\n: To target Android 12 or\nhigher, your app can't start foreground services while it runs in the\nbackground, except for a few special cases. If an app attempts to start a\nforeground service while running in the background, an exception occurs\n(except for the few special cases).\nConsider using WorkManager to schedule and start\nexpedited work\nwhile\nyour app runs in the background. To complete time-sensitive actions that the\nuser requests, start foreground services within an exact alarm.\nNotification trampoline restrictions\n: When users tap notifications,\nsome apps respond by launching an app component that starts the activity\nthat the user sees and interacts with. This app component is known as a\nnotification trampoline.\nApps must not start activities from services or broadcast receivers that are\nused as notification trampolines. After a user taps on a notification or\naction button within the notification, your app cannot call\nstartActivity()\ninside of a service or broadcast receiver.\nView the complete set of\nchanges that affect apps targeting Android 12 (API\nlevel 31)\n.\nMigrate from lower than Android 11 (API level 30)\nSelect the version of Android you will be migrating from:\nMigrate to Android 5 (API level 21)\nSee the respective Behavior Changes page for each of the following releases to ensure your that your app has accounted for changes introduced in these releases:\nAndroid 5.0 (API level 21)\nAndroid 4.4 (API level 19)\n.\nAndroid 4.1.x (API level 16)\n.\nContinue by following the instructions in the next section.\nMigrate to Android 6 (API level 23)\nThe following considerations apply to apps targeting Android 6.0 and higher versions of the platform:\nRuntime Permissions\nDangerous permissions are only granted at runtime. Your UI flows must provide affordances for granting these permissions.\nWherever possible, ensure your app is prepared to handle rejection of permission requests. For example, if a user declines a request to access the device's GPS, ensure your app has another way to proceed.\nFor an exhaustive list of changes introduced in Android 6.0 (API level 23), see the\nBehavior Changes\npage for that version of the platform.\nContinue by following the instructions in the next section.\nMigrate to Android 7 (API level 24)\nThe following considerations apply to apps targeting Android 7.0 and higher versions of the platform:\nDoze and App Standby\nDesign for behaviors described in\nOptimizing for Doze and App Standby\n, which encompasses incremental changes introduced across several platform releases.\nWhen a device is in Doze and App Standby Mode, the system behaves as follows:\nRestricts network access\nDefers alarms, syncs, and jobs\nRestricts GPS and Wi-Fi scans\nRestricts normal-priority\nFirebase Cloud Messaging\nmessages.\nPermission Changes\nThe system restricts access to app private directories.\nExposing a\nfile://\nURI outside of your app triggers a\nFileUriExposedException\n. If you need to share files outside of your app, implement\nFileProvider\nThe system\nforbids linking\nto non-NDK libraries.\nFor an exhaustive list of changes introduced in Android 7.0 (API level 24), see the\nBehavior Changes\npage for that version of the platform.\nContinue by following the instructions in the next section.\nMigrate to Android 8 (API level 26)\nThe following considerations apply to apps targeting Android 8.0 and higher versions of the platform:\nBackground Execution Limits\nThe system restricts services for apps not running in the foreground.\nstartService()\nnow throws an exception when an app tries to invoke it while\nstartService()\nis\nprohibited.\nTo start foreground services, an app must use\nstartForeground()\nand\nstartForegroundService()\n.\nCarefully review the changes made to the JobScheduler API, as documented on the Android 8.0 (API level 26)\nBehavior Changes page\n.\nFirebase Cloud Messaging\nrequires\nversion 10.2.1\nof the\nGoogle Play services SDK\n, or higher.\nWhen using\nFirebase Cloud Messaging\n, message delivery is subject to background execution limits. When background work is necessary upon message receipt, such\nas to perform background data sync, your app should schedule jobs using Firebase Job Dispatcher or JobIntentService instead. For more information, see the\nFirebase Cloud Messaging documentation\n.\nImplicit broadcasts\nImplicit broadcasts are restricted. For information about handling background events, see the documentation for the\nJobScheduler\nAPI.\nBackground Location Limits\nApps running in the background have limited access to location data.\nOn devices with Google Play services, use the\nfused location provider\nto get periodic location\nupdates.\nNotification Channels\nYou should define\nnotification interruption properties\non a per-channel basis.\nYou must assign notifications to a channel for the notifications to appear.\nThis version of the platform supports\nNotificationCompat.Builder\n.\nPrivacy\nANDROID_ID\nis scoped per app signing key.\nFor an exhaustive list of changes introduced in Android 8.0 (API level 26), see the\nBehavior Changes\npage for that version of the platform.\nMigrate from Android 8 (API 26) to Android 9 (API 28)\nPower Management\nApp Standby buckets\nbring new\nbackground restrictions based on app engagement, such as deferred jobs,\nalarms and quotas on high-priority messages\nBattery saver improvements\nincrease the limitations on app standby apps\nForeground service permission\nNeed to request the normal permission\nFOREGROUND_SERVICE\n(not runtime permission)\nPrivacy changes\nLimited access to background sensors\nRestricted access to call logs, now in\nCALL_LOG\npermission group\nRestricted access to phone numbers, requiring\nREAD_CALL_LOG\npermission\nRestricted access to Wi-Fi information\nFor an exhaustive list of changes introduced in Android 9.0 (API level\n28), see\nbehavior\nchanges\n.\nMigrate from Android 9 (API level 28) to Android 10 (API level 29)\nNotifications\nwith a full-screen intent\nNeed to request the normal permission\nUSE_FULL_SCREEN_INTENT\n(not runtime permission).\nSupport for\nfoldables\nand large\nscreen devices\nMultiple activities can now be in the \"resumed\" state at the same time, but only one actually has focus.\nThis change affects\nonResume()\nand\nonPause()\nbehavior.\nNew lifecycle concept of \"topmost resumed\" which can be detected\nby subscribing to\nonTopResumedActivityChanged()\n.\nOnly one activity can be \"topmost resumed.\"\nWhen\nresizeableActivity\nis set to\nfalse\n, apps can additionally specify a\nminAspectRatio\nwhich automatically letterboxes the app on narrower aspect ratios.\nPrivacy changes\nScoped storage\nExternal storage access is limited only to an app-specific\ndirectory and to specific types of media that the app has\ncreated.\nRestricted access to location while the app is in the background,\nrequiring\nACCESS_BACKGROUND_LOCATION\npermission.\nRestricted access to non-resettable identifiers such as IMEI and\nserial number.\nRestricted access to physical activity information such as the\nuser's step count, requiring\nACTIVITY_RECOGNITION\npermission.\nRestricted access to\nsome\ntelephony, Bluetooth, and Wi-Fi APIs\n, requiring\nACCESS_FINE_LOCATION\npermission.\nRestricted access to Wi-Fi settings\nApps can no longer directly enable or disable Wi-Fi and need to\ndo it\nusing\nsettings panels\n.\nRestrictions on initiating a connection to a Wi-Fi network,\nrequiring the use of either\nWifiNetworkSpecifier\nor\nWifiNetworkSuggestion\n.\nMigrate from Android 10 (API level 29) to Android 11 (API level 30)\nPrivacy\nScoped storage enforcement\n: Apps should adopt the scoped storage model where app-specific, media, and other file types are saved and accessed using dedicated locations.\nPermissions auto-reset\n: If users\nhaven't interacted with an app for a few months, the system auto-resets the app's sensitive permissions.\nThis shouldn't affect most apps. If your app primarily works in the background without user interactions, you may\nconsider\nrequesting users to disable\nauto reset.\nBackground location access\n: Apps must\nrequest foreground and background location permission separately.\nGranting access to background location permission can only be done in app settings\ninstead of runtime permission dialogs.\nPackage Visibility\n: When an app queries\nfor the list of installed apps and services on the device, the returned list is filtered.\nIf you use\nText-to-speech\nor\nSpeech Recognition\nservices,\nyou will need to add queries elements for services to the manifest file.\nSecurity\nCompressed `resource.arsc` files\nare no longer supported\nAPK Signature Scheme v2 now required.\nFor backward compatibility reasons, developers should also continue to sign with APK Signature Scheme v1.\nNon-SDK interface restriction. Using non-SDK interfaces is not recommended for apps targeting API level 30,\nas some of these non-SDK interfaces are now blocked. See\nNon-SDK interfaces that\nare now blocked in Android 11\nfor a comprehensive list of blocked non-SDK interfaces.\nFor an exhaustive list of changes introduced in Android 11 (API level 30), see\nthe\nBehavior Changes\npage.\nContinue to update to API 31 by following the instructions in\nthe previous section\n.\nModernize your apps\nAs you update the target API level for your apps, consider adopting recent\nplatform features to modernize your apps and delight your users.\nConsider using\nCameraX\n, which is in Beta, to make the most of using\nthe camera.\nUse\nJetpack\ncomponents to help you follow best practices, free you\nfrom writing boilerplate code, and simplify complex tasks so that you can\nfocus on the code you care about.\nUse\nKotlin\nto write better apps faster, and with less code.\nEnsure you are following\nprivacy\nrequirements and best practices.\nAdd\ndark theme\nsupport to your apps.\nAdd\ngesture navigation\nsupport to your apps.\nMigrate your app\nfrom Google Cloud Messaging (GCM) to the latest\nversion of Firebase Cloud Messaging.\nTake advantage of advanced window management.\nSupport larger aspect ratios (more than 16:9) to take advantage of\nrecent advances in hardware. Ensure that your app resizes to fill the\navailable screen space. Only declare a maximum aspect ratio as a last\nresort. For more information about maximum aspect ratios, see\nDeclare\nRestricted Screen Support\n.\nAdd\nmulti-window support\nto help your app increase productivity,\nand to manage\nmultiple displays\n.\nIf a great minimized app experience would improve the user experience,\nadd support for\nPicture-in-Picture\n.\nOptimize for devices with display cutout.\nDon't assume status bar height. Instead, use\nWindowInsets\nand\nView.OnApplyWindowInsetsListener\n. To learn more, see\nthe\ndroidcon NYC 2017\nvideo.\nfor an explanation.\nDon't assume that the app has the entire window. Instead, confirm\nits location by using\nView.getLocationInWindow()\n, not\nView.getLocationOnScreen()\n.\n*   When handling\nMotionEvent\n, use\nMotionEvent.getX()\nand\nMotionEvent.getY()\n, not\nMotionEvent.getRawX()\n,\nMotionEvent.getRawY()\n.\nCheck and update your SDKs and libraries\nMake sure that your third-party SDK dependencies support API 31: Some SDK\nproviders publish it in their manifest; others will require additional\ninvestigation. If you use an SDK that doesn't support API 31, make it a priority\nto work with the SDK provider to resolve the issue.\nAdditionally, note that your app or game's\ntargetSdkVersion\nmay restrict\naccess to private Android platform libraries; see\nNDK Apps Linking to Platform\nLibraries\nfor details.\nYou should also verify any restrictions that may exist in the version of the\nAndroid Support Library that you're using. As always, you must ensure\ncompatibility between the major version of Android Support Library and your\napp's\ncompileSdkVersion\n.\nWe recommend that you choose a\ntargetSdkVersion\nsmaller than or equal to the\nSupport Library's major version. We encourage you to update to a recent\ncompatible Support Library in order to take advantage of the latest\ncompatibility features and bug fixes.\nTest your app\nAfter you update your app's API level and features as appropriate, you should\ntest some core use cases. The following suggestions are not exhaustive, but aim\nto guide your testing process. We suggest testing:\nThat your app compiles to API 29 without errors or warnings.\nThat your app has a strategy for cases where the user rejects permission\nrequests, and prompts the user for permissions. To do so:\nGo to your app's App Info screen, and disable each permission.\nOpen the app and ensure no crashes.\nPerform core use case tests and ensure required permissions are\nre-prompted.\nHandles Doze with expected results and no errors.\nUsing adb, place your test device into Doze while your app is running.\nTest any use cases that trigger Firebase Cloud Messaging messages.\nTest any use cases that use Alarms or Jobs.\nEliminate any dependencies on background services.\nSet your app into App Standby\nTest any use cases that trigger Firebase Cloud Messaging messages.\nTest any use cases that use Alarms.\nHandles new photos / video being taken\nCheck that your app\nhandles the restricted\nACTION_NEW_PICTURE\nand\nACTION_NEW_VIDEO\nbroadcasts\ncorrectly (that is, moved to JobScheduler jobs).\nEnsure that any critical use cases that depend on these events still\nwork.\nHandles sharing files to other apps\n-   Test any use case that shares file data with any other app (even\nanother app by the same developer)\nTest the content is visible in the other app and doesn't trigger\ncrashes.\nFurther information\nOpt in to emails in the Google Play Console\nso that we can\nsend you important updates and announcements from Android and Google Play,\nincluding our monthly partner newsletter.\nContent and code samples on this page are subject to the licenses described in the\nContent License\n. Java and OpenJDK are trademarks or registered trademarks of Oracle and/or its affiliates.\nLast updated 2026-11-19 UTC.",
-  "changed_at": "01 Dec 2026",
+  "hash": "0e84c2c1799900e00e3547ee4297344abe8b18adfc4cb69e31fb4bcad696e0fb",
+  "text": "Android Developers\nGoogle Play\nOther Play guides\nMeet Google Play's target API level requirement\nStay organized with collections\nSave and categorize content based on your preferences.\nWhen you upload an APK, it must meet Google Play's\ntarget API level\nrequirements\n.\nStarting August 31 2026:\nNew apps and app updates must target Android 16 (API level 36) or higher to be\nsubmitted to Google Play; except for Wear OS and Android Automotive OS apps,\nwhich must target Android 15 (API level 35) or higher, and Android TV and\nAndroid XR apps, which must target Android 14 (API level 34) or higher.\nExisting apps must target Android 15 (API level 35) or higher to remain\navailable to new users on devices running Android OS higher than your app's\ntarget API level. Apps that target Android 14 (API level 34) or lower,\nincluding Android 13 (API level 33) or lower for Wear OS, Android TV, and\nAndroid XR, and Android 12 (API level 31) or lower for Android\nAutomotive OS, will only be available on devices running Android OS that\nare the same or lower than your app's target API level.\nIf you need more time to update your app, you'll be able to request an\nextension to November 1, 2026. You'll be able to access your app's extension\nforms in Play Console later this year.\nExceptions to these requirements include:\nPermanently private apps that are restricted to users in a specific\norganization and intended for internal distribution only.\nNote:\nOut-of-date apps are unavailable to new users of devices that run newer\nversions of Android. For more information, see the \"App availability\nrequirements\" section in the\nTarget API level requirements for Google Play\napps\narticle in the Play Console Help.\nWhy target newer SDKs?\nEvery new Android version introduces changes that bring security and performance\nimprovements and enhance the Android user experience. Some of these changes only\napply to apps that explicitly declare support through their\ntargetSdkVersion\nmanifest attribute (also known as the target API level).\nConfiguring your app to target a recent API level ensures that users can benefit\nfrom these improvements, while your app can still run on older Android versions.\nTargeting a recent API level also allows your app to take advantage of the\nplatform's\nlatest features\nto delight your users. Furthermore, as of\nAndroid 10 (API level 29), users\nsee a warning\nwhen they start an app for\nthe first time if the app targets Android 5.1 (API level 22) or lower.\nThis document highlights important points you need to know in updating your\ntarget API level to meet the\nGoogle Play requirement\n. See the instructions\nin the following sections, depending on which version you are migrating to.\nNote:\nIf your Gradle file contains manifest entries, you can confirm or change\nthe current value of\ntargetSdkVersion\nin your app's Gradle file, as described\nin\nConfigure your build\n. Alternatively, you can use the\nandroid:targetSdkVersion\nattribute in the manifest file, as described in the\ndocumentation for the\n<uses-sdk>\nmanifest element.\nMigrate from Android 12 and higher (API level 31) to a more recent version\nTo update your app to target a more recent version of Android, follow the\nrelevant behavior changes list:\nAndroid 13 behavior changes\nAndroid 14 behavior changes\nAndroid 15 behavior changes\nAndroid 16 behavior changes\nMigrate from Android 11 (API level 30) to Android 12 (API level 31)\nSecurity and Permissions\nBluetooth\n: You must replace declarations for the\nBLUETOOTH\nand\nBLUETOOTH_ADMIN\npermissions with\nBLUETOOTH_SCAN\n,\nBLUETOOTH_ADVERTISE\n, or\nBLUETOOTH_CONNECT\npermissions. You\nno longer need to make\nLOCATION\nruntime permission requests for Bluetooth\noperations.\nLocation: Users can request apps to retrieve only approximate location\ninformation. You must request the\nACCESS_COARSE_LOCATION\npermission\nany time you request\nACCESS_FINE_LOCATION\n.\nIntent filters: If your app contains\nactivities\n,\nservices\n,\nor\nbroadcast receivers\nthat use\nintent filters\n, you must\nexplicitly declare the\nandroid:exported\nattribute for these\ncomponents.\nHibernation: Apps may be put into hibernation mode if they are not used over\na period of time. In hibernation mode your app's runtime permissions and\ncache are reset, and you can't run jobs or alerts. You can check your\napp's\nhibernation status\n.\nPending intent mutability\n: You must specify the mutability of each\nPendingIntent object that your app creates.\nUser Experience\nCustom notifications\n: Notifications with custom content views will no\nlonger use the full notification area; instead, the system applies a\nstandard template. This template ensures that custom notifications have the\nsame decoration as other notifications in all states. This behavior is\nnearly identical to the behavior of\nNotification.DecoratedCustomViewStyle\n.\nAndroid App Links verification changes\n: When using Android App Link\nverification, make sure that your intent filters include the BROWSABLE\ncategory and support the HTTPS scheme.\nPerformance\nForeground service launch restrictions\n: To target Android 12 or\nhigher, your app can't start foreground services while it runs in the\nbackground, except for a few special cases. If an app attempts to start a\nforeground service while running in the background, an exception occurs\n(except for the few special cases).\nConsider using WorkManager to schedule and start\nexpedited work\nwhile\nyour app runs in the background. To complete time-sensitive actions that the\nuser requests, start foreground services within an exact alarm.\nNotification trampoline restrictions\n: When users tap notifications,\nsome apps respond by launching an app component that starts the activity\nthat the user sees and interacts with. This app component is known as a\nnotification trampoline.\nApps must not start activities from services or broadcast receivers that are\nused as notification trampolines. After a user taps on a notification or\naction button within the notification, your app cannot call\nstartActivity()\ninside of a service or broadcast receiver.\nView the complete set of\nchanges that affect apps targeting Android 12 (API\nlevel 31)\n.\nMigrate from lower than Android 11 (API level 30)\nSelect the version of Android you will be migrating from:\nMigrate to Android 5 (API level 21)\nSee the respective Behavior Changes page for each of the following releases to ensure your that your app has accounted for changes introduced in these releases:\nAndroid 5.0 (API level 21)\nAndroid 4.4 (API level 19)\n.\nAndroid 4.1.x (API level 16)\n.\nContinue by following the instructions in the next section.\nMigrate to Android 6 (API level 23)\nThe following considerations apply to apps targeting Android 6.0 and higher versions of the platform:\nRuntime Permissions\nDangerous permissions are only granted at runtime. Your UI flows must provide affordances for granting these permissions.\nWherever possible, ensure your app is prepared to handle rejection of permission requests. For example, if a user declines a request to access the device's GPS, ensure your app has another way to proceed.\nFor an exhaustive list of changes introduced in Android 6.0 (API level 23), see the\nBehavior Changes\npage for that version of the platform.\nContinue by following the instructions in the next section.\nMigrate to Android 7 (API level 24)\nThe following considerations apply to apps targeting Android 7.0 and higher versions of the platform:\nDoze and App Standby\nDesign for behaviors described in\nOptimizing for Doze and App Standby\n, which encompasses incremental changes introduced across several platform releases.\nWhen a device is in Doze and App Standby Mode, the system behaves as follows:\nRestricts network access\nDefers alarms, syncs, and jobs\nRestricts GPS and Wi-Fi scans\nRestricts normal-priority\nFirebase Cloud Messaging\nmessages.\nPermission Changes\nThe system restricts access to app private directories.\nExposing a\nfile://\nURI outside of your app triggers a\nFileUriExposedException\n. If you need to share files outside of your app, implement\nFileProvider\nThe system\nforbids linking\nto non-NDK libraries.\nFor an exhaustive list of changes introduced in Android 7.0 (API level 24), see the\nBehavior Changes\npage for that version of the platform.\nContinue by following the instructions in the next section.\nMigrate to Android 8 (API level 26)\nThe following considerations apply to apps targeting Android 8.0 and higher versions of the platform:\nBackground Execution Limits\nThe system restricts services for apps not running in the foreground.\nstartService()\nnow throws an exception when an app tries to invoke it while\nstartService()\nis\nprohibited.\nTo start foreground services, an app must use\nstartForeground()\nand\nstartForegroundService()\n.\nCarefully review the changes made to the JobScheduler API, as documented on the Android 8.0 (API level 26)\nBehavior Changes page\n.\nFirebase Cloud Messaging\nrequires\nversion 10.2.1\nof the\nGoogle Play services SDK\n, or higher.\nWhen using\nFirebase Cloud Messaging\n, message delivery is subject to background execution limits. When background work is necessary upon message receipt, such\nas to perform background data sync, your app should schedule jobs using Firebase Job Dispatcher or JobIntentService instead. For more information, see the\nFirebase Cloud Messaging documentation\n.\nImplicit broadcasts\nImplicit broadcasts are restricted. For information about handling background events, see the documentation for the\nJobScheduler\nAPI.\nBackground Location Limits\nApps running in the background have limited access to location data.\nOn devices with Google Play services, use the\nfused location provider\nto get periodic location\nupdates.\nNotification Channels\nYou should define\nnotification interruption properties\non a per-channel basis.\nYou must assign notifications to a channel for the notifications to appear.\nThis version of the platform supports\nNotificationCompat.Builder\n.\nPrivacy\nANDROID_ID\nis scoped per app signing key.\nFor an exhaustive list of changes introduced in Android 8.0 (API level 26), see the\nBehavior Changes\npage for that version of the platform.\nMigrate from Android 8 (API 26) to Android 9 (API 28)\nPower Management\nApp Standby buckets\nbring new\nbackground restrictions based on app engagement, such as deferred jobs,\nalarms and quotas on high-priority messages\nBattery saver improvements\nincrease the limitations on app standby apps\nForeground service permission\nNeed to request the normal permission\nFOREGROUND_SERVICE\n(not runtime permission)\nPrivacy changes\nLimited access to background sensors\nRestricted access to call logs, now in\nCALL_LOG\npermission group\nRestricted access to phone numbers, requiring\nREAD_CALL_LOG\npermission\nRestricted access to Wi-Fi information\nFor an exhaustive list of changes introduced in Android 9.0 (API level\n28), see\nbehavior\nchanges\n.\nMigrate from Android 9 (API level 28) to Android 10 (API level 29)\nNotifications\nwith a full-screen intent\nNeed to request the normal permission\nUSE_FULL_SCREEN_INTENT\n(not runtime permission).\nSupport for\nfoldables\nand large\nscreen devices\nMultiple activities can now be in the \"resumed\" state at the same time, but only one actually has focus.\nThis change affects\nonResume()\nand\nonPause()\nbehavior.\nNew lifecycle concept of \"topmost resumed\" which can be detected\nby subscribing to\nonTopResumedActivityChanged()\n.\nOnly one activity can be \"topmost resumed.\"\nWhen\nresizeableActivity\nis set to\nfalse\n, apps can additionally specify a\nminAspectRatio\nwhich automatically letterboxes the app on narrower aspect ratios.\nPrivacy changes\nScoped storage\nExternal storage access is limited only to an app-specific\ndirectory and to specific types of media that the app has\ncreated.\nRestricted access to location while the app is in the background,\nrequiring\nACCESS_BACKGROUND_LOCATION\npermission.\nRestricted access to non-resettable identifiers such as IMEI and\nserial number.\nRestricted access to physical activity information such as the\nuser's step count, requiring\nACTIVITY_RECOGNITION\npermission.\nRestricted access to\nsome\ntelephony, Bluetooth, and Wi-Fi APIs\n, requiring\nACCESS_FINE_LOCATION\npermission.\nRestricted access to Wi-Fi settings\nApps can no longer directly enable or disable Wi-Fi and need to\ndo it\nusing\nsettings panels\n.\nRestrictions on initiating a connection to a Wi-Fi network,\nrequiring the use of either\nWifiNetworkSpecifier\nor\nWifiNetworkSuggestion\n.\nMigrate from Android 10 (API level 29) to Android 11 (API level 30)\nPrivacy\nScoped storage enforcement\n: Apps should adopt the scoped storage model where app-specific, media, and other file types are saved and accessed using dedicated locations.\nPermissions auto-reset\n: If users\nhaven't interacted with an app for a few months, the system auto-resets the app's sensitive permissions.\nThis shouldn't affect most apps. If your app primarily works in the background without user interactions, you may\nconsider\nrequesting users to disable\nauto reset.\nBackground location access\n: Apps must\nrequest foreground and background location permission separately.\nGranting access to background location permission can only be done in app settings\ninstead of runtime permission dialogs.\nPackage Visibility\n: When an app queries\nfor the list of installed apps and services on the device, the returned list is filtered.\nIf you use\nText-to-speech\nor\nSpeech Recognition\nservices,\nyou will need to add queries elements for services to the manifest file.\nSecurity\nCompressed `resource.arsc` files\nare no longer supported\nAPK Signature Scheme v2 now required.\nFor backward compatibility reasons, developers should also continue to sign with APK Signature Scheme v1.\nNon-SDK interface restriction. Using non-SDK interfaces is not recommended for apps targeting API level 30,\nas some of these non-SDK interfaces are now blocked. See\nNon-SDK interfaces that\nare now blocked in Android 11\nfor a comprehensive list of blocked non-SDK interfaces.\nFor an exhaustive list of changes introduced in Android 11 (API level 30), see\nthe\nBehavior Changes\npage.\nContinue to update to API 31 by following the instructions in\nthe previous section\n.\nModernize your apps\nAs you update the target API level for your apps, consider adopting recent\nplatform features to modernize your apps and delight your users.\nConsider using\nCameraX\n, which is in Beta, to make the most of using\nthe camera.\nUse\nJetpack\ncomponents to help you follow best practices, free you\nfrom writing boilerplate code, and simplify complex tasks so that you can\nfocus on the code you care about.\nUse\nKotlin\nto write better apps faster, and with less code.\nEnsure you are following\nprivacy\nrequirements and best practices.\nAdd\ndark theme\nsupport to your apps.\nAdd\ngesture navigation\nsupport to your apps.\nMigrate your app\nfrom Google Cloud Messaging (GCM) to the latest\nversion of Firebase Cloud Messaging.\nTake advantage of advanced window management.\nSupport larger aspect ratios (more than 16:9) to take advantage of\nrecent advances in hardware. Ensure that your app resizes to fill the\navailable screen space. Only declare a maximum aspect ratio as a last\nresort. For more information about maximum aspect ratios, see\nDeclare\nRestricted Screen Support\n.\nAdd\nmulti-window support\nto help your app increase productivity,\nand to manage\nmultiple displays\n.\nIf a great minimized app experience would improve the user experience,\nadd support for\nPicture-in-Picture\n.\nOptimize for devices with display cutout.\nDon't assume status bar height. Instead, use\nWindowInsets\nand\nView.OnApplyWindowInsetsListener\n. To learn more, see\nthe\ndroidcon NYC 2017\nvideo.\nfor an explanation.\nDon't assume that the app has the entire window. Instead, confirm\nits location by using\nView.getLocationInWindow()\n, not\nView.getLocationOnScreen()\n.\n*   When handling\nMotionEvent\n, use\nMotionEvent.getX()\nand\nMotionEvent.getY()\n, not\nMotionEvent.getRawX()\n,\nMotionEvent.getRawY()\n.\nCheck and update your SDKs and libraries\nMake sure that your third-party SDK dependencies support API 31: Some SDK\nproviders publish it in their manifest; others will require additional\ninvestigation. If you use an SDK that doesn't support API 31, make it a priority\nto work with the SDK provider to resolve the issue.\nAdditionally, note that your app or game's\ntargetSdkVersion\nmay restrict\naccess to private Android platform libraries; see\nNDK Apps Linking to Platform\nLibraries\nfor details.\nYou should also verify any restrictions that may exist in the version of the\nAndroid Support Library that you're using. As always, you must ensure\ncompatibility between the major version of Android Support Library and your\napp's\ncompileSdkVersion\n.\nWe recommend that you choose a\ntargetSdkVersion\nsmaller than or equal to the\nSupport Library's major version. We encourage you to update to a recent\ncompatible Support Library in order to take advantage of the latest\ncompatibility features and bug fixes.\nTest your app\nAfter you update your app's API level and features as appropriate, you should\ntest some core use cases. The following suggestions are not exhaustive, but aim\nto guide your testing process. We suggest testing:\nThat your app compiles to API 29 without errors or warnings.\nThat your app has a strategy for cases where the user rejects permission\nrequests, and prompts the user for permissions. To do so:\nGo to your app's App Info screen, and disable each permission.\nOpen the app and ensure no crashes.\nPerform core use case tests and ensure required permissions are\nre-prompted.\nHandles Doze with expected results and no errors.\nUsing adb, place your test device into Doze while your app is running.\nTest any use cases that trigger Firebase Cloud Messaging messages.\nTest any use cases that use Alarms or Jobs.\nEliminate any dependencies on background services.\nSet your app into App Standby\nTest any use cases that trigger Firebase Cloud Messaging messages.\nTest any use cases that use Alarms.\nHandles new photos / video being taken\nCheck that your app\nhandles the restricted\nACTION_NEW_PICTURE\nand\nACTION_NEW_VIDEO\nbroadcasts\ncorrectly (that is, moved to JobScheduler jobs).\nEnsure that any critical use cases that depend on these events still\nwork.\nHandles sharing files to other apps\n-   Test any use case that shares file data with any other app (even\nanother app by the same developer)\nTest the content is visible in the other app and doesn't trigger\ncrashes.\nFurther information\nOpt in to emails in the Google Play Console\nso that we can\nsend you important updates and announcements from Android and Google Play,\nincluding our monthly partner newsletter.\nContent and code samples on this page are subject to the licenses described in the\nContent License\n. Java and OpenJDK are trademarks or registered trademarks of Oracle and/or its affiliates.\nLast updated 2026-12-01 UTC.",
+  "changed_at": "02 Dec 2026",
   "latest": {
-   "title": "Watching page — last change detected 01 Dec 2026",
+   "title": "Watching page — last change detected 02 Dec 2026",
    "link": "https://developer.android.com/google/play/requirements/target-sdk",
    "date": ""
   },
@@ -2083,6 +2085,7 @@
  },
  "customerio-ios": {
   "seen": [
+   "tag:github.com,2008:Repository/355691505/5.4.1",
    "tag:github.com,2008:Repository/355691505/5.4.0",
    "tag:github.com,2008:Repository/355691505/5.3.2",
    "tag:github.com,2008:Repository/355691505/5.3.1",
@@ -2107,15 +2110,15 @@
   ],
   "recent": [
    {
-    "title": "5.4.0",
-    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.4.0",
-    "date": "30 Nov 2026"
+    "title": "5.4.1",
+    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.4.1",
+    "date": "01 Dec 2026"
    }
   ],
   "latest": {
-   "title": "5.4.0",
-   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.4.0",
-   "date": "30 Nov 2026"
+   "title": "5.4.1",
+   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.4.1",
+   "date": "01 Dec 2026"
   },
   "fails": 0
  }
