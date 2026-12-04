@@ -486,11 +486,13 @@
    "79ee05ca6b5c4ca8325924efc783b5f70a96d2d6",
    "bc24e39c8703a9c15ed357f6ef4d6e457241ec2b",
    "6ba1805b15092e895b3fe58b6f76949086b7138c",
+   "290cfc47726a9f1f0ce562ef1b96c8fdcc7833fa",
    "65652883e00bbcfeb77528277cf772748e6325b7",
    "3610d5b5a3f7ea0053b090b810cc6f6c87072dbc",
    "ec30bf3b97d1ad2c9d1eb7970f46290ff391085d",
-   "9eeee8900eedfbcefb00091781a31a4b71ff2c72",
    "e48741e65a55c9690e09c1012bf6ada01d70e3d0",
+   "9eeee8900eedfbcefb00091781a31a4b71ff2c72",
+   "2c0214a01e30500a9187fa68c99129e4f979ae09",
    "02fbfdb52106de552ec55e126a227ff076503bd8",
    "97a1e5577fde870baff54e71912d88a1883a4d28",
    "9953e1203be0531ee0af2ae61a15f4e8d0245df5",
@@ -523,13 +525,13 @@
    "21b88d24f9845b17fbba2acb0a94a1c411047823",
    "8d87281fee35ce70ce9f62028fab711475db164d",
    "8fc9a06be8cab25bae6669e96c6473607341d375",
-   "74978cbf8264dd33316adccde02037561032d1f3",
+   "d6ad4dee49828e07cc5cc9c05984fc83d63c1e38",
    "06e6971a654c8c126e35f837d2e4e6680c47ccef",
-   "d9f794faa529d0d738502dc54db3b45b0ca8ec26",
    "bf59030bb3eb0723d43e357eae434dc50bbba9e8",
+   "d9f794faa529d0d738502dc54db3b45b0ca8ec26",
+   "74978cbf8264dd33316adccde02037561032d1f3",
    "8570247c9d0753b5992a492a673471d8c640f007",
    "f0f8dee6135a51e6931c014a23fef5b3edd1da8d",
-   "d6ad4dee49828e07cc5cc9c05984fc83d63c1e38",
    "25399461a546310607d7cce4fb1174dabc7bbbf7",
    "19962168bf7d399998b1d64f99ff87371a6847c5",
    "b4b62f69de1db70e56aa6d73139ff7b1a812b840",
@@ -780,9 +782,7 @@
    "6ba2a107a04072590a435b13e2f61e9cf13fd038",
    "ca48d2dd1dfd8e1869a0828825a2252de7d2e3b9",
    "5f7cc29347b77dc2fb7a24796f89ed42a87a1102",
-   "2c1cc5264a1a47f97b83cfeb2fd7b3c8a251fe62",
-   "fe1d39fc117e911e70b37b23772651cf0ca16a65",
-   "4e21c44f007a5507f0503396ee8c4aa983ee71e4"
+   "2c1cc5264a1a47f97b83cfeb2fd7b3c8a251fe62"
   ],
   "recent": [
    {
@@ -801,6 +801,11 @@
     "date": "02 Dec 2026"
    },
    {
+    "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-aws-ops-agent-for-networking-preview/",
+    "date": "02 Dec 2026"
+   },
+   {
     "title": "AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
     "date": "02 Dec 2026"
@@ -816,23 +821,18 @@
     "date": "02 Dec 2026"
    },
    {
-    "title": "AWS Ops Agent  adds constellations for cross-team incident response",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
-    "date": "02 Dec 2026"
-   },
-   {
     "title": "AWS Ops Agent integrates with Well-Architected optimization",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
     "date": "02 Dec 2026"
    },
    {
-    "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+    "title": "AWS Ops Agent  adds constellations for cross-team incident response",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
     "date": "02 Dec 2026"
    },
    {
-    "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
+    "title": "AWS CodeDeploy agent now supports macOS",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-codedeploy-agent-now-supports-macos/",
     "date": "02 Dec 2026"
    }
   ],
@@ -843,7 +843,7 @@
   },
   "fails": 0,
   "pending": [],
-  "digest_date": "03 Dec 2026"
+  "digest_date": "04 Dec 2026"
  },
  "apple-dev-releases": {
   "seen": [
@@ -1112,6 +1112,7 @@
  },
  "android-dev-blog": {
   "seen": [
+   "tag:developer.android.com,2026-12-04:/blog/posts/the-first-beta-of-android-18",
    "tag:developer.android.com,2026-12-03:/blog/posts/android-17-qpr-2-is-live-in-aosp",
    "tag:developer.android.com,2026-12-02:/blog/posts/vulkan-high-performance-android-gaming",
    "tag:developer.android.com,2026-11-19:/blog/posts/android-developer-verification-2027",
@@ -1153,15 +1154,15 @@
   ],
   "recent": [
    {
-    "title": "Android 17 QPR2 is live in AOSP",
-    "link": "https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp",
-    "date": "03 Dec 2026"
+    "title": "The first beta of Android 18",
+    "link": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+    "date": "04 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Android 17 QPR2 is live in AOSP",
-   "link": "https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp",
-   "date": "03 Dec 2026"
+   "title": "The first beta of Android 18",
+   "link": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+   "date": "04 Dec 2026"
   },
   "fails": 0
  },
@@ -2027,8 +2028,8 @@
  },
  "firebase-ios": {
   "seen": [
-   "tag:github.com,2008:Repository/89033556/CocoaPods-13.3.0.nightly",
    "tag:github.com,2008:Repository/89033556/CocoaPods-13.3.0",
+   "tag:github.com,2008:Repository/89033556/CocoaPods-13.3.0.nightly",
    "tag:github.com,2008:Repository/89033556/CocoaPods-13.3.0-beta",
    "tag:github.com,2008:Repository/89033556/CocoaPods-13.2.0.nightly",
    "tag:github.com,2008:Repository/89033556/13.2.0",
