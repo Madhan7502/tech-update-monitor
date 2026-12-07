@@ -490,9 +490,9 @@
    "6ba1805b15092e895b3fe58b6f76949086b7138c",
    "290cfc47726a9f1f0ce562ef1b96c8fdcc7833fa",
    "65652883e00bbcfeb77528277cf772748e6325b7",
+   "e48741e65a55c9690e09c1012bf6ada01d70e3d0",
    "3610d5b5a3f7ea0053b090b810cc6f6c87072dbc",
    "ec30bf3b97d1ad2c9d1eb7970f46290ff391085d",
-   "e48741e65a55c9690e09c1012bf6ada01d70e3d0",
    "9eeee8900eedfbcefb00091781a31a4b71ff2c72",
    "2c0214a01e30500a9187fa68c99129e4f979ae09",
    "015c8e38866a401910c631a6566afc880a781562",
@@ -503,11 +503,11 @@
    "ff93e417ac365c45311a1907c0598300cb8d8219",
    "f0e3f49a7ddcb56f2cc754f1059ed7e77c84cf7f",
    "8e73e95db6c21d7866e3aadc4c7c8a3b69a22527",
-   "a33d039b3d4f2fdf94e419052f63871baba8053e",
-   "cb92a308c4ab20e52573869ae3703f1449149d08",
    "43918637c45be14418a3f45f66758e6dfda20553",
    "bb0382b63ccbe2feb24702a414bd9c5ba54812db",
    "a986abb82ce2a730000b463b25e15caf2dcf5bdd",
+   "cb92a308c4ab20e52573869ae3703f1449149d08",
+   "a33d039b3d4f2fdf94e419052f63871baba8053e",
    "ff2d869430eec35af26c94f67950bf37fd489565",
    "70267e2cd21e1a2991f3edce2315cd328ab533fa",
    "68f9e6adc8977d33981f5479d9df7fd4c9039687",
@@ -518,12 +518,12 @@
    "fa7475d21ad992c9f939bb0b8b2cfc812a7b94c2",
    "47dffed795df052844457ef79bae328d8aaf424d",
    "ea4dbd9f11c2096d1078d11a13a07fc0c2122e98",
-   "e484979145977753aae6ba042b16c3fd11afe88a",
    "cb303bfff5ba475343806dbf0fbb88168a2b7fb5",
    "871b0110d0bc3ae8e583d91578823c335aca87fd",
    "f94e69b81441c96632b63a21c0526a6fb3abd507",
    "846c677c9ac28b23864fc6ad05cdfbc95200f4b1",
    "dafc15a2052624671080cc7bb0d7f185cfa06a10",
+   "e484979145977753aae6ba042b16c3fd11afe88a",
    "21b88d24f9845b17fbba2acb0a94a1c411047823",
    "8d87281fee35ce70ce9f62028fab711475db164d",
    "8fc9a06be8cab25bae6669e96c6473607341d375",
@@ -821,6 +821,11 @@
     "date": "02 Dec 2026"
    },
    {
+    "title": "AWS Ops Agent integrates with Well-Architected optimization",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+    "date": "02 Dec 2026"
+   },
+   {
     "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
     "date": "02 Dec 2026"
@@ -828,11 +833,6 @@
    {
     "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
-    "date": "02 Dec 2026"
-   },
-   {
-    "title": "AWS Ops Agent integrates with Well-Architected optimization",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
     "date": "02 Dec 2026"
    }
   ],
