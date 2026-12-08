@@ -286,6 +286,7 @@
  },
  "python-insider": {
   "seen": [
+   "https://blog.python.org/2026/12/python-3153-31411/",
    "https://blog.python.org/2026/11/transifex-sponsors-python-docs/",
    "https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/",
    "https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/",
@@ -342,15 +343,15 @@
   ],
   "recent": [
    {
-    "title": "XTM Transifex sponsors Python’s documentation translations",
-    "link": "https://blog.python.org/2026/11/transifex-sponsors-python-docs/",
-    "date": "16 Nov 2026"
+    "title": "Python 3.15.3 and 3.14.11 are out",
+    "link": "https://blog.python.org/2026/12/python-3153-31411/",
+    "date": "08 Dec 2026"
    }
   ],
   "latest": {
-   "title": "XTM Transifex sponsors Python’s documentation translations",
-   "link": "https://blog.python.org/2026/11/transifex-sponsors-python-docs/",
-   "date": "16 Nov 2026"
+   "title": "Python 3.15.3 and 3.14.11 are out",
+   "link": "https://blog.python.org/2026/12/python-3153-31411/",
+   "date": "08 Dec 2026"
   },
   "fails": 0
  },
@@ -382,6 +383,7 @@
    "7bedd81a1a73f1fd322a17bc65eeed2521941b93",
    "cfeba5977006e50e5ee07f6e8c4c73579bb43580",
    "e81362c00ed482c70f5cb588e981b967d9fc9da2",
+   "471b8a55f905a6997b7ba012273a1553373dd6c9",
    "d3adfc1fe68bc634cee1e4a3f237a01374373147",
    "c8658ed4fd285ad5eb27affa0f1faed90b789c5f",
    "994733f2d9a910e2112e532a60bd1f6cae666b03",
@@ -469,15 +471,15 @@
   ],
   "recent": [
    {
-    "title": "CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew",
-    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/",
-    "date": "03 Dec 2026"
+    "title": "CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package",
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/",
+    "date": "08 Dec 2026"
    }
   ],
   "latest": {
-   "title": "CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew",
-   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/",
-   "date": "03 Dec 2026"
+   "title": "CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package",
+   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/",
+   "date": "08 Dec 2026"
   },
   "fails": 0
  },
@@ -510,11 +512,11 @@
    "ec30bf3b97d1ad2c9d1eb7970f46290ff391085d",
    "9eeee8900eedfbcefb00091781a31a4b71ff2c72",
    "2c0214a01e30500a9187fa68c99129e4f979ae09",
-   "02fbfdb52106de552ec55e126a227ff076503bd8",
+   "015c8e38866a401910c631a6566afc880a781562",
    "97a1e5577fde870baff54e71912d88a1883a4d28",
+   "02fbfdb52106de552ec55e126a227ff076503bd8",
    "9953e1203be0531ee0af2ae61a15f4e8d0245df5",
    "d11e5512d8f189649bdee5375cf58bb6bb3223da",
-   "015c8e38866a401910c631a6566afc880a781562",
    "ff93e417ac365c45311a1907c0598300cb8d8219",
    "f0e3f49a7ddcb56f2cc754f1059ed7e77c84cf7f",
    "8e73e95db6c21d7866e3aadc4c7c8a3b69a22527",
@@ -542,8 +544,8 @@
    "21b88d24f9845b17fbba2acb0a94a1c411047823",
    "8d87281fee35ce70ce9f62028fab711475db164d",
    "8fc9a06be8cab25bae6669e96c6473607341d375",
-   "d6ad4dee49828e07cc5cc9c05984fc83d63c1e38",
    "74978cbf8264dd33316adccde02037561032d1f3",
+   "d6ad4dee49828e07cc5cc9c05984fc83d63c1e38",
    "06e6971a654c8c126e35f837d2e4e6680c47ccef",
    "d9f794faa529d0d738502dc54db3b45b0ca8ec26",
    "bf59030bb3eb0723d43e357eae434dc50bbba9e8",
@@ -1020,6 +1022,7 @@
  },
  "apple-dev-news": {
   "seen": [
+   "https://developer.apple.com/news/?id=z7a901rb",
    "https://developer.apple.com/news/?id=asa-winners-2026",
    "https://developer.apple.com/news/?id=4o5ie73a",
    "https://developer.apple.com/news/?id=oqng0zjk",
@@ -1095,15 +1098,15 @@
   ],
   "recent": [
    {
-    "title": "App Store Award winners announced",
-    "link": "https://developer.apple.com/news/?id=asa-winners-2026",
-    "date": "03 Dec 2026"
+    "title": "Hello Developer: December 2026",
+    "link": "https://developer.apple.com/news/?id=z7a901rb",
+    "date": "08 Dec 2026"
    }
   ],
   "latest": {
-   "title": "App Store Award winners announced",
-   "link": "https://developer.apple.com/news/?id=asa-winners-2026",
-   "date": "03 Dec 2026"
+   "title": "Hello Developer: December 2026",
+   "link": "https://developer.apple.com/news/?id=z7a901rb",
+   "date": "08 Dec 2026"
   },
   "fails": 0
  },
@@ -1120,6 +1123,7 @@
  },
  "android-dev-blog": {
   "seen": [
+   "tag:developer.android.com,2026-12-08:/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
    "tag:developer.android.com,2026-12-07:/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
    "tag:developer.android.com,2026-12-04:/blog/posts/the-first-beta-of-android-18",
    "tag:developer.android.com,2026-12-03:/blog/posts/android-17-qpr-2-is-live-in-aosp",
@@ -1163,15 +1167,15 @@
   ],
   "recent": [
    {
-    "title": "How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager",
-    "link": "https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
-    "date": "07 Dec 2026"
+    "title": "Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API",
+    "link": "https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
+    "date": "08 Dec 2026"
    }
   ],
   "latest": {
-   "title": "How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager",
-   "link": "https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
-   "date": "07 Dec 2026"
+   "title": "Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API",
+   "link": "https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
+   "date": "08 Dec 2026"
   },
   "fails": 0
  },
@@ -1391,10 +1395,11 @@
    "9.5.32",
    "9.5.33",
    "9.5.34",
-   "9.6.0"
+   "9.6.0",
+   "9.6.1"
   ],
   "latest": {
-   "title": "Latest stable version: 9.6.0",
+   "title": "Latest stable version: 9.6.1",
    "link": "https://developer.android.com/build/shrink-code",
    "date": ""
   },
@@ -1580,6 +1585,7 @@
  },
  "stripe-node": {
   "seen": [
+   "tag:github.com,2008:Repository/2471804/v23.3.0",
    "tag:github.com,2008:Repository/2471804/v23.3.0-alpha.2",
    "tag:github.com,2008:Repository/2471804/v23.3.0-beta.1",
    "tag:github.com,2008:Repository/2471804/v23.3.0-alpha.1",
@@ -1602,15 +1608,15 @@
   ],
   "recent": [
    {
-    "title": "v23.2.0",
-    "link": "https://github.com/stripe/stripe-node/releases/tag/v23.2.0",
-    "date": "19 Nov 2026"
+    "title": "v23.3.0",
+    "link": "https://github.com/stripe/stripe-node/releases/tag/v23.3.0",
+    "date": "08 Dec 2026"
    }
   ],
   "latest": {
-   "title": "v23.2.0",
-   "link": "https://github.com/stripe/stripe-node/releases/tag/v23.2.0",
-   "date": "19 Nov 2026"
+   "title": "v23.3.0",
+   "link": "https://github.com/stripe/stripe-node/releases/tag/v23.3.0",
+   "date": "08 Dec 2026"
   },
   "fails": 0
  },
@@ -2108,6 +2114,8 @@
  },
  "customerio-ios": {
   "seen": [
+   "tag:github.com,2008:Repository/355691505/5.4.7",
+   "tag:github.com,2008:Repository/355691505/5.4.6",
    "tag:github.com,2008:Repository/355691505/5.4.5",
    "tag:github.com,2008:Repository/355691505/5.4.4",
    "tag:github.com,2008:Repository/355691505/5.4.3",
@@ -2137,15 +2145,15 @@
   ],
   "recent": [
    {
-    "title": "5.4.5",
-    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.4.5",
-    "date": "03 Dec 2026"
+    "title": "5.4.7",
+    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.4.7",
+    "date": "08 Dec 2026"
    }
   ],
   "latest": {
-   "title": "5.4.5",
-   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.4.5",
-   "date": "03 Dec 2026"
+   "title": "5.4.7",
+   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.4.7",
+   "date": "08 Dec 2026"
   },
   "fails": 0
  }
