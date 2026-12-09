@@ -485,6 +485,18 @@
  },
  "aws-whats-new": {
   "seen": [
+   "a92ec7f2683b0f0a0b90bb8b3f81089783cf0865",
+   "f783a4a018b1ecadaf6a3169a4243124693b72c7",
+   "651e86b95a3dc27e12d15205bd5d13ee56beec40",
+   "3c9a5bf40b0415a6ec792cf54928f1e252e9ad46",
+   "67092313a872665b1f5d052b0dfb852b820ec9aa",
+   "f2fa77385069438216d188c3d4e19525ac6c2496",
+   "3117ebd322b5386d71b2c98c0ba10961391dc787",
+   "97fef54a103d06993b99a2b3c1399af3ee9952e6",
+   "e39d1fd2c183daa03df0d1887af8abddfd813094",
+   "44f91912226ae790ad96674955135cbc33a8c1cd",
+   "b6f4442709ada9d64e5777429bcef1e2afaf9fc0",
+   "ca4ad1c516834f9abd78e4a1825f3bd0fcffcf71",
    "f6abbe5ccc5782690080632faf86da37fd9b2715",
    "8d577a635fb2f65a0dd73f0cd9555b3370548151",
    "ec5ffeaebbe7b32176cc95cbc5824166c69702f3",
@@ -507,11 +519,11 @@
    "6ba1805b15092e895b3fe58b6f76949086b7138c",
    "290cfc47726a9f1f0ce562ef1b96c8fdcc7833fa",
    "65652883e00bbcfeb77528277cf772748e6325b7",
+   "2c0214a01e30500a9187fa68c99129e4f979ae09",
    "e48741e65a55c9690e09c1012bf6ada01d70e3d0",
    "3610d5b5a3f7ea0053b090b810cc6f6c87072dbc",
    "ec30bf3b97d1ad2c9d1eb7970f46290ff391085d",
    "9eeee8900eedfbcefb00091781a31a4b71ff2c72",
-   "2c0214a01e30500a9187fa68c99129e4f979ae09",
    "015c8e38866a401910c631a6566afc880a781562",
    "97a1e5577fde870baff54e71912d88a1883a4d28",
    "02fbfdb52106de552ec55e126a227ff076503bd8",
@@ -772,80 +784,68 @@
    "d64b7591d2687766b24e50a7852f53af51d31824",
    "ca15b1bbf6d7ec86ef578cf963f977d624ceba40",
    "9e727e293e85e1a2299463e33090b98db0be0c28",
-   "f468b118564dc4cafce64d0115a46d23e4b6f1e9",
-   "1f004edcf54d0e0d31304d02efae24cbe457a7a6",
-   "c478ecce87c779564801365fe5d8847944359ece",
-   "88cca09c2dc521d99fac2d308aaa28d4c8f8fb9f",
-   "a48002a9e5df2d4160bcb0c616b103d4e9133c80",
-   "e1bef2d44dc47bb4f0fb93cdefb79d81c40b7a20",
-   "62a6c490dc41e303b203547df6199e019ba38b12",
-   "5d6d07eea3f78b84fa0085c10aac5d6096043d1c",
-   "b21e5267df252850fce81dc1155c37953c8a81d0",
-   "be7f58178e94d384fdacba858b1a672bb1613539",
-   "840fb7d843e7ae31d73427bda6336122086c2af4",
-   "195a65fb0db436d8206a670e1a0bd29fce439b12",
-   "805122235bda3ded247b630fc0332a8e9107aca1"
+   "f468b118564dc4cafce64d0115a46d23e4b6f1e9"
   ],
   "recent": [
    {
-    "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
-    "date": "07 Dec 2026"
+    "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
+    "date": "08 Dec 2026"
    },
    {
-    "title": "AWS Direct Connect announces new location near Columbus, Ohio",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
-    "date": "07 Dec 2026"
+    "title": "Account Resolution Center is now available in AWS Support",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/",
+    "date": "08 Dec 2026"
    },
    {
-    "title": "AWS Quick introduces usage datasets for organization-wide observability",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
-    "date": "07 Dec 2026"
+    "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
+    "date": "08 Dec 2026"
    },
    {
-    "title": "AWS HealthOmics now supports up to 60K run parameters",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
-    "date": "07 Dec 2026"
+    "title": "Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
+    "date": "08 Dec 2026"
    },
    {
-    "title": "AWS HealthOmics now supports runtime Nextflow configuration",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
-    "date": "07 Dec 2026"
+    "title": "Amazon Connect Customer supports information extraction for customer emails",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
+    "date": "08 Dec 2026"
    },
    {
-    "title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
-    "date": "07 Dec 2026"
+    "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
+    "date": "08 Dec 2026"
    },
    {
-    "title": "Introducing the new Amazon Bedrock console",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
-    "date": "07 Dec 2026"
+    "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
+    "date": "08 Dec 2026"
    },
    {
-    "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
-    "date": "07 Dec 2026"
+    "title": "AWS Direct Connect announces 100G expansion near Paris, France",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-digitalrealty-paris",
+    "date": "08 Dec 2026"
    },
    {
-    "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
-    "date": "07 Dec 2026"
+    "title": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
+    "date": "08 Dec 2026"
    },
    {
-    "title": "Amazon Connect Customer now supports multilingual conversational analytics",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
-    "date": "07 Dec 2026"
+    "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+    "date": "08 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
-   "date": "07 Dec 2026"
+   "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
+   "date": "08 Dec 2026"
   },
   "fails": 0,
   "pending": [],
-  "digest_date": "08 Dec 2026"
+  "digest_date": "09 Dec 2026"
  },
  "apple-dev-releases": {
   "seen": [
