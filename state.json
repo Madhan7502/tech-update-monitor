@@ -118,7 +118,7 @@
  },
  "node-security": {
   "seen": [
-   "/blog/vulnerability/december-2026-security-releases?1796212800000",
+   "/blog/vulnerability/december-2026-security-releases?1796774400000",
    "/blog/vulnerability/november-2026-security-releases?1794355200000",
    "/blog/vulnerability/october-2026-security-releases?1792620000000",
    "/blog/vulnerability/july-2026-security-releases?1785283200000",
@@ -178,6 +178,7 @@
    "/blog/vulnerability/jan-2018-spectre-meltdown",
    "/blog/vulnerability/december-2017-security-releases",
    "/blog/vulnerability/openssl-november-2017",
+   "/blog/vulnerability/december-2026-security-releases?1796212800000",
    "/blog/vulnerability/oct-2017-dos",
    "/blog/vulnerability/november-2026-security-releases?1793746800000",
    "/blog/vulnerability/september-2017-path-validation"
@@ -186,18 +187,21 @@
    {
     "title": "Wednesday, December 9, 2026 Security Releases",
     "link": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
-    "date": "02 Dec 2026"
+    "date": "09 Dec 2026"
    }
   ],
   "latest": {
    "title": "Wednesday, December 9, 2026 Security Releases",
    "link": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
-   "date": "02 Dec 2026"
+   "date": "09 Dec 2026"
   },
   "fails": 0
  },
  "node-releases": {
   "seen": [
+   "/blog/release/v26.15.0?1796806656078",
+   "/blog/release/v24.24.0?1796806646532",
+   "/blog/release/v22.24.0?1796806642493",
    "/blog/release/v24.23.0?1796080114608",
    "/blog/release/v26.14.0?1796080098588",
    "/blog/release/v27.0.0-alpha.0.2.0?1795689016201",
@@ -272,15 +276,15 @@
   ],
   "recent": [
    {
-    "title": "Node.js 24.23.0 (LTS)",
-    "link": "https://nodejs.org/en/blog/release/v24.23.0",
-    "date": "30 Nov 2026"
+    "title": "Node.js 26.15.0 (LTS)",
+    "link": "https://nodejs.org/en/blog/release/v26.15.0",
+    "date": "09 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Node.js 24.23.0 (LTS)",
-   "link": "https://nodejs.org/en/blog/release/v24.23.0",
-   "date": "30 Nov 2026"
+   "title": "Node.js 26.15.0 (LTS)",
+   "link": "https://nodejs.org/en/blog/release/v26.15.0",
+   "date": "09 Dec 2026"
   },
   "fails": 0
  },
@@ -485,17 +489,21 @@
  },
  "aws-whats-new": {
   "seen": [
+   "42cd70203eadfde66edd589f85fa9231e7f1bb9b",
+   "eb8998ebd02312ada086241ac94d85acab721ef3",
+   "e3c31d04fd54f07662c91ccb15addae4f90cc902",
    "a92ec7f2683b0f0a0b90bb8b3f81089783cf0865",
    "f783a4a018b1ecadaf6a3169a4243124693b72c7",
    "651e86b95a3dc27e12d15205bd5d13ee56beec40",
    "3c9a5bf40b0415a6ec792cf54928f1e252e9ad46",
+   "75fedb72742a5493364eff3ca4d780c4fadbeeba",
    "67092313a872665b1f5d052b0dfb852b820ec9aa",
    "f2fa77385069438216d188c3d4e19525ac6c2496",
    "3117ebd322b5386d71b2c98c0ba10961391dc787",
    "97fef54a103d06993b99a2b3c1399af3ee9952e6",
    "e39d1fd2c183daa03df0d1887af8abddfd813094",
-   "44f91912226ae790ad96674955135cbc33a8c1cd",
    "b6f4442709ada9d64e5777429bcef1e2afaf9fc0",
+   "44f91912226ae790ad96674955135cbc33a8c1cd",
    "ca4ad1c516834f9abd78e4a1825f3bd0fcffcf71",
    "f6abbe5ccc5782690080632faf86da37fd9b2715",
    "8d577a635fb2f65a0dd73f0cd9555b3370548151",
@@ -507,11 +515,11 @@
    "9b38d87bed54e1f445f3da3d40f27e0cffa29adc",
    "4c79613549d112b461a9624cee9d3d8031f9ff1d",
    "237e8477a41fbd9b1fc1ec2b165540b4a6632581",
-   "eefefc7551c5b9ac4067beee97339cba3a5f83b0",
    "6d75c1c905a6f2cff233d2224921de6572289115",
+   "eefefc7551c5b9ac4067beee97339cba3a5f83b0",
+   "1008bceb5f8a0d8d03f908317877b3c8608125e5",
    "239a4ed6da249041d1f6d0d32e6ac1a242915546",
    "9cb9d5569c3d11c945ca46f1fe475a730da7db6d",
-   "1008bceb5f8a0d8d03f908317877b3c8608125e5",
    "406ce1a17c58d534fa0930de891778fa9fe4df2e",
    "2d5ed4bb7e11fb9339bd46643a85d0590725a14b",
    "79ee05ca6b5c4ca8325924efc783b5f70a96d2d6",
@@ -519,24 +527,24 @@
    "6ba1805b15092e895b3fe58b6f76949086b7138c",
    "290cfc47726a9f1f0ce562ef1b96c8fdcc7833fa",
    "65652883e00bbcfeb77528277cf772748e6325b7",
-   "2c0214a01e30500a9187fa68c99129e4f979ae09",
-   "e48741e65a55c9690e09c1012bf6ada01d70e3d0",
    "3610d5b5a3f7ea0053b090b810cc6f6c87072dbc",
    "ec30bf3b97d1ad2c9d1eb7970f46290ff391085d",
+   "e48741e65a55c9690e09c1012bf6ada01d70e3d0",
    "9eeee8900eedfbcefb00091781a31a4b71ff2c72",
-   "015c8e38866a401910c631a6566afc880a781562",
-   "97a1e5577fde870baff54e71912d88a1883a4d28",
+   "2c0214a01e30500a9187fa68c99129e4f979ae09",
    "02fbfdb52106de552ec55e126a227ff076503bd8",
+   "97a1e5577fde870baff54e71912d88a1883a4d28",
    "9953e1203be0531ee0af2ae61a15f4e8d0245df5",
    "d11e5512d8f189649bdee5375cf58bb6bb3223da",
+   "015c8e38866a401910c631a6566afc880a781562",
    "ff93e417ac365c45311a1907c0598300cb8d8219",
    "f0e3f49a7ddcb56f2cc754f1059ed7e77c84cf7f",
    "8e73e95db6c21d7866e3aadc4c7c8a3b69a22527",
+   "a33d039b3d4f2fdf94e419052f63871baba8053e",
+   "cb92a308c4ab20e52573869ae3703f1449149d08",
    "43918637c45be14418a3f45f66758e6dfda20553",
    "bb0382b63ccbe2feb24702a414bd9c5ba54812db",
    "a986abb82ce2a730000b463b25e15caf2dcf5bdd",
-   "cb92a308c4ab20e52573869ae3703f1449149d08",
-   "a33d039b3d4f2fdf94e419052f63871baba8053e",
    "ff2d869430eec35af26c94f67950bf37fd489565",
    "70267e2cd21e1a2991f3edce2315cd328ab533fa",
    "68f9e6adc8977d33981f5479d9df7fd4c9039687",
@@ -780,13 +788,24 @@
    "14838e985dc5ad7ce8cab53c9c8615631026d66f",
    "ed283d59f8064ee4267113d8c8f71ca342cdee09",
    "57e5d9662829ced41138cd9d655385c2563dbb17",
-   "e7edf120a215bc3c5ba3eb455c05ac6b659984d3",
-   "d64b7591d2687766b24e50a7852f53af51d31824",
-   "ca15b1bbf6d7ec86ef578cf963f977d624ceba40",
-   "9e727e293e85e1a2299463e33090b98db0be0c28",
-   "f468b118564dc4cafce64d0115a46d23e4b6f1e9"
+   "e7edf120a215bc3c5ba3eb455c05ac6b659984d3"
   ],
   "recent": [
+   {
+    "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+    "date": "09 Dec 2026"
+   },
+   {
+    "title": "AWS Transform now validates modernized .NET applications (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
+    "date": "09 Dec 2026"
+   },
+   {
+    "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+    "date": "09 Dec 2026"
+   },
    {
     "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
@@ -808,6 +827,11 @@
     "date": "08 Dec 2026"
    },
    {
+    "title": "Amazon ECS now provides Quick Search in the AWS Management Console",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/",
+    "date": "08 Dec 2026"
+   },
+   {
     "title": "Amazon Connect Customer supports information extraction for customer emails",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
     "date": "08 Dec 2026"
@@ -816,35 +840,36 @@
     "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
     "date": "08 Dec 2026"
-   },
-   {
-    "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
-    "date": "08 Dec 2026"
-   },
-   {
-    "title": "AWS Direct Connect announces 100G expansion near Paris, France",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-digitalrealty-paris",
-    "date": "08 Dec 2026"
-   },
-   {
-    "title": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
-    "date": "08 Dec 2026"
-   },
-   {
-    "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
-    "date": "08 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
-   "date": "08 Dec 2026"
+   "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+   "date": "09 Dec 2026"
   },
   "fails": 0,
-  "pending": [],
+  "pending": [
+   {
+    "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+    "summary": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define d…"
+   },
+   {
+    "title": "AWS Transform now validates modernized .NET applications (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
+    "summary": "Today, AWS announced the preview of validation capabilities for .NET modernization in AWS Transform . AWS Transform now checks that a transformed application behaves like the original by running three types of validation…"
+   },
+   {
+    "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+    "summary": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path bef…"
+   },
+   {
+    "title": "Amazon ECS now provides Quick Search in the AWS Management Console",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/",
+    "summary": "Amazon Elastic Container Service (Amazon ECS) now provides Quick Search in the AWS Management Console, a single entry point to find any Amazon ECS resource by its ID, ARN, or name. With this launch, customers can paste a…"
+   }
+  ],
   "digest_date": "09 Dec 2026"
  },
  "apple-dev-releases": {
@@ -1123,6 +1148,8 @@
  },
  "android-dev-blog": {
   "seen": [
+   "tag:developer.android.com,2026-12-09:/blog/posts/opinionated-build-guidance-for-large-projects",
+   "tag:developer.android.com,2026-12-09:/blog/posts/migrate-views-ui-to-jetpack-compose",
    "tag:developer.android.com,2026-12-08:/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
    "tag:developer.android.com,2026-12-07:/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
    "tag:developer.android.com,2026-12-04:/blog/posts/the-first-beta-of-android-18",
@@ -1167,15 +1194,15 @@
   ],
   "recent": [
    {
-    "title": "Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API",
-    "link": "https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
-    "date": "08 Dec 2026"
+    "title": "Opinionated Build Guidance for Large Projects",
+    "link": "https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects",
+    "date": "09 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API",
-   "link": "https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
-   "date": "08 Dec 2026"
+   "title": "Opinionated Build Guidance for Large Projects",
+   "link": "https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects",
+   "date": "09 Dec 2026"
   },
   "fails": 0
  },
@@ -1202,11 +1229,11 @@
   "fails": 0
  },
  "play-policy": {
-  "hash": "c75bfa428c0ddc93a40de3daa8c019e756679ade95ef7c56c625376b66ee2615",
-  "text": "Providing a safe and trusted experience for everyone\nOur policies are designed to deliver your apps and games safely to billions of people worldwide. Explore this page for information on our policies, read the\nDeveloper Distribution Agreement\n, and find educational resources to get started.\nRecent updates\nExplore our policies and resources below\nRestricted Content\nBefore submitting an app to Google Play, ensure it complies with these content policies and with local laws.\nChild Endangerment\nInappropriate Content\nAge-Restricted Content and Functionality\nFinancial Services\nReal-Money Gambling, Games, and Contests\nIllegal Activities\nUser Generated Content\nHealth Content and Services\nBlockchain-based Content\nAI-Generated Content\nImpersonation\nWhen developers impersonate others or their apps, it misleads users and hurts the developer community. We prohibit apps that mislead users by impersonating someone else.\nImpersonation\nIntellectual Property\nWhen developers copy someone else's work or deceive users, it hurts users and the developer community. Don't rely on misleading or unfair use of other people's work.\nIntellectual Property\nPrivacy, Deception and Device Abuse\nWe're committed to protecting user privacy and providing a safe and secure environment for our users. Apps that are deceptive, malicious, or intended to abuse or misuse any network, device, or personal data are strictly prohibited.\nUser Data\nPermissions\nDevice and Network Abuse\nDeceptive Behavior\nMisrepresentation\nTarget API Level\nUse of SDKs In Apps\nIf you include an SDK in your app, you are responsible for ensuring that their third-party code and practices do not cause your app to violate Google Play Developer Program Policies. It is important to be aware of how the SDKs in your app handle user data and to ensure you know what permissions they use, what data they collect, and why.\nSDK Requirements\nMonetization and Ads\nGoogle Play supports a variety of monetization strategies to benefit developers and users, including paid distribution, in-app products, subscriptions, and ad-based models. To ensure the best user experience, we require you to comply with these policies.\nPayments\nSubscriptions\nAds\nFamilies Self-Certified Ads SDK Program\nStore Listing and Promotion\nThe promotion and visibility of your app dramatically affects store quality. Avoid spammy store listings, low quality promotion, and efforts to artificially boost app visibility on Google Play.\nApp Promotion\nMetadata\nUser Ratings, Reviews, and Installs\nContent Ratings\nNews and Magazines\nSpam, Functionality, and User Experience\nAt a minimum, apps should provide users with a basic degree of functionality and a respectful user experience. Apps that crash, exhibit other behavior that is not consistent with a functional user experience are not allowed on Google Play.\nSpam\nFunctionality, Content, and User Experience\nMalware\nMalware is any code that could put a user, a user's data, or a device at risk. Because Malware is potentially harmful to users, apps containing Malware are strictly prohibited from Google Play.\nMalware\nMobile Unwanted Software (MUwS)\nApps that violate Mobile Unwanted Software principles are potentially harmful to the user experience, and we will take steps to protect users from harmful software.\nMobile Unwanted Software\nAd Fraud\nUnauthorized Use or Imitation of System Functionality\nSocial Engineering\nHostile Downloaders\nFamilies\nBefore submitting an app that targets children to the Google Play Store, you are responsible for ensuring your app is appropriate for children and compliant with all relevant laws.\nFamilies\nFamilies Self-Certified Ads SDK Policy\nOther Programs\nIn addition to compliance with the content policies set out elsewhere in this Policy Center, apps that are designed for other Android experiences and distributed via Google Play may also be subject to program-specific policy requirements. Be sure to review the list below to determine if any of these policies apply to your app.\nAndroid Auto/Automotive\nAndroid Emoji Policy\nAndroid Instant Apps\nAndroid TV\nAndroid XR\nWear OS\nEnforcement\nLearn more about how our policies apply, how we enforce our policies, and how you can manage policy violations.\nPolicy Coverage\nEnforcement Process\nManaging Policy Violations and Appeals\nPlay Console Requirements\nHow Google Play Works for Developers\nLearn more about how Google Play works to help developers succeed.\nHelping Developers Succeed\nApp Discovery and Ranking\nData Access\nAvailability of Features and Services\nLatest Information\nGoogle Play PolicyBytes - October 2026 Update\nLearn more about the policy updates and key reminders we announced in October.\nWatch video\nAccount data transparency and controls\nIn case you missed it, all developers must provide data deletion options for their Data safety section in Play Console by Dec 7, 2023.\nWatch now\nNotes from Google Play: Keeping our platform safe\nDiscover what we're working on to help you navigate privacy and security on Google Play, and build trust with your users.\nWatch now\nResources\nLearn policy on Play Academy\nDive deeper into Google Play policies by taking training on Play Academy.\nTake training\nReview the status of your app\nView compliance information for your app. See if your app has been rejected, removed, or suspended from Google Play.\nView policy status\nGet developer support\nIf you're a developer and you're having issues with Google Play or access to Google Play's services, please let us know.\nGet support\nRequest mediation\n(for EU based developers)\nIf you are a developer based in the EU and you offer goods or services to consumers located in the EU, learn more about how you can resolve disputes with Google Play through mediation.\nLearn more\n(EU only)\nPublisher Content Policy for Google Play Books\nView policy information for Google Play Books concerning publisher content policies, content review, enforcement, and appeals.\nLearn more\nRatings and Reviews Policy for Google Play\nOn this page you can find information about how we calculate ratings and reviews on Google Play, as well as Googleâs policies and enforcement process for posting reviews.\nLearn more\nPrint view\nDeveloper Distribution Agreement",
-  "changed_at": "30 Oct 2026",
+  "hash": "55d2ba10cc8d8a827e73e40f607f103450901082e42033b4561fbb86d7dffd80",
+  "text": "Providing a safe and trusted experience for everyone\nOur policies are designed to deliver your apps and games safely to billions of people worldwide. Explore this page for information on our policies, read the\nDeveloper Distribution Agreement\n, and find educational resources to get started.\nRecent updates\nJump to content\nDeveloper Policy Center\nPlay Console\nJump to content\nDeveloper Policy Center\nRestricted Content\nChild Endangerment\nInappropriate Content\nAge-Restricted Content and Functionality\nFinancial Services\nReal-Money Gambling, Games, and Contests\nIllegal Activities\nUser Generated Content\nHealth Content and Services\nBlockchain-based Content\nAI-Generated Content\nImpersonation\nImpersonation\nIntellectual Property\nIntellectual Property\nPrivacy, Deception and Device Abuse\nUser Data\nPermissions\nDevice and Network Abuse\nDeceptive Behavior\nMisrepresentation\nTarget API Level\nUse of SDKs In Apps\nSDK Requirements\nMonetization and Ads\nPayments\nSubscriptions\nAds\nFamilies Self-Certified Ads SDK Program\nStore Listing and Promotion\nApp Promotion\nMetadata\nUser Ratings, Reviews, and Installs\nContent Ratings\nNews and Magazines\nSpam, Functionality, and User Experience\nSpam\nFunctionality, Content, and User Experience\nMalware\nMalware\nMobile Unwanted Software (MUwS)\nMobile Unwanted Software\nAd Fraud\nUnauthorized Use or Imitation of System Functionality\nSocial Engineering\nHostile Downloaders\nFamilies\nFamilies\nFamilies Self-Certified Ads SDK Policy\nOther Programs\nAndroid Auto/Automotive\nAndroid Emoji Policy\nAndroid Instant Apps\nAndroid TV\nAndroid XR\nWear OS\nEnforcement\nPolicy Coverage\nEnforcement Process\nManaging Policy Violations and Appeals\nPlay Console Requirements\nHow Google Play Works for Developers\nHelping Developers Succeed\nApp Discovery and Ranking\nData Access\nAvailability of Features and Services\nProduct Requirements\nRestricted Content\nChild Endangerment\nInappropriate Content\nAge-Restricted Content and Functionality\nFinancial Services\nReal-Money Gambling, Games, and Contests\nIllegal Activities\nUser Generated Content\nHealth Content and Services\nBlockchain-based Content\nAI-Generated Content\nImpersonation\nImpersonation\nIntellectual Property\nIntellectual Property\nPrivacy, Deception and Device Abuse\nUser Data\nPermissions\nDevice and Network Abuse\nDeceptive Behavior\nMisrepresentation\nTarget API Level\nUse of SDKs In Apps\nSDK Requirements\nMonetization and Ads\nPayments\nSubscriptions\nAds\nFamilies Self-Certified Ads SDK Program\nStore Listing and Promotion\nApp Promotion\nMetadata\nUser Ratings, Reviews, and Installs\nContent Ratings\nNews and Magazines\nSpam, Functionality, and User Experience\nSpam\nFunctionality, Content, and User Experience\nMalware\nMalware\nMobile Unwanted Software (MUwS)\nMobile Unwanted Software\nAd Fraud\nUnauthorized Use or Imitation of System Functionality\nSocial Engineering\nHostile Downloaders\nFamilies\nFamilies\nFamilies Self-Certified Ads SDK Policy\nOther Programs\nAndroid Auto/Automotive\nAndroid Emoji Policy\nAndroid Instant Apps\nAndroid TV\nAndroid XR\nWear OS\nEnforcement\nPolicy Coverage\nEnforcement Process\nManaging Policy Violations and Appeals\nPlay Console Requirements\nHow Google Play Works for Developers\nHelping Developers Succeed\nApp Discovery and Ranking\nData Access\nAvailability of Features and Services\nProduct Requirements\nPlay Console\nExplore our policies and resources below\nRestricted Content\nBefore submitting an app to Google Play, ensure it complies with these content policies and with local laws.\nChild Endangerment\nInappropriate Content\nAge-Restricted Content and Functionality\nFinancial Services\nReal-Money Gambling, Games, and Contests\nIllegal Activities\nUser Generated Content\nHealth Content and Services\nBlockchain-based Content\nAI-Generated Content\nImpersonation\nWhen developers impersonate others or their apps, it misleads users and hurts the developer community. We prohibit apps that mislead users by impersonating someone else.\nImpersonation\nIntellectual Property\nWhen developers copy someone else's work or deceive users, it hurts users and the developer community. Don't rely on misleading or unfair use of other people's work.\nIntellectual Property\nPrivacy, Deception and Device Abuse\nWe're committed to protecting user privacy and providing a safe and secure environment for our users. Apps that are deceptive, malicious, or intended to abuse or misuse any network, device, or personal data are strictly prohibited.\nUser Data\nPermissions\nDevice and Network Abuse\nDeceptive Behavior\nMisrepresentation\nTarget API Level\nUse of SDKs In Apps\nIf you include an SDK in your app, you are responsible for ensuring that their third-party code and practices do not cause your app to violate Google Play Developer Program Policies. It is important to be aware of how the SDKs in your app handle user data and to ensure you know what permissions they use, what data they collect, and why.\nSDK Requirements\nMonetization and Ads\nGoogle Play supports a variety of monetization strategies to benefit developers and users, including paid distribution, in-app products, subscriptions, and ad-based models. To ensure the best user experience, we require you to comply with these policies.\nPayments\nSubscriptions\nAds\nFamilies Self-Certified Ads SDK Program\nStore Listing and Promotion\nThe promotion and visibility of your app dramatically affects store quality. Avoid spammy store listings, low quality promotion, and efforts to artificially boost app visibility on Google Play.\nApp Promotion\nMetadata\nUser Ratings, Reviews, and Installs\nContent Ratings\nNews and Magazines\nSpam, Functionality, and User Experience\nAt a minimum, apps should provide users with a basic degree of functionality and a respectful user experience. Apps that crash, exhibit other behavior that is not consistent with a functional user experience are not allowed on Google Play.\nSpam\nFunctionality, Content, and User Experience\nMalware\nMalware is any code that could put a user, a user's data, or a device at risk. Because Malware is potentially harmful to users, apps containing Malware are strictly prohibited from Google Play.\nMalware\nMobile Unwanted Software (MUwS)\nApps that violate Mobile Unwanted Software principles are potentially harmful to the user experience, and we will take steps to protect users from harmful software.\nMobile Unwanted Software\nAd Fraud\nUnauthorized Use or Imitation of System Functionality\nSocial Engineering\nHostile Downloaders\nFamilies\nBefore submitting an app that targets children to the Google Play Store, you are responsible for ensuring your app is appropriate for children and compliant with all relevant laws.\nFamilies\nFamilies Self-Certified Ads SDK Policy\nOther Programs\nIn addition to compliance with the content policies set out elsewhere in this Policy Center, apps that are designed for other Android experiences and distributed via Google Play may also be subject to program-specific policy requirements. Be sure to review the list below to determine if any of these policies apply to your app.\nAndroid Auto/Automotive\nAndroid Emoji Policy\nAndroid Instant Apps\nAndroid TV\nAndroid XR\nWear OS\nEnforcement\nLearn more about how our policies apply, how we enforce our policies, and how you can manage policy violations.\nPolicy Coverage\nEnforcement Process\nManaging Policy Violations and Appeals\nPlay Console Requirements\nHow Google Play Works for Developers\nLearn more about how Google Play works to help developers succeed.\nHelping Developers Succeed\nApp Discovery and Ranking\nData Access\nAvailability of Features and Services\nLatest Information\nGoogle Play PolicyBytes - October 2026 Update\nLearn more about the policy updates and key reminders we announced in October.\nWatch video\nAccount data transparency and controls\nIn case you missed it, all developers must provide data deletion options for their Data safety section in Play Console by Dec 7, 2023.\nWatch now\nNotes from Google Play: Keeping our platform safe\nDiscover what we're working on to help you navigate privacy and security on Google Play, and build trust with your users.\nWatch now\nResources\nLearn policy on Play Academy\nDive deeper into Google Play policies by taking training on Play Academy.\nTake training\nReview the status of your app\nView compliance information for your app. See if your app has been rejected, removed, or suspended from Google Play.\nView policy status\nGet developer support\nIf you're a developer and you're having issues with Google Play or access to Google Play's services, please let us know.\nGet support\nRequest mediation\n(for EU based developers)\nIf you are a developer based in the EU and you offer goods or services to consumers located in the EU, learn more about how you can resolve disputes with Google Play through mediation.\nLearn more\n(EU only)\nPublisher Content Policy for Google Play Books\nView policy information for Google Play Books concerning publisher content policies, content review, enforcement, and appeals.\nLearn more\nRatings and Reviews Policy for Google Play\nOn this page you can find information about how we calculate ratings and reviews on Google Play, as well as Googleâs policies and enforcement process for posting reviews.\nLearn more\nPrint view\nDeveloper Distribution Agreement",
+  "changed_at": "09 Dec 2026",
   "latest": {
-   "title": "Watching page — last change detected 30 Oct 2026",
+   "title": "Watching page — last change detected 09 Dec 2026",
    "link": "https://play.google.com/about/developer-content-policy/",
    "date": ""
   },
@@ -1852,13 +1879,13 @@
    {
     "title": "Facebook SDK v19.0.1",
     "link": "https://github.com/meta/facebook-ios-sdk/releases/tag/v19.0.1",
-    "date": "02 Nov 2026"
+    "date": "09 Dec 2026"
    }
   ],
   "latest": {
    "title": "Facebook SDK v19.0.1",
    "link": "https://github.com/meta/facebook-ios-sdk/releases/tag/v19.0.1",
-   "date": "02 Nov 2026"
+   "date": "09 Dec 2026"
   },
   "fails": 0
  },
@@ -2045,6 +2072,7 @@
  "firebase-ios": {
   "seen": [
    "tag:github.com,2008:Repository/89033556/CocoaPods-13.3.0.nightly",
+   "tag:github.com,2008:Repository/89033556/13.3.0",
    "tag:github.com,2008:Repository/89033556/CocoaPods-13.3.0",
    "tag:github.com,2008:Repository/89033556/CocoaPods-13.3.0-beta",
    "tag:github.com,2008:Repository/89033556/CocoaPods-13.2.0.nightly",
