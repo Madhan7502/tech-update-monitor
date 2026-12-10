@@ -27,6 +27,7 @@
  },
  "php-news": {
   "seen": [
+   "https://www.php.net/archive/2026.php#2026-12-08-1",
    "https://www.php.net/archive/2026.php#2026-11-26-1",
    "https://www.php.net/archive/2026.php#2026-11-25-1",
    "https://www.php.net/archive/2026.php#2026-11-20-1",
@@ -104,15 +105,15 @@
   ],
   "recent": [
    {
-    "title": "phpday 2027 - Call for Papers",
-    "link": "https://www.php.net/conferences/index.php?view=cfps#2026-11-26-1",
-    "date": "26 Nov 2026"
+    "title": "Balcan PHP 2027",
+    "link": "https://www.php.net/conferences/index.php#2026-12-08-1",
+    "date": "08 Dec 2026"
    }
   ],
   "latest": {
-   "title": "phpday 2027 - Call for Papers",
-   "link": "https://www.php.net/conferences/index.php?view=cfps#2026-11-26-1",
-   "date": "26 Nov 2026"
+   "title": "Balcan PHP 2027",
+   "link": "https://www.php.net/conferences/index.php#2026-12-08-1",
+   "date": "08 Dec 2026"
   },
   "fails": 0
  },
@@ -199,6 +200,7 @@
  },
  "node-releases": {
   "seen": [
+   "/blog/release/v27.0.0-alpha.0.3.0?1796860018349",
    "/blog/release/v26.15.0?1796806656078",
    "/blog/release/v24.24.0?1796806646532",
    "/blog/release/v22.24.0?1796806642493",
@@ -276,14 +278,14 @@
   ],
   "recent": [
    {
-    "title": "Node.js 26.15.0 (LTS)",
-    "link": "https://nodejs.org/en/blog/release/v26.15.0",
+    "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
+    "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
     "date": "09 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Node.js 26.15.0 (LTS)",
-   "link": "https://nodejs.org/en/blog/release/v26.15.0",
+   "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
+   "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
    "date": "09 Dec 2026"
   },
   "fails": 0
@@ -388,6 +390,7 @@
    "cfeba5977006e50e5ee07f6e8c4c73579bb43580",
    "e81362c00ed482c70f5cb588e981b967d9fc9da2",
    "471b8a55f905a6997b7ba012273a1553373dd6c9",
+   "62bedc357987cfe52bfd7c4beb3a8bd56539119e",
    "d3adfc1fe68bc634cee1e4a3f237a01374373147",
    "c8658ed4fd285ad5eb27affa0f1faed90b789c5f",
    "994733f2d9a910e2112e532a60bd1f6cae666b03",
@@ -475,23 +478,27 @@
   ],
   "recent": [
    {
-    "title": "CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package",
-    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/",
-    "date": "08 Dec 2026"
+    "title": "CVE-2026-146624 - Local Privilege Escalation in RES ssh_keygen PAM Module",
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-211-aws/",
+    "date": "09 Dec 2026"
    }
   ],
   "latest": {
-   "title": "CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package",
-   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/",
-   "date": "08 Dec 2026"
+   "title": "CVE-2026-146624 - Local Privilege Escalation in RES ssh_keygen PAM Module",
+   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-211-aws/",
+   "date": "09 Dec 2026"
   },
   "fails": 0
  },
  "aws-whats-new": {
   "seen": [
+   "eb1955d6d81e2bd568f9e092ef17259eca6fa2e0",
    "42cd70203eadfde66edd589f85fa9231e7f1bb9b",
    "eb8998ebd02312ada086241ac94d85acab721ef3",
+   "51eba5034345233e5876dd27a60444531fa81c4a",
    "e3c31d04fd54f07662c91ccb15addae4f90cc902",
+   "9e848a0abb37d1da4b2cd423fcbe488991d66252",
+   "caa53195a00ca1596034b690a1b7e7b21bef15f0",
    "a92ec7f2683b0f0a0b90bb8b3f81089783cf0865",
    "f783a4a018b1ecadaf6a3169a4243124693b72c7",
    "651e86b95a3dc27e12d15205bd5d13ee56beec40",
@@ -515,8 +522,8 @@
    "9b38d87bed54e1f445f3da3d40f27e0cffa29adc",
    "4c79613549d112b461a9624cee9d3d8031f9ff1d",
    "237e8477a41fbd9b1fc1ec2b165540b4a6632581",
-   "6d75c1c905a6f2cff233d2224921de6572289115",
    "eefefc7551c5b9ac4067beee97339cba3a5f83b0",
+   "6d75c1c905a6f2cff233d2224921de6572289115",
    "1008bceb5f8a0d8d03f908317877b3c8608125e5",
    "239a4ed6da249041d1f6d0d32e6ac1a242915546",
    "9cb9d5569c3d11c945ca46f1fe475a730da7db6d",
@@ -527,11 +534,11 @@
    "6ba1805b15092e895b3fe58b6f76949086b7138c",
    "290cfc47726a9f1f0ce562ef1b96c8fdcc7833fa",
    "65652883e00bbcfeb77528277cf772748e6325b7",
+   "2c0214a01e30500a9187fa68c99129e4f979ae09",
+   "e48741e65a55c9690e09c1012bf6ada01d70e3d0",
    "3610d5b5a3f7ea0053b090b810cc6f6c87072dbc",
    "ec30bf3b97d1ad2c9d1eb7970f46290ff391085d",
-   "e48741e65a55c9690e09c1012bf6ada01d70e3d0",
    "9eeee8900eedfbcefb00091781a31a4b71ff2c72",
-   "2c0214a01e30500a9187fa68c99129e4f979ae09",
    "02fbfdb52106de552ec55e126a227ff076503bd8",
    "97a1e5577fde870baff54e71912d88a1883a4d28",
    "9953e1203be0531ee0af2ae61a15f4e8d0245df5",
@@ -540,11 +547,11 @@
    "ff93e417ac365c45311a1907c0598300cb8d8219",
    "f0e3f49a7ddcb56f2cc754f1059ed7e77c84cf7f",
    "8e73e95db6c21d7866e3aadc4c7c8a3b69a22527",
-   "a33d039b3d4f2fdf94e419052f63871baba8053e",
-   "cb92a308c4ab20e52573869ae3703f1449149d08",
    "43918637c45be14418a3f45f66758e6dfda20553",
    "bb0382b63ccbe2feb24702a414bd9c5ba54812db",
    "a986abb82ce2a730000b463b25e15caf2dcf5bdd",
+   "cb92a308c4ab20e52573869ae3703f1449149d08",
+   "a33d039b3d4f2fdf94e419052f63871baba8053e",
    "ff2d869430eec35af26c94f67950bf37fd489565",
    "70267e2cd21e1a2991f3edce2315cd328ab533fa",
    "68f9e6adc8977d33981f5479d9df7fd4c9039687",
@@ -784,13 +791,14 @@
    "ad9942991b58d39d2fc5ed02f47ff0b66c69d266",
    "88c1fdb2bd1964c9c8075fa93d9ed629651a4ac9",
    "933ab4118c3faf5c583fd0378c463fdb22a14d77",
-   "0265b42490e15e06862edf8086e1478e3b460cd1",
-   "14838e985dc5ad7ce8cab53c9c8615631026d66f",
-   "ed283d59f8064ee4267113d8c8f71ca342cdee09",
-   "57e5d9662829ced41138cd9d655385c2563dbb17",
-   "e7edf120a215bc3c5ba3eb455c05ac6b659984d3"
+   "0265b42490e15e06862edf8086e1478e3b460cd1"
   ],
   "recent": [
+   {
+    "title": "You can now talk with AWS Quick (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
+    "date": "09 Dec 2026"
+   },
    {
     "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
@@ -802,8 +810,23 @@
     "date": "09 Dec 2026"
    },
    {
+    "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
+    "date": "09 Dec 2026"
+   },
+   {
     "title": "AWS Direct Connect announces maintenance signaling BGP communities",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+    "date": "09 Dec 2026"
+   },
+   {
+    "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
+    "date": "09 Dec 2026"
+   },
+   {
+    "title": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
     "date": "09 Dec 2026"
    },
    {
@@ -820,60 +843,20 @@
     "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
     "date": "08 Dec 2026"
-   },
-   {
-    "title": "Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
-    "date": "08 Dec 2026"
-   },
-   {
-    "title": "Amazon ECS now provides Quick Search in the AWS Management Console",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/",
-    "date": "08 Dec 2026"
-   },
-   {
-    "title": "Amazon Connect Customer supports information extraction for customer emails",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
-    "date": "08 Dec 2026"
-   },
-   {
-    "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
-    "date": "08 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+   "title": "You can now talk with AWS Quick (Preview)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
    "date": "09 Dec 2026"
   },
   "fails": 0,
-  "pending": [
-   {
-    "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
-    "summary": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define d…"
-   },
-   {
-    "title": "AWS Transform now validates modernized .NET applications (Preview)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
-    "summary": "Today, AWS announced the preview of validation capabilities for .NET modernization in AWS Transform . AWS Transform now checks that a transformed application behaves like the original by running three types of validation…"
-   },
-   {
-    "title": "AWS Direct Connect announces maintenance signaling BGP communities",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
-    "summary": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path bef…"
-   },
-   {
-    "title": "Amazon ECS now provides Quick Search in the AWS Management Console",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/",
-    "summary": "Amazon Elastic Container Service (Amazon ECS) now provides Quick Search in the AWS Management Console, a single entry point to find any Amazon ECS resource by its ID, ARN, or name. With this launch, customers can paste a…"
-   }
-  ],
-  "digest_date": "09 Dec 2026"
+  "pending": [],
+  "digest_date": "10 Dec 2026"
  },
  "apple-dev-releases": {
   "seen": [
+   "https://developer.apple.com/news/releases/release-20261207i/",
    "https://developer.apple.com/news/releases/release-20261207h/",
    "https://developer.apple.com/news/releases/release-20261207g/",
    "https://developer.apple.com/news/releases/release-20261207f/",
@@ -1033,14 +1016,14 @@
   ],
   "recent": [
    {
-    "title": "Xcode 27.3 RC (27C47)",
-    "link": "https://developer.apple.com/news/releases/release-20261207h/",
+    "title": "App Store Connect Update",
+    "link": "https://developer.apple.com/news/releases/release-20261207i/",
     "date": "07 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Xcode 27.3 RC (27C47)",
-   "link": "https://developer.apple.com/news/releases/release-20261207h/",
+   "title": "App Store Connect Update",
+   "link": "https://developer.apple.com/news/releases/release-20261207i/",
    "date": "07 Dec 2026"
   },
   "fails": 0
@@ -1148,8 +1131,8 @@
  },
  "android-dev-blog": {
   "seen": [
-   "tag:developer.android.com,2026-12-09:/blog/posts/opinionated-build-guidance-for-large-projects",
    "tag:developer.android.com,2026-12-09:/blog/posts/migrate-views-ui-to-jetpack-compose",
+   "tag:developer.android.com,2026-12-09:/blog/posts/opinionated-build-guidance-for-large-projects",
    "tag:developer.android.com,2026-12-08:/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
    "tag:developer.android.com,2026-12-07:/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
    "tag:developer.android.com,2026-12-04:/blog/posts/the-first-beta-of-android-18",
@@ -1194,14 +1177,14 @@
   ],
   "recent": [
    {
-    "title": "Opinionated Build Guidance for Large Projects",
-    "link": "https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects",
+    "title": "Migrate your Views UI to Jetpack Compose with Android Studio",
+    "link": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
     "date": "09 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Opinionated Build Guidance for Large Projects",
-   "link": "https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects",
+   "title": "Migrate your Views UI to Jetpack Compose with Android Studio",
+   "link": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
    "date": "09 Dec 2026"
   },
   "fails": 0
@@ -1559,6 +1542,7 @@
  },
  "stripe-php": {
   "seen": [
+   "tag:github.com,2008:Repository/1953386/v23.2.0-alpha.3",
    "tag:github.com,2008:Repository/1953386/v23.2.0-alpha.2",
    "tag:github.com,2008:Repository/1953386/v23.2.0-beta.1",
    "tag:github.com,2008:Repository/1953386/v23.2.0-alpha.1",
@@ -1612,6 +1596,7 @@
  },
  "stripe-node": {
   "seen": [
+   "tag:github.com,2008:Repository/2471804/v23.4.0-alpha.1",
    "tag:github.com,2008:Repository/2471804/v23.3.0",
    "tag:github.com,2008:Repository/2471804/v23.3.0-alpha.2",
    "tag:github.com,2008:Repository/2471804/v23.3.0-beta.1",
@@ -1649,6 +1634,7 @@
  },
  "stripe-python": {
   "seen": [
+   "tag:github.com,2008:Repository/1953389/v17.2.0a3",
    "tag:github.com,2008:Repository/1953389/v17.2.0a2",
    "tag:github.com,2008:Repository/1953389/v17.2.0b1",
    "tag:github.com,2008:Repository/1953389/v17.2.0a1",
@@ -2060,10 +2046,11 @@
    "35.0.1",
    "35.0.2",
    "35.1.0",
-   "35.2.0"
+   "35.2.0",
+   "35.3.0"
   ],
   "latest": {
-   "title": "Latest stable version: 35.2.0",
+   "title": "Latest stable version: 35.3.0",
    "link": "https://firebase.google.com/support/release-notes/android",
    "date": ""
   },
@@ -2092,15 +2079,15 @@
   ],
   "recent": [
    {
-    "title": "Firebase Apple 13.2.0",
-    "link": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.2.0",
-    "date": "13 Nov 2026"
+    "title": "Firebase Apple 13.3.0",
+    "link": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.3.0",
+    "date": "09 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Firebase Apple 13.2.0",
-   "link": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.2.0",
-   "date": "13 Nov 2026"
+   "title": "Firebase Apple 13.3.0",
+   "link": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.3.0",
+   "date": "09 Dec 2026"
   },
   "fails": 0
  },
@@ -2142,6 +2129,7 @@
  },
  "customerio-ios": {
   "seen": [
+   "tag:github.com,2008:Repository/355691505/5.4.8",
    "tag:github.com,2008:Repository/355691505/5.4.7",
    "tag:github.com,2008:Repository/355691505/5.4.6",
    "tag:github.com,2008:Repository/355691505/5.4.5",
@@ -2173,15 +2161,15 @@
   ],
   "recent": [
    {
-    "title": "5.4.7",
-    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.4.7",
-    "date": "08 Dec 2026"
+    "title": "5.4.8",
+    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.4.8",
+    "date": "10 Dec 2026"
    }
   ],
   "latest": {
-   "title": "5.4.7",
-   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.4.7",
-   "date": "08 Dec 2026"
+   "title": "5.4.8",
+   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.4.8",
+   "date": "10 Dec 2026"
   },
   "fails": 0
  }
