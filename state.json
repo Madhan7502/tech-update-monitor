@@ -501,6 +501,7 @@
    "de2ef6b9619fa6c49f9b9de369d57b6731fadcbf",
    "dd38dbe3075aa21acd0065cfa733f0883ed66843",
    "61c71bf54a869b67d7b1ccaf0df571968dd5e6c9",
+   "682714492c35c36eb85722864a54327820a32ded",
    "00f96dc67c51951190502a969e022136717d0b37",
    "eb1955d6d81e2bd568f9e092ef17259eca6fa2e0",
    "42cd70203eadfde66edd589f85fa9231e7f1bb9b",
@@ -790,8 +791,7 @@
    "dc032020825c153cb3dd6608e3bcc87db2dbcfd8",
    "0e6e37dbe8df1574629dfb5ae9dfa5c2bb3299fd",
    "029e03bf745c856a8bd7ae3ae9a177382fef2e76",
-   "94e47fb4d51042f6366bd6fcdb4981d23fa02d67",
-   "a41425c4d97e2ae440c1734f4711c62db2c8bc7c"
+   "94e47fb4d51042f6366bd6fcdb4981d23fa02d67"
   ],
   "recent": [
    {
@@ -840,8 +840,8 @@
     "date": "10 Dec 2026"
    },
    {
-    "title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/",
+    "title": "Amazon Aurora DSQL now supports point-in-time recovery",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
     "date": "10 Dec 2026"
    }
   ],
@@ -851,59 +851,8 @@
    "date": "10 Dec 2026"
   },
   "fails": 0,
-  "pending": [
-   {
-    "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
-    "summary": "Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain without building or run…"
-   },
-   {
-    "title": "AWS Quick is now available in the South America (São Paulo) Region",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
-    "summary": "You can now use AWS Quick in the South America (São Paulo) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your bu…"
-   },
-   {
-    "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
-    "summary": "You can now use AWS Quick in the Asia Pacific (Mumbai) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your busine…"
-   },
-   {
-    "title": "AWS Quick is now available in the Europe (Paris) Region",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
-    "summary": "You can now use AWS Quick in the Europe (Paris) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data…"
-   },
-   {
-    "title": "AWS Advanced Rust Driver Wrapper is generally available",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
-    "summary": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Gr…"
-   },
-   {
-    "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
-    "summary": "Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every session from nothing. Th…"
-   },
-   {
-    "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
-    "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applicable Colombia VAT is…"
-   },
-   {
-    "title": "Route 53 Resolver endpoints is now  available on Second Generation Outpost",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
-    "summary": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs locally on the Outpo…"
-   },
-   {
-    "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
-    "summary": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered by their AI agents. …"
-   },
-   {
-    "title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/",
-    "summary": "Amazon CloudFront now supports Network Load Balancers (NLBs) with TLS listeners as Amazon Virtual Private Cloud (Amazon VPC) origins. You can keep TLS-terminating NLBs in private subnets and connect them to CloudFront wi…"
-   }
-  ],
-  "digest_date": "10 Dec 2026"
+  "pending": [],
+  "digest_date": "11 Dec 2026"
  },
  "apple-dev-releases": {
   "seen": [
@@ -2112,9 +2061,9 @@
  },
  "firebase-ios": {
   "seen": [
+   "tag:github.com,2008:Repository/89033556/CocoaPods-13.3.0.nightly",
    "tag:github.com,2008:Repository/89033556/CocoaPods-13.4.0",
    "tag:github.com,2008:Repository/89033556/CocoaPods-13.4.0-beta",
-   "tag:github.com,2008:Repository/89033556/CocoaPods-13.3.0.nightly",
    "tag:github.com,2008:Repository/89033556/13.3.0",
    "tag:github.com,2008:Repository/89033556/CocoaPods-13.3.0",
    "tag:github.com,2008:Repository/89033556/CocoaPods-13.3.0-beta",
@@ -2149,6 +2098,7 @@
  },
  "customerio-android": {
   "seen": [
+   "tag:github.com,2008:Repository/355691391/5.3.0",
    "tag:github.com,2008:Repository/355691391/5.2.1",
    "tag:github.com,2008:Repository/355691391/5.2.0",
    "tag:github.com,2008:Repository/355691391/5.1.2",
@@ -2171,20 +2121,21 @@
   ],
   "recent": [
    {
-    "title": "5.2.0",
-    "link": "https://github.com/customerio/customerio-android/releases/tag/5.2.0",
-    "date": "26 Nov 2026"
+    "title": "5.3.0",
+    "link": "https://github.com/customerio/customerio-android/releases/tag/5.3.0",
+    "date": "11 Dec 2026"
    }
   ],
   "latest": {
-   "title": "5.2.0",
-   "link": "https://github.com/customerio/customerio-android/releases/tag/5.2.0",
-   "date": "26 Nov 2026"
+   "title": "5.3.0",
+   "link": "https://github.com/customerio/customerio-android/releases/tag/5.3.0",
+   "date": "11 Dec 2026"
   },
   "fails": 0
  },
  "customerio-ios": {
   "seen": [
+   "tag:github.com,2008:Repository/355691505/5.5.0",
    "tag:github.com,2008:Repository/355691505/5.4.9",
    "tag:github.com,2008:Repository/355691505/5.4.8",
    "tag:github.com,2008:Repository/355691505/5.4.7",
@@ -2218,15 +2169,15 @@
   ],
   "recent": [
    {
-    "title": "5.4.9",
-    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.4.9",
-    "date": "10 Dec 2026"
+    "title": "5.5.0",
+    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.5.0",
+    "date": "11 Dec 2026"
    }
   ],
   "latest": {
-   "title": "5.4.9",
-   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.4.9",
-   "date": "10 Dec 2026"
+   "title": "5.5.0",
+   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.5.0",
+   "date": "11 Dec 2026"
   },
   "fails": 0
  }
