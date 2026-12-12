@@ -363,7 +363,6 @@
  },
  "aws-security": {
   "seen": [
-   "54788f8c676b1547122542050a6b12ac04d037ea",
    "465c3dbae5c9b8fe3b3dae9fb6fd5bf9be0aaac4",
    "f853e3ceb73dda15c7174846e097388478ce538d",
    "24fde24e1c343ffce5617fb9bccf5941e64f535b",
@@ -391,6 +390,10 @@
    "e81362c00ed482c70f5cb588e981b967d9fc9da2",
    "471b8a55f905a6997b7ba012273a1553373dd6c9",
    "62bedc357987cfe52bfd7c4beb3a8bd56539119e",
+   "3d78b0e36d08266270b4a2c36a0931843f9bfe04",
+   "e510f190e832c9d295ed8fe8fd9e4327d0c825a4",
+   "3feda3473804f04743f3e3d721ff77b2a66534d7",
+   "54788f8c676b1547122542050a6b12ac04d037ea",
    "d3adfc1fe68bc634cee1e4a3f237a01374373147",
    "c8658ed4fd285ad5eb27affa0f1faed90b789c5f",
    "994733f2d9a910e2112e532a60bd1f6cae666b03",
@@ -478,38 +481,48 @@
   ],
   "recent": [
    {
-    "title": "CVE-2026-146624 - Local Privilege Escalation in RES ssh_keygen PAM Module",
-    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-211-aws/",
-    "date": "09 Dec 2026"
+    "title": "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic",
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/",
+    "date": "11 Dec 2026"
    }
   ],
   "latest": {
-   "title": "CVE-2026-146624 - Local Privilege Escalation in RES ssh_keygen PAM Module",
-   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-211-aws/",
-   "date": "09 Dec 2026"
+   "title": "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic",
+   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/",
+   "date": "11 Dec 2026"
   },
   "fails": 0
  },
  "aws-whats-new": {
   "seen": [
+   "dad46e7e94ee0f6045ccd5ddcff9c94648ef8943",
+   "adb02e18fb97038daca8d1fe202ec108bcd56cff",
+   "4e77d1677110e1a6f17894f8ee7bdbe381125660",
+   "724ff2d41d590af28bf0d37a48dcb81c070df842",
+   "bb69f164e6ce7ef2e8aa734524fd69c4136929c1",
+   "190bc4d7b94827603e526ab3262b17dfcb901449",
+   "e257ce15c8a6dce02d80c3afb36b2b409b9b41bd",
    "03975967f9d6f735c2bb422505d65a5201a62ef5",
    "31ac849bd2b79094dbf420490d0ae481d73180d6",
    "99372ab53ddb94581737dbe27c0bceb821e3fd78",
    "72fc8758c7626a6853c8b85e0ed5ce384b65089e",
    "3be17e02e36ff8d041fedbbcf5de8c4fc97690e1",
    "b274c6872abf7f350cc670f658ee38710a7e85cf",
-   "de2ef6b9619fa6c49f9b9de369d57b6731fadcbf",
-   "dd38dbe3075aa21acd0065cfa733f0883ed66843",
+   "cfb470f634049b671565350c7ac6c04b3ccf8612",
    "61c71bf54a869b67d7b1ccaf0df571968dd5e6c9",
    "682714492c35c36eb85722864a54327820a32ded",
+   "dd38dbe3075aa21acd0065cfa733f0883ed66843",
+   "de2ef6b9619fa6c49f9b9de369d57b6731fadcbf",
+   "31133d1c0c3d2c977fdea2777ae4b0b74ac6592d",
    "00f96dc67c51951190502a969e022136717d0b37",
+   "aacb539720751fe45ee655cd49915bdb574b39cc",
    "eb1955d6d81e2bd568f9e092ef17259eca6fa2e0",
    "42cd70203eadfde66edd589f85fa9231e7f1bb9b",
    "eb8998ebd02312ada086241ac94d85acab721ef3",
    "51eba5034345233e5876dd27a60444531fa81c4a",
-   "e3c31d04fd54f07662c91ccb15addae4f90cc902",
    "9e848a0abb37d1da4b2cd423fcbe488991d66252",
    "caa53195a00ca1596034b690a1b7e7b21bef15f0",
+   "e3c31d04fd54f07662c91ccb15addae4f90cc902",
    "a92ec7f2683b0f0a0b90bb8b3f81089783cf0865",
    "f783a4a018b1ecadaf6a3169a4243124693b72c7",
    "651e86b95a3dc27e12d15205bd5d13ee56beec40",
@@ -520,8 +533,8 @@
    "3117ebd322b5386d71b2c98c0ba10961391dc787",
    "97fef54a103d06993b99a2b3c1399af3ee9952e6",
    "e39d1fd2c183daa03df0d1887af8abddfd813094",
-   "44f91912226ae790ad96674955135cbc33a8c1cd",
    "b6f4442709ada9d64e5777429bcef1e2afaf9fc0",
+   "44f91912226ae790ad96674955135cbc33a8c1cd",
    "ca4ad1c516834f9abd78e4a1825f3bd0fcffcf71",
    "f6abbe5ccc5782690080632faf86da37fd9b2715",
    "8d577a635fb2f65a0dd73f0cd9555b3370548151",
@@ -535,9 +548,9 @@
    "237e8477a41fbd9b1fc1ec2b165540b4a6632581",
    "eefefc7551c5b9ac4067beee97339cba3a5f83b0",
    "6d75c1c905a6f2cff233d2224921de6572289115",
+   "1008bceb5f8a0d8d03f908317877b3c8608125e5",
    "239a4ed6da249041d1f6d0d32e6ac1a242915546",
    "9cb9d5569c3d11c945ca46f1fe475a730da7db6d",
-   "1008bceb5f8a0d8d03f908317877b3c8608125e5",
    "406ce1a17c58d534fa0930de891778fa9fe4df2e",
    "2d5ed4bb7e11fb9339bd46643a85d0590725a14b",
    "79ee05ca6b5c4ca8325924efc783b5f70a96d2d6",
@@ -781,19 +794,44 @@
    "329aece692ba170b23a976ea72eaa40d12b73ec2",
    "08dbc148bb7d0b59e3d0e5c7c9161da74da6c579",
    "3107339583692a3a4d7f905133e424e8f898a87f",
-   "233e03a45947d6106fd31ef811d8e9247f776d44",
-   "70d205dc426570b8676e5efb7a68cdd397f14376",
-   "0c6d5590ed875105cd726b4d073723fb9797b991",
-   "948777bb3e6e5d40d12166c8e8211ab2936ed74f",
-   "f20db42f0570aec9fea6f0a1e64d4679280d8c5a",
-   "0116834268e969d8c5c50d4be97996d887f88512",
-   "cb034df9a902d85a21e42253d5f1c32b42c217cc",
-   "dc032020825c153cb3dd6608e3bcc87db2dbcfd8",
-   "0e6e37dbe8df1574629dfb5ae9dfa5c2bb3299fd",
-   "029e03bf745c856a8bd7ae3ae9a177382fef2e76",
-   "94e47fb4d51042f6366bd6fcdb4981d23fa02d67"
+   "233e03a45947d6106fd31ef811d8e9247f776d44"
   ],
   "recent": [
+   {
+    "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+    "date": "11 Dec 2026"
+   },
+   {
+    "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+    "date": "11 Dec 2026"
+   },
+   {
+    "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+    "date": "11 Dec 2026"
+   },
+   {
+    "title": "Amazon S3 Vectors now supports server access logging",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+    "date": "11 Dec 2026"
+   },
+   {
+    "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+    "date": "11 Dec 2026"
+   },
+   {
+    "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
+    "date": "11 Dec 2026"
+   },
+   {
+    "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+    "date": "11 Dec 2026"
+   },
    {
     "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
@@ -808,51 +846,16 @@
     "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
     "date": "10 Dec 2026"
-   },
-   {
-    "title": "AWS Quick is now available in the Europe (Paris) Region",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
-    "date": "10 Dec 2026"
-   },
-   {
-    "title": "AWS Advanced Rust Driver Wrapper is generally available",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
-    "date": "10 Dec 2026"
-   },
-   {
-    "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
-    "date": "10 Dec 2026"
-   },
-   {
-    "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
-    "date": "10 Dec 2026"
-   },
-   {
-    "title": "Route 53 Resolver endpoints is now  available on Second Generation Outpost",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
-    "date": "10 Dec 2026"
-   },
-   {
-    "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
-    "date": "10 Dec 2026"
-   },
-   {
-    "title": "Amazon Aurora DSQL now supports point-in-time recovery",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
-    "date": "10 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
-   "date": "10 Dec 2026"
+   "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+   "date": "11 Dec 2026"
   },
   "fails": 0,
   "pending": [],
-  "digest_date": "11 Dec 2026"
+  "digest_date": "12 Dec 2026"
  },
  "apple-dev-releases": {
   "seen": [
