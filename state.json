@@ -364,8 +364,6 @@
  },
  "aws-security": {
   "seen": [
-   "465c3dbae5c9b8fe3b3dae9fb6fd5bf9be0aaac4",
-   "f853e3ceb73dda15c7174846e097388478ce538d",
    "24fde24e1c343ffce5617fb9bccf5941e64f535b",
    "f47e9ba7c7b5ae347881029736a7379bf6d2bd1f",
    "fe6cfa258e531ef540be8420825818e163f7567a",
@@ -395,6 +393,9 @@
    "e510f190e832c9d295ed8fe8fd9e4327d0c825a4",
    "3feda3473804f04743f3e3d721ff77b2a66534d7",
    "46ecf33a4667ae5fccb8c8aec55cea52eb3f445d",
+   "1e8597b7802980ed894dd812925da49e9ed30133",
+   "465c3dbae5c9b8fe3b3dae9fb6fd5bf9be0aaac4",
+   "f853e3ceb73dda15c7174846e097388478ce538d",
    "54788f8c676b1547122542050a6b12ac04d037ea",
    "d3adfc1fe68bc634cee1e4a3f237a01374373147",
    "c8658ed4fd285ad5eb27affa0f1faed90b789c5f",
@@ -483,24 +484,33 @@
   ],
   "recent": [
    {
-    "title": "CVE-2026-150272 - Missing authentication for the Chef local mode server in the AWS-ApplyChefRecipes document in AWS Systems Manager",
-    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/",
+    "title": "Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE-2026-150291) Scope: AWS",
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-216-aws/",
     "date": "14 Dec 2026"
    }
   ],
   "latest": {
-   "title": "CVE-2026-150272 - Missing authentication for the Chef local mode server in the AWS-ApplyChefRecipes document in AWS Systems Manager",
-   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/",
+   "title": "Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE-2026-150291) Scope: AWS",
+   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-216-aws/",
    "date": "14 Dec 2026"
   },
   "fails": 0
  },
  "aws-whats-new": {
   "seen": [
+   "727567c71191e88fba922f9b65e80b44db6508cc",
+   "48bec94fff1d2b763108922c932abd97eb46ebae",
    "98cce0ff4480d2a384956de58edcffa4555c39c3",
+   "9a5d72c62cc7ec679ffa77f7e6c2fbdc371dd410",
    "f4d2bf440a579c6c016c8f01a6d52c79aacff27a",
    "acf85d975249fd4a2ad098842195369444d726df",
+   "1b915385028dd3189385a6539bfe77ef3ff9dcee",
    "9b739aff652443fadf86788696ca945abac9d0f0",
+   "1641f93bd57ceb8c64cffe324970ea8b5be12cf6",
+   "909dc468c1bc249dad1fc2554ecf3630fc98e361",
+   "9c6b662b7e06777547f102f1859152c9bd299948",
+   "94a788292565bf3c27b1d2ea330bf0be55ddc5a9",
+   "02cd28098aaff24dd74aeb47b3cf693435dda62f",
    "dad46e7e94ee0f6045ccd5ddcff9c94648ef8943",
    "adb02e18fb97038daca8d1fe202ec108bcd56cff",
    "4e77d1677110e1a6f17894f8ee7bdbe381125660",
@@ -787,21 +797,27 @@
    "8af7ea171a4eb38b77843d75b5c9241c69b6e9e2",
    "ef96f608fd55ed5203c288210765e4467ce767d1",
    "868b1482ea911460dde8fce321f42fbefbe6ee81",
-   "0790daaa1090f191712c317bf63e4c639cc71bd7",
-   "6295dee371511cb476d8efc418adcff2690071a1",
-   "c49daaabd2b33202fd7d47ade7aca9eff2fdd0f3",
-   "36c6387bf5eb3fd6c685662dedce9c6a02d52b79",
-   "a687e4c378ce1715ae055850ef22e8bf251679c0",
-   "a05d2de881d535cacc1454a3313655a7727e58b3",
-   "441ec56587a15f30865bfca9cd4ae816786549ed",
-   "8144e0fc9a2fddd08dd358907062dfa7191f13bf",
-   "89ab64b8a98abd06c9bd0bbf854350ff17660ea0",
-   "39e7c7710482cd5e4cbfe8b1fd43fc6589cf25ed"
+   "0790daaa1090f191712c317bf63e4c639cc71bd7"
   ],
   "recent": [
    {
+    "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+    "date": "14 Dec 2026"
+   },
+   {
+    "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+    "date": "14 Dec 2026"
+   },
+   {
     "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
+    "date": "14 Dec 2026"
+   },
+   {
+    "title": "AWS Network Firewall now detects Agentic Offensive Frameworks",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
     "date": "14 Dec 2026"
    },
    {
@@ -815,49 +831,34 @@
     "date": "14 Dec 2026"
    },
    {
+    "title": "Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the AWS European Sovereign Cloud (Germany) region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions",
+    "date": "14 Dec 2026"
+   },
+   {
     "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
     "date": "14 Dec 2026"
    },
    {
-    "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
-    "date": "11 Dec 2026"
+    "title": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
+    "date": "14 Dec 2026"
    },
    {
-    "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
-    "date": "11 Dec 2026"
-   },
-   {
-    "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
-    "date": "11 Dec 2026"
-   },
-   {
-    "title": "Amazon S3 Vectors now supports server access logging",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
-    "date": "11 Dec 2026"
-   },
-   {
-    "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
-    "date": "11 Dec 2026"
-   },
-   {
-    "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
-    "date": "11 Dec 2026"
+    "title": "AWS Quick expands Generate Analysis to edit existing analyses with natural language",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-edit-analysis/",
+    "date": "14 Dec 2026"
    }
   ],
   "latest": {
-   "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
+   "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
    "date": "14 Dec 2026"
   },
   "fails": 0,
   "pending": [],
-  "digest_date": "14 Dec 2026"
+  "digest_date": "15 Dec 2026"
  },
  "apple-dev-releases": {
   "seen": [
@@ -1045,6 +1046,7 @@
  },
  "apple-dev-news": {
   "seen": [
+   "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
    "https://developer.apple.com/news/migrate-users-with-app-replacement",
    "https://developer.apple.com/news/?id=z7a901rb",
    "https://developer.apple.com/news/?id=asa-winners-2026",
@@ -1122,14 +1124,14 @@
   ],
   "recent": [
    {
-    "title": "Migrate your current users to a new app with App Replacement",
-    "link": "https://developer.apple.com/news/migrate-users-with-app-replacement",
+    "title": "Scale your subscriptions with Group Purchases",
+    "link": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
     "date": "14 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Migrate your current users to a new app with App Replacement",
-   "link": "https://developer.apple.com/news/migrate-users-with-app-replacement",
+   "title": "Scale your subscriptions with Group Purchases",
+   "link": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
    "date": "14 Dec 2026"
   },
   "fails": 0
@@ -1425,12 +1427,14 @@
    "9.5.36",
    "9.5.37",
    "9.5.38",
+   "9.5.39",
    "9.6.0",
    "9.6.1",
-   "9.6.2"
+   "9.6.2",
+   "9.6.3"
   ],
   "latest": {
-   "title": "Latest stable version: 9.6.2",
+   "title": "Latest stable version: 9.6.3",
    "link": "https://developer.android.com/build/shrink-code",
    "date": ""
   },
@@ -2079,6 +2083,7 @@
  },
  "firebase-ios": {
   "seen": [
+   "tag:github.com,2008:Repository/89033556/CocoaPods-13.4.0.nightly",
    "tag:github.com,2008:Repository/89033556/CocoaPods-13.4.0",
    "tag:github.com,2008:Repository/89033556/CocoaPods-13.4.0-beta",
    "tag:github.com,2008:Repository/89033556/CocoaPods-13.3.0.nightly",
