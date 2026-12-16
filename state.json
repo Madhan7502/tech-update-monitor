@@ -503,21 +503,25 @@
  },
  "aws-whats-new": {
   "seen": [
+   "3738cb734cb5288918bb2e9aa61ab4cae9947c0f",
+   "d8a328baa998b6a3a453ef033a900c9c0056ecdc",
+   "371a1c0ca837cb1ef19d70439b3184d8468d5ea5",
    "9ec89473b4b8ed0f810b3158ceb79bf95feee7df",
    "f74332909723430dbfa3fa64889c8ee78ea99f71",
    "c1d115d2f8f635ecea35f5a138c4a4f84e876d74",
    "3a1aef993adc48fd30127deecdc9f0872e76412c",
+   "ff45b7188e2f9162c7d033913c5bf2458e4f7dc0",
    "f08213a6108265368df20b3549f9e26a26e0db11",
    "637739d861147f91f26100a35dff701a4ad797fc",
    "6f50513d76f0053e4d8dad78018353dc4071eda8",
    "cdc380c61f6a1b1b85185f5a5e891810e3ba8489",
    "6565521063b024db8ade4dadd63ad576ed8973e4",
-   "662147c6ee4a2c8386e0350655f7dc47950fe809",
    "1c9f4e5c6619e44df0e43ba4bbc5682d7273b64a",
    "2be79cacc950d6242fc04274f92cf8eee7aba59a",
+   "662147c6ee4a2c8386e0350655f7dc47950fe809",
    "3c8543f570a17e3b647e92b79a3d92b626e3c7d7",
-   "0c015b97611bcdf0eda7759d229b2d92ca846718",
    "aa795916fbb73624a6d8fda44be724a7d9cac5f0",
+   "0c015b97611bcdf0eda7759d229b2d92ca846718",
    "9cf74fb850392791a7077ebebd9382bd7ea57b23",
    "727567c71191e88fba922f9b65e80b44db6508cc",
    "d53cbd3c33648e8487563f5f893ba3639c46db78",
@@ -528,12 +532,12 @@
    "f4d2bf440a579c6c016c8f01a6d52c79aacff27a",
    "acf85d975249fd4a2ad098842195369444d726df",
    "1b915385028dd3189385a6539bfe77ef3ff9dcee",
-   "9b739aff652443fadf86788696ca945abac9d0f0",
    "1641f93bd57ceb8c64cffe324970ea8b5be12cf6",
-   "909dc468c1bc249dad1fc2554ecf3630fc98e361",
+   "9b739aff652443fadf86788696ca945abac9d0f0",
    "9c6b662b7e06777547f102f1859152c9bd299948",
-   "a8a901542ec9715e24e1e071e7413ef1931462a4",
+   "909dc468c1bc249dad1fc2554ecf3630fc98e361",
    "94a788292565bf3c27b1d2ea330bf0be55ddc5a9",
+   "a8a901542ec9715e24e1e071e7413ef1931462a4",
    "bd8f939205f0a4d3c0ee0a5f322cb0839ee904a8",
    "9eb4c4a9305e0dbda06061e090576f28c31b72c2",
    "02cd28098aaff24dd74aeb47b3cf693435dda62f",
@@ -542,8 +546,8 @@
    "4e77d1677110e1a6f17894f8ee7bdbe381125660",
    "724ff2d41d590af28bf0d37a48dcb81c070df842",
    "bb69f164e6ce7ef2e8aa734524fd69c4136929c1",
-   "e257ce15c8a6dce02d80c3afb36b2b409b9b41bd",
    "190bc4d7b94827603e526ab3262b17dfcb901449",
+   "e257ce15c8a6dce02d80c3afb36b2b409b9b41bd",
    "03975967f9d6f735c2bb422505d65a5201a62ef5",
    "31ac849bd2b79094dbf420490d0ae481d73180d6",
    "99372ab53ddb94581737dbe27c0bceb821e3fd78",
@@ -553,8 +557,8 @@
    "cfb470f634049b671565350c7ac6c04b3ccf8612",
    "61c71bf54a869b67d7b1ccaf0df571968dd5e6c9",
    "682714492c35c36eb85722864a54327820a32ded",
-   "de2ef6b9619fa6c49f9b9de369d57b6731fadcbf",
    "dd38dbe3075aa21acd0065cfa733f0883ed66843",
+   "de2ef6b9619fa6c49f9b9de369d57b6731fadcbf",
    "31133d1c0c3d2c977fdea2777ae4b0b74ac6592d",
    "00f96dc67c51951190502a969e022136717d0b37",
    "aacb539720751fe45ee655cd49915bdb574b39cc",
@@ -798,13 +802,24 @@
    "6ff37aa30a29dd2099529ac7c6c41375f6baee8b",
    "7976bd7ada38f37d8a68b32fb50df41e16dd5828",
    "4ef0a2563f316986a96d6b1482b11cbcfffead48",
-   "9726e8c0deb6ac49490db469347a3bdd3dbb9d86",
-   "609b10847d86c65781c1c54d20c4bc92f80e87a8",
-   "04af247eb3bca136b92ef248b9b31e838b7ae15e",
-   "1d988d2199dd73845fd88dbea0f3a4940d1a2766",
-   "68db578853b3f91eb21ed3531f94095a5427a1df"
+   "9726e8c0deb6ac49490db469347a3bdd3dbb9d86"
   ],
   "recent": [
+   {
+    "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+    "date": "16 Dec 2026"
+   },
+   {
+    "title": "AWS Security Hub now includes core capabilities at no additional charge",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+    "date": "16 Dec 2026"
+   },
+   {
+    "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
+    "date": "16 Dec 2026"
+   },
    {
     "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
@@ -826,6 +841,11 @@
     "date": "15 Dec 2026"
    },
    {
+    "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
+    "date": "15 Dec 2026"
+   },
+   {
     "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
     "date": "15 Dec 2026"
@@ -834,35 +854,36 @@
     "title": "AWS Direct Connect announces new location near Santiago, Chile",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/",
     "date": "15 Dec 2026"
-   },
-   {
-    "title": "AWS Deadline Cloud now supports multi-region fleets",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/",
-    "date": "15 Dec 2026"
-   },
-   {
-    "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
-    "date": "15 Dec 2026"
-   },
-   {
-    "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
-    "date": "15 Dec 2026"
-   },
-   {
-    "title": "Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
-    "date": "15 Dec 2026"
    }
   ],
   "latest": {
-   "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
-   "date": "15 Dec 2026"
+   "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+   "date": "16 Dec 2026"
   },
   "fails": 0,
-  "pending": [],
+  "pending": [
+   {
+    "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+    "summary": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allo…"
+   },
+   {
+    "title": "AWS Security Hub now includes core capabilities at no additional charge",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+    "summary": "AWS Security Hub now offers a core set of capabilities at no additional charge. You no longer need the Security Hub Essentials plan to use Security Hub. Enable Security Hub to view, triage and respond to findings from th…"
+   },
+   {
+    "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
+    "summary": "DynamoDB caching with Amazon ElastiCache Serverless for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. DynamoDB caching is a serverless alternative to Amazon DynamoDB Accelerator (DAX) that…"
+   },
+   {
+    "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
+    "summary": "AWS Quick now supports trusted identity propagation for IAM-federated users. When users query data through the Amazon Redshift and Amazon Athena connectors, or retrieve content from Amazon Bedrock managed knowledge bases…"
+   }
+  ],
   "digest_date": "16 Dec 2026"
  },
  "apple-dev-releases": {
@@ -1161,6 +1182,7 @@
  },
  "android-dev-blog": {
   "seen": [
+   "tag:developer.android.com,2026-12-16:/blog/posts/notes-from-google-play-2026",
    "tag:developer.android.com,2026-12-15:/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
    "tag:developer.android.com,2026-12-15:/blog/posts/jetpack-compose-performance-skill-ai-agent",
    "tag:developer.android.com,2026-12-15:/blog/posts/androidx-biometric-libraries-jetpack-compose-android",
@@ -1211,15 +1233,15 @@
   ],
   "recent": [
    {
-    "title": "Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills",
-    "link": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
-    "date": "15 Dec 2026"
+    "title": "Notes from Google Play 2026: Broader reach, smarter tools, lasting growth",
+    "link": "https://developer.android.com/blog/posts/notes-from-google-play-2026",
+    "date": "16 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills",
-   "link": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
-   "date": "15 Dec 2026"
+   "title": "Notes from Google Play 2026: Broader reach, smarter tools, lasting growth",
+   "link": "https://developer.android.com/blog/posts/notes-from-google-play-2026",
+   "date": "16 Dec 2026"
   },
   "fails": 0
  },
@@ -1806,6 +1828,7 @@
  },
  "adjust-android": {
   "seen": [
+   "tag:github.com,2008:Repository/6351071/v5.9.0",
    "tag:github.com,2008:Repository/6351071/v5.8.1",
    "tag:github.com,2008:Repository/6351071/v5.8.0",
    "tag:github.com,2008:Repository/6351071/v5.7.0",
@@ -1819,20 +1842,21 @@
   ],
   "recent": [
    {
-    "title": "Version 5.8.1",
-    "link": "https://github.com/adjust/android_sdk/releases/tag/v5.8.1",
-    "date": "23 Oct 2026"
+    "title": "Version 5.9.0",
+    "link": "https://github.com/adjust/android_sdk/releases/tag/v5.9.0",
+    "date": "16 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Version 5.8.1",
-   "link": "https://github.com/adjust/android_sdk/releases/tag/v5.8.1",
-   "date": "23 Oct 2026"
+   "title": "Version 5.9.0",
+   "link": "https://github.com/adjust/android_sdk/releases/tag/v5.9.0",
+   "date": "16 Dec 2026"
   },
   "fails": 0
  },
  "adjust-ios": {
   "seen": [
+   "tag:github.com,2008:Repository/5216500/v5.9.0",
    "tag:github.com,2008:Repository/5216500/v5.8.2",
    "tag:github.com,2008:Repository/5216500/v5.8.1",
    "tag:github.com,2008:Repository/5216500/v5.8.0",
@@ -1847,15 +1871,15 @@
   ],
   "recent": [
    {
-    "title": "Version 5.8.2",
-    "link": "https://github.com/adjust/ios_sdk/releases/tag/v5.8.2",
-    "date": "16 Nov 2026"
+    "title": "Version 5.9.0",
+    "link": "https://github.com/adjust/ios_sdk/releases/tag/v5.9.0",
+    "date": "16 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Version 5.8.2",
-   "link": "https://github.com/adjust/ios_sdk/releases/tag/v5.8.2",
-   "date": "16 Nov 2026"
+   "title": "Version 5.9.0",
+   "link": "https://github.com/adjust/ios_sdk/releases/tag/v5.9.0",
+   "date": "16 Dec 2026"
   },
   "fails": 0
  },
@@ -2173,6 +2197,8 @@
  },
  "customerio-ios": {
   "seen": [
+   "tag:github.com,2008:Repository/355691505/5.6.1",
+   "tag:github.com,2008:Repository/355691505/5.6.0",
    "tag:github.com,2008:Repository/355691505/5.5.0",
    "tag:github.com,2008:Repository/355691505/5.4.9",
    "tag:github.com,2008:Repository/355691505/5.4.8",
@@ -2207,15 +2233,15 @@
   ],
   "recent": [
    {
-    "title": "5.5.0",
-    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.5.0",
-    "date": "11 Dec 2026"
+    "title": "5.6.1",
+    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.6.1",
+    "date": "16 Dec 2026"
    }
   ],
   "latest": {
-   "title": "5.5.0",
-   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.5.0",
-   "date": "11 Dec 2026"
+   "title": "5.6.1",
+   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.6.1",
+   "date": "16 Dec 2026"
   },
   "fails": 0
  }
