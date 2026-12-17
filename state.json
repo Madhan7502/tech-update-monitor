@@ -1,6 +1,11 @@
 {
  "php-releases": {
   "seen": [
+   "http://php.net/releases/8_6_1.php",
+   "http://php.net/releases/8_5_14.php",
+   "http://php.net/releases/8_4_29.php",
+   "http://php.net/releases/8_3_38.php",
+   "http://php.net/releases/8_2_37.php",
    "http://php.net/releases/8_6_0.php",
    "http://php.net/releases/8_5_13.php",
    "http://php.net/releases/8_4_28.php",
@@ -13,15 +18,15 @@
   ],
   "recent": [
    {
-    "title": "PHP 8.6.0 released!",
-    "link": "http://php.net/releases/8_6_0.php",
-    "date": "19 Nov 2026"
+    "title": "PHP 8.6.1 released!",
+    "link": "http://php.net/releases/8_6_1.php",
+    "date": "17 Dec 2026"
    }
   ],
   "latest": {
-   "title": "PHP 8.6.0 released!",
-   "link": "http://php.net/releases/8_6_0.php",
-   "date": "19 Nov 2026"
+   "title": "PHP 8.6.1 released!",
+   "link": "http://php.net/releases/8_6_1.php",
+   "date": "17 Dec 2026"
   },
   "fails": 0
  },
@@ -121,6 +126,7 @@
  },
  "node-security": {
   "seen": [
+   "/blog/vulnerability/december-2026-json-parse-vulnerability?1797465600000",
    "/blog/vulnerability/december-2026-security-releases?1796774400000",
    "/blog/vulnerability/november-2026-security-releases?1794355200000",
    "/blog/vulnerability/october-2026-security-releases?1792620000000",
@@ -188,15 +194,15 @@
   ],
   "recent": [
    {
-    "title": "Wednesday, December 9, 2026 Security Releases",
-    "link": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
-    "date": "09 Dec 2026"
+    "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+    "link": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+    "date": "17 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Wednesday, December 9, 2026 Security Releases",
-   "link": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
-   "date": "09 Dec 2026"
+   "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+   "link": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+   "date": "17 Dec 2026"
   },
   "fails": 0
  },
@@ -369,10 +375,6 @@
  },
  "aws-security": {
   "seen": [
-   "0bada62e5376e7ff04ad2589232c726edc9d9ec3",
-   "894e27f00a93648d0c5efbc5ac12da50db16c339",
-   "8a3ba16e94b79cd525d1214a165327e022b528b7",
-   "b2366e512e289d41c35483befdee62c51d858f99",
    "9dc239af4c7c042dbd17e3d3b2839e9f1cbf1ec2",
    "9b270cdae1efe7fb2670de7243cf455ac4fdc705",
    "03b8e5415a84f10f40f3c028b5672da74c360f5b",
@@ -397,6 +399,11 @@
    "6565c66f94a5fd522cb418009181122a8c4bb76a",
    "c0ae777cbda24dc9181c2ae4789409d1096d5a24",
    "8d7acaf58c94670faef646fbad1f1cf2c2e04d7a",
+   "b25446a1138ee4db1544cfbe6a4f2f383996918b",
+   "0bada62e5376e7ff04ad2589232c726edc9d9ec3",
+   "894e27f00a93648d0c5efbc5ac12da50db16c339",
+   "8a3ba16e94b79cd525d1214a165327e022b528b7",
+   "b2366e512e289d41c35483befdee62c51d858f99",
    "f3ce02f6767583f9c816fbd889d0dfbd517f7c04",
    "007dfd39f2506be6dbbaf22ea8e4d6fa10eedc89",
    "7508e4544fcccf81041fa1786a819a3a7ef0fcd0",
@@ -496,23 +503,37 @@
   ],
   "recent": [
    {
-    "title": "CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows",
-    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/",
-    "date": "16 Dec 2026"
+    "title": "CVE-2026-149929 - Unverified ownership of the default S3 bucket in the SageMaker Python SDK",
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/",
+    "date": "17 Dec 2026"
    }
   ],
   "latest": {
-   "title": "CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows",
-   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/",
-   "date": "16 Dec 2026"
+   "title": "CVE-2026-149929 - Unverified ownership of the default S3 bucket in the SageMaker Python SDK",
+   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/",
+   "date": "17 Dec 2026"
   },
   "fails": 0
  },
  "aws-whats-new": {
   "seen": [
+   "df255589dda3cf5097fba28cb0a05477832a9677",
+   "0b842dea79a20115fd683bedeb3e115ecf68bc85",
+   "6fab1f14d0efd90ca03d9158c408cef775487e8d",
+   "b1572ac289841e219af035a89e68b2a4636e0dc9",
    "5670539351a6db1bde96b70e1cbaf1b913e3cae2",
+   "398a812bfc32eea5bcf829c1e74aabb93a15d2ba",
    "e51dfb2d4038e4f7ab674198edc18ba536d8fc1c",
+   "ba8b4781f5113bdaa2fd162c402811d7192cad34",
+   "730cf111e12e3d5451b5670165785a22132fbaf0",
+   "99533c80a562c1883978226f21de47d3469a4f21",
+   "582201ae63121653654fded67b2cc3569142c1a5",
+   "85ac144fb7b1624ab4fee49cd8115028ad0a139a",
+   "8d63022dee6668c61af4696822369b3fc58c92ae",
+   "68b888dfbba23b906ddf4a3860863c13ef18db3a",
    "412f956f3138520fd9af2baa46ce309c3702482b",
+   "44424cc9c6c6b049724424d371ab4080f8c01eae",
+   "0b18934d3961c80e6ba0838e7c9105028dbc943c",
    "2e294a05a37305b86bb45446587aecf3bbb647a5",
    "3a6f3ee085c04f86af6e531bb53a71127a2bad15",
    "8f595a29c84e020f329e2b3697a419549ae8f835",
@@ -528,6 +549,7 @@
    "d8a328baa998b6a3a453ef033a900c9c0056ecdc",
    "c36ed20675a30bdd76e61878c0e7c2e5ee4fa13e",
    "7a72f6d796cf62e41aa47793dc64177d765ff894",
+   "e41103262e7623eebf82f7e68a9654b06cc156f5",
    "371a1c0ca837cb1ef19d70439b3184d8468d5ea5",
    "9ec89473b4b8ed0f810b3158ceb79bf95feee7df",
    "f74332909723430dbfa3fa64889c8ee78ea99f71",
@@ -794,27 +816,37 @@
    "1f36485e5ed927a96f9dca11aad2dcbaf9550fe7",
    "0e893c5509e216fa6369c47e4254a6eabf8ecfe5",
    "eea75752b6ab7caf256f63623a99470459f3b77f",
-   "d2ab7dcc29c04f4731a0ad39974e102261507213",
-   "549dcebac3fb7e432db4500d5e1102cfd686731e",
-   "61d4ef798f1fa0576a34be67b5fd991ab9aa40a7",
-   "9f972b10d4eb4c8836e9eb273a8fbca77db862ce",
-   "7e707b761ba75e75404d343abd9149897263bc6b",
-   "5773cc6c5894dd48459d77d322ea3acbae675570",
-   "ba64504218769240ee1a5fd68f6abf1949d8f37f",
-   "e0fc98ef66b4cecc5a95d98917bfb19e3c0c5175",
-   "00da1162ce6d80562c229c06a3c8599478791345",
-   "34ca12b0edf222dced19882c6e5df11e7aef2df3",
-   "c0e711c8e0f6af456df22b477ce4e7d1954cfe73",
-   "d0ec8f682174ffe2e30deb3b6bb329765f689425",
-   "c8f2f77c6be4c8b577b8c2ca0a149175e67afa36",
-   "d8c0e86f53d7e42e3e53c4dd59b7d9d94fc03313",
-   "6a2cebc4340117ae8e0d31d42a5786d069bff421",
-   "864da979c045b5e595db76e05e9889d0a540dd00"
+   "d2ab7dcc29c04f4731a0ad39974e102261507213"
   ],
   "recent": [
    {
+    "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
+    "date": "17 Dec 2026"
+   },
+   {
+    "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
+    "date": "17 Dec 2026"
+   },
+   {
+    "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
+    "date": "17 Dec 2026"
+   },
+   {
+    "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
+    "date": "17 Dec 2026"
+   },
+   {
     "title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/",
+    "date": "17 Dec 2026"
+   },
+   {
+    "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
     "date": "17 Dec 2026"
    },
    {
@@ -823,49 +855,24 @@
     "date": "17 Dec 2026"
    },
    {
-    "title": "Amazon SES now helps identify auto-replies in event notifications",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/",
+    "title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
     "date": "17 Dec 2026"
    },
    {
-    "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
-    "date": "16 Dec 2026"
+    "title": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/",
+    "date": "17 Dec 2026"
    },
    {
-    "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/",
-    "date": "16 Dec 2026"
-   },
-   {
-    "title": "Amazon Aurora DSQL now supports savepoints",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
-    "date": "16 Dec 2026"
-   },
-   {
-    "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
-    "date": "16 Dec 2026"
-   },
-   {
-    "title": "Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/",
-    "date": "16 Dec 2026"
-   },
-   {
-    "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
-    "date": "16 Dec 2026"
-   },
-   {
-    "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark",
-    "date": "16 Dec 2026"
+    "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+    "date": "17 Dec 2026"
    }
   ],
   "latest": {
-   "title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/",
+   "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
    "date": "17 Dec 2026"
   },
   "fails": 0,
@@ -894,6 +901,81 @@
     "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark",
     "summary": "AWS Clean Rooms now supports larger worker types of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest worker type available wa…"
+   },
+   {
+    "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
+    "summary": "Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat interactions, so managers can review AI agent behaviors, diagnose issues, and improve customer experiences. Managers can view trace…"
+   },
+   {
+    "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
+    "summary": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in bot…"
+   },
+   {
+    "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
+    "summary": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a ne…"
+   },
+   {
+    "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
+    "summary": "AWS User Experience Customization (UXC) is now available in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. With UXC, account administrators can set a custom account color and control which services and Re…"
+   },
+   {
+    "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
+    "summary": "Today, AWS announces the preview of database cluster groups for Amazon Aurora PostgreSQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibil…"
+   },
+   {
+    "title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
+    "summary": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports Amazon CloudWatch Database Insights – Standard and Advanced modes. You can now monitor your RDS for Db2 instances in one view, with curated dashboards …"
+   },
+   {
+    "title": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/",
+    "summary": "Today, we are announcing the general availability of 6 new languages and eleven new voices on the Amazon Polly Generative engine. Each new language comes with one voice: Slovak (Lubomír), Galician (Tereixa), Hungarian (G…"
+   },
+   {
+    "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+    "summary": "AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including att…"
+   },
+   {
+    "title": "Amazon Connect Customer now supports persisted flow attributes",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/",
+    "summary": "Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and modules during the sa…"
+   },
+   {
+    "title": "AWS Deadline Cloud now supports ComfyUI",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-deadline-cloud-now-supports-comfyui/",
+    "summary": "AWS Deadline Cloud now supports ComfyUI with a new submitter that lets you send ComfyUI workflows to Deadline Cloud as render jobs. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloa…"
+   },
+   {
+    "title": "AWS Marketplace sellers can now set a custom disbursement frequency",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-disbursement-frequency/",
+    "summary": "AWS Marketplace sellers can now choose how often they receive disbursements by setting a custom frequency of every 2 to 14 days. Until now, sellers could choose only a daily or monthly schedule. A custom frequency gives …"
+   },
+   {
+    "title": "Amazon SES introduces a health page in Virtual Deliverability Manager",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-vdm-healthpage/",
+    "summary": "Amazon Simple Email Service (SES) now offers a health page in Virtual Deliverability Manager (VDM) that gives each account a health score from 0 to 100 and shows the recommendations that lower it. The health page updates…"
+   },
+   {
+    "title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/",
+    "summary": "AWS Marketplace sellers can now manage bank accounts and disbursement methods on the new Disbursements page in AWS Partner Central. Until now, sellers could manage these settings only in the AWS Marketplace Management Po…"
+   },
+   {
+    "title": "AWS WAF now detects Agentic Offensive Framework infrastructure",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+    "summary": "Today AWS WAF updated the IP reputation list managed rule group to help customers detect IP addresses associated with Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, P…"
+   },
+   {
+    "title": "Amazon EMR on EC2 is now available in Middle East (Saudi Arabia) and South America (Chile)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/emr-ec2-saudi-arabia-chile/",
+    "summary": "Amazon EMR on EC2 is now available in the Middle East (Saudi Arabia) and South America (Chile) AWS Regions, enabling customers in these geographies to run big data processing workloads closer to their data sources and en…"
    }
   ],
   "digest_date": "17 Dec 2026"
@@ -1194,6 +1276,8 @@
  },
  "android-dev-blog": {
   "seen": [
+   "tag:developer.android.com,2026-12-17:/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
+   "tag:developer.android.com,2026-12-17:/blog/posts/time-based-garbage-collection-triggering",
    "tag:developer.android.com,2026-12-16:/blog/posts/notes-from-google-play-2026",
    "tag:developer.android.com,2026-12-15:/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
    "tag:developer.android.com,2026-12-15:/blog/posts/jetpack-compose-performance-skill-ai-agent",
@@ -1245,15 +1329,15 @@
   ],
   "recent": [
    {
-    "title": "Notes from Google Play 2026: Broader reach, smarter tools, lasting growth",
-    "link": "https://developer.android.com/blog/posts/notes-from-google-play-2026",
-    "date": "16 Dec 2026"
+    "title": "Meet the developers shaping the next wave of Android XR apps",
+    "link": "https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
+    "date": "17 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Notes from Google Play 2026: Broader reach, smarter tools, lasting growth",
-   "link": "https://developer.android.com/blog/posts/notes-from-google-play-2026",
-   "date": "16 Dec 2026"
+   "title": "Meet the developers shaping the next wave of Android XR apps",
+   "link": "https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
+   "date": "17 Dec 2026"
   },
   "fails": 0
  },
@@ -1616,6 +1700,10 @@
  },
  "stripe-php": {
   "seen": [
+   "tag:github.com,2008:Repository/1953386/v24.1.0-beta.2",
+   "tag:github.com,2008:Repository/1953386/v24.1.0-beta.1",
+   "tag:github.com,2008:Repository/1953386/v24.1.0-alpha.1",
+   "tag:github.com,2008:Repository/1953386/v24.0.0",
    "tag:github.com,2008:Repository/1953386/v23.2.0-alpha.3",
    "tag:github.com,2008:Repository/1953386/v23.2.0-alpha.2",
    "tag:github.com,2008:Repository/1953386/v23.2.0-beta.1",
@@ -1656,20 +1744,24 @@
   ],
   "recent": [
    {
-    "title": "v23.1.0",
-    "link": "https://github.com/stripe/stripe-php/releases/tag/v23.1.0",
-    "date": "19 Nov 2026"
+    "title": "v24.0.0",
+    "link": "https://github.com/stripe/stripe-php/releases/tag/v24.0.0",
+    "date": "17 Dec 2026"
    }
   ],
   "latest": {
-   "title": "v23.1.0",
-   "link": "https://github.com/stripe/stripe-php/releases/tag/v23.1.0",
-   "date": "19 Nov 2026"
+   "title": "v24.0.0",
+   "link": "https://github.com/stripe/stripe-php/releases/tag/v24.0.0",
+   "date": "17 Dec 2026"
   },
   "fails": 0
  },
  "stripe-node": {
   "seen": [
+   "tag:github.com,2008:Repository/2471804/v23.5.0-beta.2",
+   "tag:github.com,2008:Repository/2471804/v23.5.0-beta.1",
+   "tag:github.com,2008:Repository/2471804/v23.5.0-alpha.1",
+   "tag:github.com,2008:Repository/2471804/v23.4.0",
    "tag:github.com,2008:Repository/2471804/v23.4.0-alpha.1",
    "tag:github.com,2008:Repository/2471804/v23.3.0",
    "tag:github.com,2008:Repository/2471804/v23.3.0-alpha.2",
@@ -1694,20 +1786,24 @@
   ],
   "recent": [
    {
-    "title": "v23.3.0",
-    "link": "https://github.com/stripe/stripe-node/releases/tag/v23.3.0",
-    "date": "08 Dec 2026"
+    "title": "v23.4.0",
+    "link": "https://github.com/stripe/stripe-node/releases/tag/v23.4.0",
+    "date": "17 Dec 2026"
    }
   ],
   "latest": {
-   "title": "v23.3.0",
-   "link": "https://github.com/stripe/stripe-node/releases/tag/v23.3.0",
-   "date": "08 Dec 2026"
+   "title": "v23.4.0",
+   "link": "https://github.com/stripe/stripe-node/releases/tag/v23.4.0",
+   "date": "17 Dec 2026"
   },
   "fails": 0
  },
  "stripe-python": {
   "seen": [
+   "tag:github.com,2008:Repository/1953389/v17.3.0b2",
+   "tag:github.com,2008:Repository/1953389/v17.3.0b1",
+   "tag:github.com,2008:Repository/1953389/v17.3.0a1",
+   "tag:github.com,2008:Repository/1953389/v17.2.0",
    "tag:github.com,2008:Repository/1953389/v17.2.0a3",
    "tag:github.com,2008:Repository/1953389/v17.2.0a2",
    "tag:github.com,2008:Repository/1953389/v17.2.0b1",
@@ -1745,15 +1841,15 @@
   ],
   "recent": [
    {
-    "title": "v17.1.0",
-    "link": "https://github.com/stripe/stripe-python/releases/tag/v17.1.0",
-    "date": "19 Nov 2026"
+    "title": "v17.2.0",
+    "link": "https://github.com/stripe/stripe-python/releases/tag/v17.2.0",
+    "date": "17 Dec 2026"
    }
   ],
   "latest": {
-   "title": "v17.1.0",
-   "link": "https://github.com/stripe/stripe-python/releases/tag/v17.1.0",
-   "date": "19 Nov 2026"
+   "title": "v17.2.0",
+   "link": "https://github.com/stripe/stripe-python/releases/tag/v17.2.0",
+   "date": "17 Dec 2026"
   },
   "fails": 0
  },
