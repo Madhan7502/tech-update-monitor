@@ -531,8 +531,8 @@
    "6f50513d76f0053e4d8dad78018353dc4071eda8",
    "cdc380c61f6a1b1b85185f5a5e891810e3ba8489",
    "6565521063b024db8ade4dadd63ad576ed8973e4",
-   "1c9f4e5c6619e44df0e43ba4bbc5682d7273b64a",
    "2be79cacc950d6242fc04274f92cf8eee7aba59a",
+   "1c9f4e5c6619e44df0e43ba4bbc5682d7273b64a",
    "662147c6ee4a2c8386e0350655f7dc47950fe809",
    "3c8543f570a17e3b647e92b79a3d92b626e3c7d7",
    "aa795916fbb73624a6d8fda44be724a7d9cac5f0",
@@ -547,8 +547,8 @@
    "f4d2bf440a579c6c016c8f01a6d52c79aacff27a",
    "acf85d975249fd4a2ad098842195369444d726df",
    "1b915385028dd3189385a6539bfe77ef3ff9dcee",
-   "1641f93bd57ceb8c64cffe324970ea8b5be12cf6",
    "9b739aff652443fadf86788696ca945abac9d0f0",
+   "1641f93bd57ceb8c64cffe324970ea8b5be12cf6",
    "9c6b662b7e06777547f102f1859152c9bd299948",
    "909dc468c1bc249dad1fc2554ecf3630fc98e361",
    "94a788292565bf3c27b1d2ea330bf0be55ddc5a9",
@@ -1730,6 +1730,7 @@
  },
  "razorpay-php": {
   "seen": [
+   "tag:github.com,2008:Repository/29387084/2.9.4",
    "tag:github.com,2008:Repository/29387084/2.9.3",
    "tag:github.com,2008:Repository/29387084/2.9.2",
    "tag:github.com,2008:Repository/29387084/2.9.1",
@@ -1743,15 +1744,15 @@
   ],
   "recent": [
    {
-    "title": "2.9.3",
-    "link": "https://github.com/razorpay/razorpay-php/releases/tag/2.9.3",
-    "date": "08 Jun 2026"
+    "title": "2.9.4",
+    "link": "https://github.com/razorpay/razorpay-php/releases/tag/2.9.4",
+    "date": "17 Dec 2026"
    }
   ],
   "latest": {
-   "title": "2.9.3",
-   "link": "https://github.com/razorpay/razorpay-php/releases/tag/2.9.3",
-   "date": "08 Jun 2026"
+   "title": "2.9.4",
+   "link": "https://github.com/razorpay/razorpay-php/releases/tag/2.9.4",
+   "date": "17 Dec 2026"
   },
   "fails": 0
  },
@@ -2180,6 +2181,7 @@
  },
  "customerio-ios": {
   "seen": [
+   "tag:github.com,2008:Repository/355691505/5.6.2",
    "tag:github.com,2008:Repository/355691505/5.6.1",
    "tag:github.com,2008:Repository/355691505/5.6.0",
    "tag:github.com,2008:Repository/355691505/5.5.0",
@@ -2216,15 +2218,15 @@
   ],
   "recent": [
    {
-    "title": "5.6.1",
-    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.6.1",
-    "date": "16 Dec 2026"
+    "title": "5.6.2",
+    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.6.2",
+    "date": "17 Dec 2026"
    }
   ],
   "latest": {
-   "title": "5.6.1",
-   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.6.1",
-   "date": "16 Dec 2026"
+   "title": "5.6.2",
+   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.6.2",
+   "date": "17 Dec 2026"
   },
   "fails": 0
  }
