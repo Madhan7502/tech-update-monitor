@@ -27,6 +27,7 @@
  },
  "php-news": {
   "seen": [
+   "https://www.php.net/archive/2026.php#2026-12-17-1",
    "https://www.php.net/archive/2026.php#2026-12-16-1",
    "https://www.php.net/archive/2026.php#2026-12-08-1",
    "https://www.php.net/archive/2026.php#2026-11-26-1",
@@ -106,15 +107,15 @@
   ],
   "recent": [
    {
-    "title": "Upcoming Critical PHP Security Release",
-    "link": "https://www.php.net/index.php#2026-12-16-1",
-    "date": "16 Dec 2026"
+    "title": "PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1 Released!",
+    "link": "https://www.php.net/index.php#2026-12-17-1",
+    "date": "17 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Upcoming Critical PHP Security Release",
-   "link": "https://www.php.net/index.php#2026-12-16-1",
-   "date": "16 Dec 2026"
+   "title": "PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1 Released!",
+   "link": "https://www.php.net/index.php#2026-12-17-1",
+   "date": "17 Dec 2026"
   },
   "fails": 0
  },
@@ -201,6 +202,8 @@
  },
  "node-releases": {
   "seen": [
+   "/blog/release/v27.0.0-alpha.0.4.0?1797528577550",
+   "/blog/release/v26.15.1?1797520729512",
    "/blog/release/v27.0.0-alpha.0.3.0?1796860018349",
    "/blog/release/v26.15.0?1796806656078",
    "/blog/release/v24.24.0?1796806646532",
@@ -279,15 +282,15 @@
   ],
   "recent": [
    {
-    "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
-    "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
-    "date": "09 Dec 2026"
+    "title": "Node.js 27.0.0-alpha.0.4.0 (Alpha)",
+    "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0",
+    "date": "17 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
-   "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
-   "date": "09 Dec 2026"
+   "title": "Node.js 27.0.0-alpha.0.4.0 (Alpha)",
+   "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0",
+   "date": "17 Dec 2026"
   },
   "fails": 0
  },
@@ -507,11 +510,16 @@
  },
  "aws-whats-new": {
   "seen": [
+   "5670539351a6db1bde96b70e1cbaf1b913e3cae2",
+   "e51dfb2d4038e4f7ab674198edc18ba536d8fc1c",
+   "412f956f3138520fd9af2baa46ce309c3702482b",
    "2e294a05a37305b86bb45446587aecf3bbb647a5",
+   "3a6f3ee085c04f86af6e531bb53a71127a2bad15",
    "8f595a29c84e020f329e2b3697a419549ae8f835",
    "061bcb23fd108c276801203d1035a04109e57a13",
    "f92de52ebc4ef4d05dfcd0f8c771ce0b40d73e09",
    "ff90cded343a06b0b4c0e617861a501cd00400ce",
+   "003dd78ce5baa56ab851ea19f19a0b31b4d0fddb",
    "3738cb734cb5288918bb2e9aa61ab4cae9947c0f",
    "6d613c49595364017f6cfc8b8c8819188f6ed1a7",
    "7878d71b815350a65869ef05efd719a980102376",
@@ -531,12 +539,12 @@
    "6f50513d76f0053e4d8dad78018353dc4071eda8",
    "cdc380c61f6a1b1b85185f5a5e891810e3ba8489",
    "6565521063b024db8ade4dadd63ad576ed8973e4",
-   "2be79cacc950d6242fc04274f92cf8eee7aba59a",
    "1c9f4e5c6619e44df0e43ba4bbc5682d7273b64a",
+   "2be79cacc950d6242fc04274f92cf8eee7aba59a",
    "662147c6ee4a2c8386e0350655f7dc47950fe809",
    "3c8543f570a17e3b647e92b79a3d92b626e3c7d7",
-   "aa795916fbb73624a6d8fda44be724a7d9cac5f0",
    "0c015b97611bcdf0eda7759d229b2d92ca846718",
+   "aa795916fbb73624a6d8fda44be724a7d9cac5f0",
    "9cf74fb850392791a7077ebebd9382bd7ea57b23",
    "727567c71191e88fba922f9b65e80b44db6508cc",
    "d53cbd3c33648e8487563f5f893ba3639c46db78",
@@ -547,8 +555,8 @@
    "f4d2bf440a579c6c016c8f01a6d52c79aacff27a",
    "acf85d975249fd4a2ad098842195369444d726df",
    "1b915385028dd3189385a6539bfe77ef3ff9dcee",
-   "9b739aff652443fadf86788696ca945abac9d0f0",
    "1641f93bd57ceb8c64cffe324970ea8b5be12cf6",
+   "9b739aff652443fadf86788696ca945abac9d0f0",
    "9c6b662b7e06777547f102f1859152c9bd299948",
    "909dc468c1bc249dad1fc2554ecf3630fc98e361",
    "94a788292565bf3c27b1d2ea330bf0be55ddc5a9",
@@ -801,17 +809,32 @@
    "c8f2f77c6be4c8b577b8c2ca0a149175e67afa36",
    "d8c0e86f53d7e42e3e53c4dd59b7d9d94fc03313",
    "6a2cebc4340117ae8e0d31d42a5786d069bff421",
-   "864da979c045b5e595db76e05e9889d0a540dd00",
-   "6e00c22c337f31343b32e730d59d47b7dbcfbbfe",
-   "3a44c1a96340154fd49bfc7ddd110c254f93484b",
-   "c00edf882a7ed6b701461e075990cea14b722866",
-   "34345fb38770408032c115f1a4191e05c4320a9b",
-   "f153ada87741a768bccaae4b9523d9090e89d683"
+   "864da979c045b5e595db76e05e9889d0a540dd00"
   ],
   "recent": [
    {
+    "title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/",
+    "date": "17 Dec 2026"
+   },
+   {
+    "title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
+    "date": "17 Dec 2026"
+   },
+   {
+    "title": "Amazon SES now helps identify auto-replies in event notifications",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/",
+    "date": "17 Dec 2026"
+   },
+   {
     "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+    "date": "16 Dec 2026"
+   },
+   {
+    "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/",
     "date": "16 Dec 2026"
    },
    {
@@ -835,38 +858,44 @@
     "date": "16 Dec 2026"
    },
    {
-    "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
-    "date": "16 Dec 2026"
-   },
-   {
-    "title": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
-    "date": "16 Dec 2026"
-   },
-   {
-    "title": "Amazon ElastiCache now supports Valkey 9.2",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
-    "date": "16 Dec 2026"
-   },
-   {
-    "title": "Amazon RDS simplifies encryption changes and cross-account snapshot restores",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/",
-    "date": "16 Dec 2026"
-   },
-   {
-    "title": "Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
+    "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark",
     "date": "16 Dec 2026"
    }
   ],
   "latest": {
-   "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
-   "date": "16 Dec 2026"
+   "title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/",
+   "date": "17 Dec 2026"
   },
   "fails": 0,
-  "pending": [],
+  "pending": [
+   {
+    "title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/",
+    "summary": "Starting today, eligible customers paying by credit or debit card can view their Payment Threshold on the Payments page of the AWS Billing and Cost Management console. Your Payment Threshold is the amount of usage AWS le…"
+   },
+   {
+    "title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
+    "summary": "Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive credentials at the start of …"
+   },
+   {
+    "title": "Amazon SES now helps identify auto-replies in event notifications",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/",
+    "summary": "Amazon Simple Email Service (SES) now helps you identify auto-replies, such as out-of-office messages through a new bounce subtype. Previously, SES reported an auto-reply the same way as a temporary delivery problem, whi…"
+   },
+   {
+    "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/",
+    "summary": "Amazon EC2 High Memory U7i-8TB instances (u7i-8tb.112xlarge) are now available in the AWS Asia Pacific (Thailand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel…"
+   },
+   {
+    "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark",
+    "summary": "AWS Clean Rooms now supports larger worker types of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest worker type available wa…"
+   }
+  ],
   "digest_date": "17 Dec 2026"
  },
  "apple-dev-releases": {
