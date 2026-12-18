@@ -375,10 +375,6 @@
  },
  "aws-security": {
   "seen": [
-   "9dc239af4c7c042dbd17e3d3b2839e9f1cbf1ec2",
-   "9b270cdae1efe7fb2670de7243cf455ac4fdc705",
-   "03b8e5415a84f10f40f3c028b5672da74c360f5b",
-   "301f9fb3aad7770755b621802a7ed8afd52f016f",
    "6eca7f8d234e86659ea0d8e5f4fbe56e266ee52a",
    "30e7f0996303be5c9708cf4dea67bd74b30915c3",
    "747ba5b206817f8e55c9e3c7ceb816e1ac62a487",
@@ -399,7 +395,18 @@
    "6565c66f94a5fd522cb418009181122a8c4bb76a",
    "c0ae777cbda24dc9181c2ae4789409d1096d5a24",
    "8d7acaf58c94670faef646fbad1f1cf2c2e04d7a",
+   "10fa4ce2a576a790f85294c1832571731209d79d",
+   "5dacfbed739ddd52c4f8002a25449591fce6a321",
+   "4222c539a6ccffd5edabe58000178d37d09b856a",
    "b25446a1138ee4db1544cfbe6a4f2f383996918b",
+   "7f9b475945601306edf94bb239a92c3c79da1eac",
+   "1eb12711994dc55f5ad413395c5e64aada9ee0be",
+   "d663e9c98025f18be8c6e5fc11aff4f971770acb",
+   "ddb89df52d71863e5084ee5b43cdf5e6826226d0",
+   "9dc239af4c7c042dbd17e3d3b2839e9f1cbf1ec2",
+   "9b270cdae1efe7fb2670de7243cf455ac4fdc705",
+   "03b8e5415a84f10f40f3c028b5672da74c360f5b",
+   "301f9fb3aad7770755b621802a7ed8afd52f016f",
    "0bada62e5376e7ff04ad2589232c726edc9d9ec3",
    "894e27f00a93648d0c5efbc5ac12da50db16c339",
    "8a3ba16e94b79cd525d1214a165327e022b528b7",
@@ -503,26 +510,32 @@
   ],
   "recent": [
    {
-    "title": "CVE-2026-149929 - Unverified ownership of the default S3 bucket in the SageMaker Python SDK",
-    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/",
+    "title": "PHP Foundation Security Releases – December 17, 2026",
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-232-aws/",
     "date": "17 Dec 2026"
    }
   ],
   "latest": {
-   "title": "CVE-2026-149929 - Unverified ownership of the default S3 bucket in the SageMaker Python SDK",
-   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/",
+   "title": "PHP Foundation Security Releases – December 17, 2026",
+   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-232-aws/",
    "date": "17 Dec 2026"
   },
   "fails": 0
  },
  "aws-whats-new": {
   "seen": [
+   "b80baed817d7a775dd8763b75be7cde6c9e72d82",
+   "f0e0c68621422bab2e6665363bfb8ad9d9e48299",
+   "117e69f651e6b851f328fbd3487f62e40c7acae0",
    "df255589dda3cf5097fba28cb0a05477832a9677",
    "0b842dea79a20115fd683bedeb3e115ecf68bc85",
    "6fab1f14d0efd90ca03d9158c408cef775487e8d",
-   "b1572ac289841e219af035a89e68b2a4636e0dc9",
+   "72e20b28dfa688d92930c24c284a9c8c1af496e9",
+   "bc04c991c7d58dfc4357dfd3175bdc080a95392f",
    "5670539351a6db1bde96b70e1cbaf1b913e3cae2",
    "398a812bfc32eea5bcf829c1e74aabb93a15d2ba",
+   "b1572ac289841e219af035a89e68b2a4636e0dc9",
+   "f0e26578dba29b795ff9ad10b7c65437e8ca9a21",
    "e51dfb2d4038e4f7ab674198edc18ba536d8fc1c",
    "ba8b4781f5113bdaa2fd162c402811d7192cad34",
    "730cf111e12e3d5451b5670165785a22132fbaf0",
@@ -531,6 +544,8 @@
    "85ac144fb7b1624ab4fee49cd8115028ad0a139a",
    "8d63022dee6668c61af4696822369b3fc58c92ae",
    "68b888dfbba23b906ddf4a3860863c13ef18db3a",
+   "d5b48d29b8b8d0eabdfd787e450140c1e770d1df",
+   "caffa1541be86557a9f29ca3e5df22e202a7ce6a",
    "412f956f3138520fd9af2baa46ce309c3702482b",
    "44424cc9c6c6b049724424d371ab4080f8c01eae",
    "0b18934d3961c80e6ba0838e7c9105028dbc943c",
@@ -545,6 +560,7 @@
    "6d613c49595364017f6cfc8b8c8819188f6ed1a7",
    "7878d71b815350a65869ef05efd719a980102376",
    "b76b6768580769d76f8fa831c49591d6aeab45bb",
+   "b0a08372c51537b6ae5b15c7530b880ff7e50c23",
    "a64a97043925e4e4d02712aee7432b0243d04558",
    "d8a328baa998b6a3a453ef033a900c9c0056ecdc",
    "c36ed20675a30bdd76e61878c0e7c2e5ee4fa13e",
@@ -807,18 +823,24 @@
    "f1310b37ba8fb89a9cbb6915da4abfdbb190bed2",
    "66800ffddbfdfc33ae7e34f2d6d1618817c4ef5f",
    "8f00cf446f01df8789616760fda94c913c7cbbd7",
-   "bd7c63b7c0f9f1003452cc8e3c26309897313fd9",
-   "2300a72cfb7a937fb3697b77d7c54c1151116976",
-   "ffd041db2a111419f4f401e038dc12195a7686e0",
-   "fa45daf5066bf841c125800ce8fc06286e52efab",
-   "1618b232859e62b3f779bd4749d8bb03a6a8db23",
-   "d524f85abdf549c8b302fdb431cd4a759b4cf3db",
-   "1f36485e5ed927a96f9dca11aad2dcbaf9550fe7",
-   "0e893c5509e216fa6369c47e4254a6eabf8ecfe5",
-   "eea75752b6ab7caf256f63623a99470459f3b77f",
-   "d2ab7dcc29c04f4731a0ad39974e102261507213"
+   "bd7c63b7c0f9f1003452cc8e3c26309897313fd9"
   ],
   "recent": [
+   {
+    "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+    "date": "17 Dec 2026"
+   },
+   {
+    "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
+    "date": "17 Dec 2026"
+   },
+   {
+    "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
+    "date": "17 Dec 2026"
+   },
    {
     "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
@@ -835,8 +857,13 @@
     "date": "17 Dec 2026"
    },
    {
-    "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
+    "title": "Amazon CloudWatch now supports AWS Config configuration items",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
+    "date": "17 Dec 2026"
+   },
+   {
+    "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
     "date": "17 Dec 2026"
    },
    {
@@ -848,31 +875,11 @@
     "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
     "date": "17 Dec 2026"
-   },
-   {
-    "title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
-    "date": "17 Dec 2026"
-   },
-   {
-    "title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
-    "date": "17 Dec 2026"
-   },
-   {
-    "title": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/",
-    "date": "17 Dec 2026"
-   },
-   {
-    "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
-    "date": "17 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
+   "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
    "date": "17 Dec 2026"
   },
   "fails": 0,
@@ -976,6 +983,51 @@
     "title": "Amazon EMR on EC2 is now available in Middle East (Saudi Arabia) and South America (Chile)",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/emr-ec2-saudi-arabia-chile/",
     "summary": "Amazon EMR on EC2 is now available in the Middle East (Saudi Arabia) and South America (Chile) AWS Regions, enabling customers in these geographies to run big data processing workloads closer to their data sources and en…"
+   },
+   {
+    "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+    "summary": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue Data…"
+   },
+   {
+    "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
+    "summary": "AWS CloudFormation now supports stack alias, a simple way to rename your stacks without touching the resources they manage. You can give any existing stack a new name in a single step and update that name as many times a…"
+   },
+   {
+    "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
+    "summary": "Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only for Outbound Campaigns and Customer First Callbacks, AMD is now supporte…"
+   },
+   {
+    "title": "Amazon CloudWatch now supports AWS Config configuration items",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
+    "summary": "Amazon CloudWatch now supports ingestion of AWS Config configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and Amazon CloudWatch Omni . AWS C…"
+   },
+   {
+    "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
+    "summary": "Amazon S3 server access logs delivered through Amazon CloudWatch Logs let you choose which logging fields to include. Leave out the fields you don't need to reduce the size of your logs and the cost of storing and ingest…"
+   },
+   {
+    "title": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
+    "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g, C9gd, M9g, and M9gd instances are available in the AWS Asia Pacific (Mumbai) region. These instances are powered by AWS Graviton5 processors, the fifth gener…"
+   },
+   {
+    "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
+    "summary": "Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in those accounts can run…"
+   },
+   {
+    "title": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
+    "summary": "Amazon SageMaker AI Flexible Training Plans can now be associated with more than one SageMaker AI resource type. You can run SageMaker training jobs, SageMaker HyperPod clusters, SageMaker Inference endpoints and SageMak…"
+   },
+   {
+    "title": "Amazon MSK Replicator is now available in AWS European Sovereign Cloud (Germany) region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-replicator-additional-aws-region-european-sovereign-cloud",
+    "summary": "You can now use Amazon MSK Replicator in the AWS European Sovereign Cloud (Germany) region to replicate streaming data across Amazon MSK clusters, and from external Apache Kafka clusters, including on-premises, self-mana…"
    }
   ],
   "digest_date": "17 Dec 2026"
