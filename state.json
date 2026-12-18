@@ -883,154 +883,8 @@
    "date": "17 Dec 2026"
   },
   "fails": 0,
-  "pending": [
-   {
-    "title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/",
-    "summary": "Starting today, eligible customers paying by credit or debit card can view their Payment Threshold on the Payments page of the AWS Billing and Cost Management console. Your Payment Threshold is the amount of usage AWS le…"
-   },
-   {
-    "title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
-    "summary": "Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive credentials at the start of …"
-   },
-   {
-    "title": "Amazon SES now helps identify auto-replies in event notifications",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/",
-    "summary": "Amazon Simple Email Service (SES) now helps you identify auto-replies, such as out-of-office messages through a new bounce subtype. Previously, SES reported an auto-reply the same way as a temporary delivery problem, whi…"
-   },
-   {
-    "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/",
-    "summary": "Amazon EC2 High Memory U7i-8TB instances (u7i-8tb.112xlarge) are now available in the AWS Asia Pacific (Thailand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel…"
-   },
-   {
-    "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark",
-    "summary": "AWS Clean Rooms now supports larger worker types of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest worker type available wa…"
-   },
-   {
-    "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
-    "summary": "Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat interactions, so managers can review AI agent behaviors, diagnose issues, and improve customer experiences. Managers can view trace…"
-   },
-   {
-    "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
-    "summary": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in bot…"
-   },
-   {
-    "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
-    "summary": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a ne…"
-   },
-   {
-    "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
-    "summary": "AWS User Experience Customization (UXC) is now available in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. With UXC, account administrators can set a custom account color and control which services and Re…"
-   },
-   {
-    "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
-    "summary": "Today, AWS announces the preview of database cluster groups for Amazon Aurora PostgreSQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibil…"
-   },
-   {
-    "title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
-    "summary": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports Amazon CloudWatch Database Insights – Standard and Advanced modes. You can now monitor your RDS for Db2 instances in one view, with curated dashboards …"
-   },
-   {
-    "title": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/",
-    "summary": "Today, we are announcing the general availability of 6 new languages and eleven new voices on the Amazon Polly Generative engine. Each new language comes with one voice: Slovak (Lubomír), Galician (Tereixa), Hungarian (G…"
-   },
-   {
-    "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
-    "summary": "AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including att…"
-   },
-   {
-    "title": "Amazon Connect Customer now supports persisted flow attributes",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/",
-    "summary": "Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and modules during the sa…"
-   },
-   {
-    "title": "AWS Deadline Cloud now supports ComfyUI",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-deadline-cloud-now-supports-comfyui/",
-    "summary": "AWS Deadline Cloud now supports ComfyUI with a new submitter that lets you send ComfyUI workflows to Deadline Cloud as render jobs. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloa…"
-   },
-   {
-    "title": "AWS Marketplace sellers can now set a custom disbursement frequency",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-disbursement-frequency/",
-    "summary": "AWS Marketplace sellers can now choose how often they receive disbursements by setting a custom frequency of every 2 to 14 days. Until now, sellers could choose only a daily or monthly schedule. A custom frequency gives …"
-   },
-   {
-    "title": "Amazon SES introduces a health page in Virtual Deliverability Manager",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-vdm-healthpage/",
-    "summary": "Amazon Simple Email Service (SES) now offers a health page in Virtual Deliverability Manager (VDM) that gives each account a health score from 0 to 100 and shows the recommendations that lower it. The health page updates…"
-   },
-   {
-    "title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/",
-    "summary": "AWS Marketplace sellers can now manage bank accounts and disbursement methods on the new Disbursements page in AWS Partner Central. Until now, sellers could manage these settings only in the AWS Marketplace Management Po…"
-   },
-   {
-    "title": "AWS WAF now detects Agentic Offensive Framework infrastructure",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
-    "summary": "Today AWS WAF updated the IP reputation list managed rule group to help customers detect IP addresses associated with Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, P…"
-   },
-   {
-    "title": "Amazon EMR on EC2 is now available in Middle East (Saudi Arabia) and South America (Chile)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/emr-ec2-saudi-arabia-chile/",
-    "summary": "Amazon EMR on EC2 is now available in the Middle East (Saudi Arabia) and South America (Chile) AWS Regions, enabling customers in these geographies to run big data processing workloads closer to their data sources and en…"
-   },
-   {
-    "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
-    "summary": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue Data…"
-   },
-   {
-    "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
-    "summary": "AWS CloudFormation now supports stack alias, a simple way to rename your stacks without touching the resources they manage. You can give any existing stack a new name in a single step and update that name as many times a…"
-   },
-   {
-    "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
-    "summary": "Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only for Outbound Campaigns and Customer First Callbacks, AMD is now supporte…"
-   },
-   {
-    "title": "Amazon CloudWatch now supports AWS Config configuration items",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
-    "summary": "Amazon CloudWatch now supports ingestion of AWS Config configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and Amazon CloudWatch Omni . AWS C…"
-   },
-   {
-    "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
-    "summary": "Amazon S3 server access logs delivered through Amazon CloudWatch Logs let you choose which logging fields to include. Leave out the fields you don't need to reduce the size of your logs and the cost of storing and ingest…"
-   },
-   {
-    "title": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
-    "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g, C9gd, M9g, and M9gd instances are available in the AWS Asia Pacific (Mumbai) region. These instances are powered by AWS Graviton5 processors, the fifth gener…"
-   },
-   {
-    "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
-    "summary": "Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in those accounts can run…"
-   },
-   {
-    "title": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
-    "summary": "Amazon SageMaker AI Flexible Training Plans can now be associated with more than one SageMaker AI resource type. You can run SageMaker training jobs, SageMaker HyperPod clusters, SageMaker Inference endpoints and SageMak…"
-   },
-   {
-    "title": "Amazon MSK Replicator is now available in AWS European Sovereign Cloud (Germany) region",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-replicator-additional-aws-region-european-sovereign-cloud",
-    "summary": "You can now use Amazon MSK Replicator in the AWS European Sovereign Cloud (Germany) region to replicate streaming data across Amazon MSK clusters, and from external Apache Kafka clusters, including on-premises, self-mana…"
-   }
-  ],
-  "digest_date": "17 Dec 2026"
+  "pending": [],
+  "digest_date": "18 Dec 2026"
  },
  "apple-dev-releases": {
   "seen": [
@@ -1935,6 +1789,7 @@
  },
  "razorpay-node": {
   "seen": [
+   "tag:github.com,2008:Repository/34113935/v2.9.9",
    "tag:github.com,2008:Repository/34113935/v2.9.8",
    "tag:github.com,2008:Repository/34113935/v2.9.7",
    "tag:github.com,2008:Repository/34113935/v2.9.6",
@@ -1948,20 +1803,21 @@
   ],
   "recent": [
    {
-    "title": "v2.9.8",
-    "link": "https://github.com/razorpay/razorpay-node/releases/tag/v2.9.8",
-    "date": "15 Jul 2026"
+    "title": "v2.9.9",
+    "link": "https://github.com/razorpay/razorpay-node/releases/tag/v2.9.9",
+    "date": "18 Dec 2026"
    }
   ],
   "latest": {
-   "title": "v2.9.8",
-   "link": "https://github.com/razorpay/razorpay-node/releases/tag/v2.9.8",
-   "date": "15 Jul 2026"
+   "title": "v2.9.9",
+   "link": "https://github.com/razorpay/razorpay-node/releases/tag/v2.9.9",
+   "date": "18 Dec 2026"
   },
   "fails": 0
  },
  "razorpay-python": {
   "seen": [
+   "tag:github.com,2008:Repository/46411248/v2.0.2",
    "tag:github.com,2008:Repository/46411248/v2.0.1",
    "tag:github.com,2008:Repository/46411248/v2.0.0",
    "tag:github.com,2008:Repository/46411248/v1.5.0",
@@ -1975,15 +1831,15 @@
   ],
   "recent": [
    {
-    "title": "v2.0.1",
-    "link": "https://github.com/razorpay/razorpay-python/releases/tag/v2.0.1",
-    "date": "09 Mar 2026"
+    "title": "v2.0.2",
+    "link": "https://github.com/razorpay/razorpay-python/releases/tag/v2.0.2",
+    "date": "18 Dec 2026"
    }
   ],
   "latest": {
-   "title": "v2.0.1",
-   "link": "https://github.com/razorpay/razorpay-python/releases/tag/v2.0.1",
-   "date": "09 Mar 2026"
+   "title": "v2.0.2",
+   "link": "https://github.com/razorpay/razorpay-python/releases/tag/v2.0.2",
+   "date": "18 Dec 2026"
   },
   "fails": 0
  },
