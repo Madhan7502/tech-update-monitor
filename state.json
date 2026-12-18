@@ -375,11 +375,6 @@
  },
  "aws-security": {
   "seen": [
-   "6eca7f8d234e86659ea0d8e5f4fbe56e266ee52a",
-   "30e7f0996303be5c9708cf4dea67bd74b30915c3",
-   "747ba5b206817f8e55c9e3c7ceb816e1ac62a487",
-   "7bedd81a1a73f1fd322a17bc65eeed2521941b93",
-   "cfeba5977006e50e5ee07f6e8c4c73579bb43580",
    "e81362c00ed482c70f5cb588e981b967d9fc9da2",
    "471b8a55f905a6997b7ba012273a1553373dd6c9",
    "62bedc357987cfe52bfd7c4beb3a8bd56539119e",
@@ -403,6 +398,15 @@
    "1eb12711994dc55f5ad413395c5e64aada9ee0be",
    "d663e9c98025f18be8c6e5fc11aff4f971770acb",
    "ddb89df52d71863e5084ee5b43cdf5e6826226d0",
+   "57290e188b7517f771f50d53d911945fdf292e87",
+   "118f7ca6fcae4c184091b89999981347107b04ca",
+   "5ee6f2d56d479eaa419ede797e0b1c8df129dfe1",
+   "f08fd54035984affbd3e93ec4d132a9c01ee8f72",
+   "6eca7f8d234e86659ea0d8e5f4fbe56e266ee52a",
+   "30e7f0996303be5c9708cf4dea67bd74b30915c3",
+   "747ba5b206817f8e55c9e3c7ceb816e1ac62a487",
+   "7bedd81a1a73f1fd322a17bc65eeed2521941b93",
+   "cfeba5977006e50e5ee07f6e8c4c73579bb43580",
    "9dc239af4c7c042dbd17e3d3b2839e9f1cbf1ec2",
    "9b270cdae1efe7fb2670de7243cf455ac4fdc705",
    "03b8e5415a84f10f40f3c028b5672da74c360f5b",
@@ -510,15 +514,15 @@
   ],
   "recent": [
    {
-    "title": "PHP Foundation Security Releases – December 17, 2026",
-    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-232-aws/",
-    "date": "17 Dec 2026"
+    "title": "CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP",
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-236-aws/",
+    "date": "18 Dec 2026"
    }
   ],
   "latest": {
-   "title": "PHP Foundation Security Releases – December 17, 2026",
-   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-232-aws/",
-   "date": "17 Dec 2026"
+   "title": "CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP",
+   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-236-aws/",
+   "date": "18 Dec 2026"
   },
   "fails": 0
  },
@@ -527,16 +531,19 @@
    "7bee7cd5ef42bfe0f7db8d10578991b492e94f36",
    "ab0b3782207eb8004c8e08d87337886dfb379000",
    "752b31fd336009ebb8790df21e46c032ce13ee5b",
+   "003dd78ce5baa56ab851ea19f19a0b31b4d0fddb",
    "10b26cf3d86490ada873e11b562bc6ef94a7cfd5",
    "0c17227a2f456d0ad570cb7d2c19230817a4de86",
+   "8425e3345920f11894a28c1a084d5f5f94fb3b4c",
    "1dfdd0500fbfd036692ae8a2370a13cf2187b2f9",
+   "232d8e8d72621d51d7406ee1f505bddce0e911e0",
    "f285c6436cdbc8c92fe64f8100056c1460b8b66b",
    "b80baed817d7a775dd8763b75be7cde6c9e72d82",
    "f0e0c68621422bab2e6665363bfb8ad9d9e48299",
    "117e69f651e6b851f328fbd3487f62e40c7acae0",
    "df255589dda3cf5097fba28cb0a05477832a9677",
-   "6fab1f14d0efd90ca03d9158c408cef775487e8d",
    "0b842dea79a20115fd683bedeb3e115ecf68bc85",
+   "6fab1f14d0efd90ca03d9158c408cef775487e8d",
    "72e20b28dfa688d92930c24c284a9c8c1af496e9",
    "bc04c991c7d58dfc4357dfd3175bdc080a95392f",
    "5670539351a6db1bde96b70e1cbaf1b913e3cae2",
@@ -546,8 +553,8 @@
    "e51dfb2d4038e4f7ab674198edc18ba536d8fc1c",
    "ba8b4781f5113bdaa2fd162c402811d7192cad34",
    "730cf111e12e3d5451b5670165785a22132fbaf0",
-   "582201ae63121653654fded67b2cc3569142c1a5",
    "99533c80a562c1883978226f21de47d3469a4f21",
+   "582201ae63121653654fded67b2cc3569142c1a5",
    "85ac144fb7b1624ab4fee49cd8115028ad0a139a",
    "d5b48d29b8b8d0eabdfd787e450140c1e770d1df",
    "caffa1541be86557a9f29ca3e5df22e202a7ce6a",
@@ -562,7 +569,6 @@
    "061bcb23fd108c276801203d1035a04109e57a13",
    "f92de52ebc4ef4d05dfcd0f8c771ce0b40d73e09",
    "ff90cded343a06b0b4c0e617861a501cd00400ce",
-   "003dd78ce5baa56ab851ea19f19a0b31b4d0fddb",
    "3738cb734cb5288918bb2e9aa61ab4cae9947c0f",
    "6d613c49595364017f6cfc8b8c8819188f6ed1a7",
    "7878d71b815350a65869ef05efd719a980102376",
@@ -821,9 +827,7 @@
    "ef08b635a8d772d11019dc51aad038b5360bf366",
    "443ac279634964d7fcb4d887d83c96d9ca10c6c4",
    "aa83ec46d840050d414a1e740a0118affd2c3401",
-   "28b5f972175159f477e65b2adf87473598889407",
-   "dcb28931c531edb18b35370ff3c3d3fc6747655d",
-   "17af86fbb5e5842967a551d5135a25faee49aecd"
+   "28b5f972175159f477e65b2adf87473598889407"
   ],
   "recent": [
    {
@@ -842,6 +846,11 @@
     "date": "18 Dec 2026"
    },
    {
+    "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/",
+    "date": "18 Dec 2026"
+   },
+   {
     "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
     "date": "18 Dec 2026"
@@ -852,29 +861,24 @@
     "date": "18 Dec 2026"
    },
    {
+    "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
+    "date": "18 Dec 2026"
+   },
+   {
     "title": "AWS WAF introduces granular IP category labels for anonymization sources",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+    "date": "18 Dec 2026"
+   },
+   {
+    "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
     "date": "18 Dec 2026"
    },
    {
     "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
     "date": "18 Dec 2026"
-   },
-   {
-    "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
-    "date": "17 Dec 2026"
-   },
-   {
-    "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
-    "date": "17 Dec 2026"
-   },
-   {
-    "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
-    "date": "17 Dec 2026"
    }
   ],
   "latest": {
@@ -918,6 +922,16 @@
     "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
     "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the December 2026 Monthly Recommended Patch (MRP) for Oracle Database version 19c and 26ai. The December 2026 MRP is applied on top of the October 2…"
+   },
+   {
+    "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
+    "summary": "Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use …"
+   },
+   {
+    "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+    "summary": "Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests p…"
    }
   ],
   "digest_date": "18 Dec 2026"
@@ -1114,6 +1128,7 @@
  },
  "apple-dev-news": {
   "seen": [
+   "https://developer.apple.com/news/?id=35iax50x",
    "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
    "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
    "https://developer.apple.com/news/migrate-users-with-app-replacement",
@@ -1193,15 +1208,15 @@
   ],
   "recent": [
    {
-    "title": "Get ready with the latest beta releases",
-    "link": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
-    "date": "15 Dec 2026"
+    "title": "Dive into agentic coding",
+    "link": "https://developer.apple.com/news/?id=35iax50x",
+    "date": "18 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Get ready with the latest beta releases",
-   "link": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
-   "date": "15 Dec 2026"
+   "title": "Dive into agentic coding",
+   "link": "https://developer.apple.com/news/?id=35iax50x",
+   "date": "18 Dec 2026"
   },
   "fails": 0
  },
