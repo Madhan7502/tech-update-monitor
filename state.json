@@ -524,6 +524,13 @@
  },
  "aws-whats-new": {
   "seen": [
+   "7bee7cd5ef42bfe0f7db8d10578991b492e94f36",
+   "ab0b3782207eb8004c8e08d87337886dfb379000",
+   "752b31fd336009ebb8790df21e46c032ce13ee5b",
+   "10b26cf3d86490ada873e11b562bc6ef94a7cfd5",
+   "0c17227a2f456d0ad570cb7d2c19230817a4de86",
+   "1dfdd0500fbfd036692ae8a2370a13cf2187b2f9",
+   "f285c6436cdbc8c92fe64f8100056c1460b8b66b",
    "b80baed817d7a775dd8763b75be7cde6c9e72d82",
    "f0e0c68621422bab2e6665363bfb8ad9d9e48299",
    "117e69f651e6b851f328fbd3487f62e40c7acae0",
@@ -816,16 +823,44 @@
    "aa83ec46d840050d414a1e740a0118affd2c3401",
    "28b5f972175159f477e65b2adf87473598889407",
    "dcb28931c531edb18b35370ff3c3d3fc6747655d",
-   "17af86fbb5e5842967a551d5135a25faee49aecd",
-   "c85c7e95f87cdf18e1a4523197e28439f28de3e2",
-   "b95c1bb1d4d120f1899fe82c743e877778f1392f",
-   "32830008107d01a6562024ad77107d1a3d79cbfe",
-   "f1310b37ba8fb89a9cbb6915da4abfdbb190bed2",
-   "66800ffddbfdfc33ae7e34f2d6d1618817c4ef5f",
-   "8f00cf446f01df8789616760fda94c913c7cbbd7",
-   "bd7c63b7c0f9f1003452cc8e3c26309897313fd9"
+   "17af86fbb5e5842967a551d5135a25faee49aecd"
   ],
   "recent": [
+   {
+    "title": "Amazon EC2 G7 instances now available in additional Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+    "date": "18 Dec 2026"
+   },
+   {
+    "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+    "date": "18 Dec 2026"
+   },
+   {
+    "title": "AWS Lambda durable functions now supports stopping executions in bulk",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+    "date": "18 Dec 2026"
+   },
+   {
+    "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
+    "date": "18 Dec 2026"
+   },
+   {
+    "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+    "date": "18 Dec 2026"
+   },
+   {
+    "title": "AWS WAF introduces granular IP category labels for anonymization sources",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+    "date": "18 Dec 2026"
+   },
+   {
+    "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
+    "date": "18 Dec 2026"
+   },
    {
     "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
@@ -840,50 +875,51 @@
     "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
     "date": "17 Dec 2026"
-   },
-   {
-    "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
-    "date": "17 Dec 2026"
-   },
-   {
-    "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
-    "date": "17 Dec 2026"
-   },
-   {
-    "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
-    "date": "17 Dec 2026"
-   },
-   {
-    "title": "Amazon CloudWatch now supports AWS Config configuration items",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
-    "date": "17 Dec 2026"
-   },
-   {
-    "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
-    "date": "17 Dec 2026"
-   },
-   {
-    "title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/",
-    "date": "17 Dec 2026"
-   },
-   {
-    "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
-    "date": "17 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
-   "date": "17 Dec 2026"
+   "title": "Amazon EC2 G7 instances now available in additional Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+   "date": "18 Dec 2026"
   },
   "fails": 0,
-  "pending": [],
+  "pending": [
+   {
+    "title": "Amazon EC2 G7 instances now available in additional Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+    "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions. G7…"
+   },
+   {
+    "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+    "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference perform…"
+   },
+   {
+    "title": "AWS Lambda durable functions now supports stopping executions in bulk",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+    "summary": "AWS Lambda durable functions now supports stopping durable executions in bulk. When a bug or operational incident results in the need to stop multiple durable executions, you can now stop a set of executions with a singl…"
+   },
+   {
+    "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
+    "summary": "Amazon Connect Customer Global Resiliency now moves queued customer first callbacks to your linked AWS Region during a region switch. End users who chose a callback instead of waiting on hold get their callback, regardle…"
+   },
+   {
+    "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+    "summary": "Amazon Simple Email Service (SES) now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf. Previou…"
+   },
+   {
+    "title": "AWS WAF introduces granular IP category labels for anonymization sources",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+    "summary": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be i…"
+   },
+   {
+    "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
+    "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the December 2026 Monthly Recommended Patch (MRP) for Oracle Database version 19c and 26ai. The December 2026 MRP is applied on top of the October 2…"
+   }
+  ],
   "digest_date": "18 Dec 2026"
  },
  "apple-dev-releases": {
@@ -1902,6 +1938,7 @@
  },
  "facebook-android": {
   "seen": [
+   "tag:github.com,2008:Repository/659341/sdk-version-19.1.0",
    "tag:github.com,2008:Repository/659341/sdk-version-19.0.1",
    "tag:github.com,2008:Repository/659341/sdk-version-19.0.0",
    "tag:github.com,2008:Repository/659341/sdk-version-18.3.0",
@@ -1916,20 +1953,21 @@
   ],
   "recent": [
    {
-    "title": "sdk-version-19.0.1",
-    "link": "https://github.com/meta/facebook-android-sdk/releases/tag/sdk-version-19.0.1",
-    "date": "04 Nov 2026"
+    "title": "sdk-version-19.1.0",
+    "link": "https://github.com/meta/facebook-android-sdk/releases/tag/sdk-version-19.1.0",
+    "date": "18 Dec 2026"
    }
   ],
   "latest": {
-   "title": "sdk-version-19.0.1",
-   "link": "https://github.com/meta/facebook-android-sdk/releases/tag/sdk-version-19.0.1",
-   "date": "04 Nov 2026"
+   "title": "sdk-version-19.1.0",
+   "link": "https://github.com/meta/facebook-android-sdk/releases/tag/sdk-version-19.1.0",
+   "date": "18 Dec 2026"
   },
   "fails": 0
  },
  "facebook-ios": {
   "seen": [
+   "tag:github.com,2008:Repository/738491/v19.1.0",
    "tag:github.com,2008:Repository/738491/v19.0.1",
    "tag:github.com,2008:Repository/738491/v19.0.0",
    "tag:github.com,2008:Repository/738491/v18.1.1",
@@ -1944,15 +1982,15 @@
   ],
   "recent": [
    {
-    "title": "Facebook SDK v19.0.1",
-    "link": "https://github.com/meta/facebook-ios-sdk/releases/tag/v19.0.1",
-    "date": "09 Dec 2026"
+    "title": "Facebook SDK v19.1.0",
+    "link": "https://github.com/meta/facebook-ios-sdk/releases/tag/v19.1.0",
+    "date": "18 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Facebook SDK v19.0.1",
-   "link": "https://github.com/meta/facebook-ios-sdk/releases/tag/v19.0.1",
-   "date": "09 Dec 2026"
+   "title": "Facebook SDK v19.1.0",
+   "link": "https://github.com/meta/facebook-ios-sdk/releases/tag/v19.1.0",
+   "date": "18 Dec 2026"
   },
   "fails": 0
  },
