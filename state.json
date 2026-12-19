@@ -537,9 +537,9 @@
    "003dd78ce5baa56ab851ea19f19a0b31b4d0fddb",
    "10b26cf3d86490ada873e11b562bc6ef94a7cfd5",
    "e28d1f92dcddaadacd185313952361dd2cab66f0",
+   "0c17227a2f456d0ad570cb7d2c19230817a4de86",
    "d95ba80f7dd6052e7d31f8d1847e7bcedbdcd432",
    "5300d7742cf9a67f311bbd37058e6587f7cb4ab3",
-   "0c17227a2f456d0ad570cb7d2c19230817a4de86",
    "8425e3345920f11894a28c1a084d5f5f94fb3b4c",
    "232d8e8d72621d51d7406ee1f505bddce0e911e0",
    "1dfdd0500fbfd036692ae8a2370a13cf2187b2f9",
@@ -559,8 +559,8 @@
    "e51dfb2d4038e4f7ab674198edc18ba536d8fc1c",
    "ba8b4781f5113bdaa2fd162c402811d7192cad34",
    "730cf111e12e3d5451b5670165785a22132fbaf0",
-   "582201ae63121653654fded67b2cc3569142c1a5",
    "99533c80a562c1883978226f21de47d3469a4f21",
+   "582201ae63121653654fded67b2cc3569142c1a5",
    "85ac144fb7b1624ab4fee49cd8115028ad0a139a",
    "d5b48d29b8b8d0eabdfd787e450140c1e770d1df",
    "caffa1541be86557a9f29ca3e5df22e202a7ce6a",
@@ -876,8 +876,8 @@
     "date": "18 Dec 2026"
    },
    {
-    "title": "Amazon VPC IPAM policies now support Network Load Balancers",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
+    "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
     "date": "18 Dec 2026"
    }
   ],
