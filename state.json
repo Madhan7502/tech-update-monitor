@@ -528,13 +528,19 @@
  },
  "aws-whats-new": {
   "seen": [
+   "ce2a3d1f35df05633b22f6975fcd0ec56ee018ff",
+   "60823cb0a471f6edd060c18eec318bb570f77800",
+   "d9f0fcc412c6f9d80fd573e88d47e1720967bf71",
    "7bee7cd5ef42bfe0f7db8d10578991b492e94f36",
    "ab0b3782207eb8004c8e08d87337886dfb379000",
    "752b31fd336009ebb8790df21e46c032ce13ee5b",
    "003dd78ce5baa56ab851ea19f19a0b31b4d0fddb",
    "10b26cf3d86490ada873e11b562bc6ef94a7cfd5",
+   "e28d1f92dcddaadacd185313952361dd2cab66f0",
    "0c17227a2f456d0ad570cb7d2c19230817a4de86",
    "8425e3345920f11894a28c1a084d5f5f94fb3b4c",
+   "d95ba80f7dd6052e7d31f8d1847e7bcedbdcd432",
+   "5300d7742cf9a67f311bbd37058e6587f7cb4ab3",
    "1dfdd0500fbfd036692ae8a2370a13cf2187b2f9",
    "232d8e8d72621d51d7406ee1f505bddce0e911e0",
    "f285c6436cdbc8c92fe64f8100056c1460b8b66b",
@@ -821,15 +827,24 @@
    "a69b611574f3c493c2d4b20374528cc3eb1a502e",
    "1d39ce5ee5dfee255c83d7eff1e924190d30d5a4",
    "56a2ac1b9a1416bad18e0fde6bc2d0d822784645",
-   "6c492755e5a7606d53f702f3e8eed7e6e04a98f6",
-   "b5cd935e83718c96c5ac723277ce0040bf22d4f2",
-   "44a2e5ac22905bf0eb0a90f2575dd2467dd3bbca",
-   "ef08b635a8d772d11019dc51aad038b5360bf366",
-   "443ac279634964d7fcb4d887d83c96d9ca10c6c4",
-   "aa83ec46d840050d414a1e740a0118affd2c3401",
-   "28b5f972175159f477e65b2adf87473598889407"
+   "6c492755e5a7606d53f702f3e8eed7e6e04a98f6"
   ],
   "recent": [
+   {
+    "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+    "date": "18 Dec 2026"
+   },
+   {
+    "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+    "date": "18 Dec 2026"
+   },
+   {
+    "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+    "date": "18 Dec 2026"
+   },
    {
     "title": "Amazon EC2 G7 instances now available in additional Regions",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
@@ -856,34 +871,19 @@
     "date": "18 Dec 2026"
    },
    {
+    "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
+    "date": "18 Dec 2026"
+   },
+   {
     "title": "Amazon SES now supports automatic domain verification with Domain Connect",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
-    "date": "18 Dec 2026"
-   },
-   {
-    "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
-    "date": "18 Dec 2026"
-   },
-   {
-    "title": "AWS WAF introduces granular IP category labels for anonymization sources",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
-    "date": "18 Dec 2026"
-   },
-   {
-    "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
-    "date": "18 Dec 2026"
-   },
-   {
-    "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
     "date": "18 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Amazon EC2 G7 instances now available in additional Regions",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+   "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
    "date": "18 Dec 2026"
   },
   "fails": 0,
@@ -932,6 +932,36 @@
     "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
     "summary": "Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests p…"
+   },
+   {
+    "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+    "summary": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments u…"
+   },
+   {
+    "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+    "summary": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of your data, and applications in all three Regions read and write to one s…"
+   },
+   {
+    "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+    "summary": "Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view. You can run a trigger before or after the operation, once for each m…"
+   },
+   {
+    "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
+    "summary": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports in-place major version upgrades from Db2 11.5 to Db2 12.1.5 and later.​ ​​​You can upgrade by modifying the DB instance using the AWS Management Consol…"
+   },
+   {
+    "title": "Amazon VPC IPAM policies now support Network Load Balancers",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
+    "summary": "Amazon Virtual Private Cloud (VPC) IP Address Manager (IPAM) policies now let you control which public IPv4 addresses your internet-facing Network Load Balancers (NLBs) use. You can now centrally configure and enforce IP…"
+   },
+   {
+    "title": "AWS Interconnect - last mile launches partner discovery service",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/",
+    "summary": "Today, AWS announced a discovery service for AWS Interconnect - last mile. You can now see which last mile providers can connect your location to AWS, without contacting them one by one. You can also compare their instal…"
    }
   ],
   "digest_date": "18 Dec 2026"
