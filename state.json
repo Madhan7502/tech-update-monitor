@@ -531,18 +531,18 @@
    "ce2a3d1f35df05633b22f6975fcd0ec56ee018ff",
    "60823cb0a471f6edd060c18eec318bb570f77800",
    "d9f0fcc412c6f9d80fd573e88d47e1720967bf71",
-   "7bee7cd5ef42bfe0f7db8d10578991b492e94f36",
    "ab0b3782207eb8004c8e08d87337886dfb379000",
+   "7bee7cd5ef42bfe0f7db8d10578991b492e94f36",
    "752b31fd336009ebb8790df21e46c032ce13ee5b",
    "003dd78ce5baa56ab851ea19f19a0b31b4d0fddb",
    "10b26cf3d86490ada873e11b562bc6ef94a7cfd5",
    "e28d1f92dcddaadacd185313952361dd2cab66f0",
-   "0c17227a2f456d0ad570cb7d2c19230817a4de86",
-   "8425e3345920f11894a28c1a084d5f5f94fb3b4c",
    "d95ba80f7dd6052e7d31f8d1847e7bcedbdcd432",
    "5300d7742cf9a67f311bbd37058e6587f7cb4ab3",
-   "1dfdd0500fbfd036692ae8a2370a13cf2187b2f9",
+   "0c17227a2f456d0ad570cb7d2c19230817a4de86",
+   "8425e3345920f11894a28c1a084d5f5f94fb3b4c",
    "232d8e8d72621d51d7406ee1f505bddce0e911e0",
+   "1dfdd0500fbfd036692ae8a2370a13cf2187b2f9",
    "f285c6436cdbc8c92fe64f8100056c1460b8b66b",
    "b80baed817d7a775dd8763b75be7cde6c9e72d82",
    "f0e0c68621422bab2e6665363bfb8ad9d9e48299",
@@ -559,8 +559,8 @@
    "e51dfb2d4038e4f7ab674198edc18ba536d8fc1c",
    "ba8b4781f5113bdaa2fd162c402811d7192cad34",
    "730cf111e12e3d5451b5670165785a22132fbaf0",
-   "99533c80a562c1883978226f21de47d3469a4f21",
    "582201ae63121653654fded67b2cc3569142c1a5",
+   "99533c80a562c1883978226f21de47d3469a4f21",
    "85ac144fb7b1624ab4fee49cd8115028ad0a139a",
    "d5b48d29b8b8d0eabdfd787e450140c1e770d1df",
    "caffa1541be86557a9f29ca3e5df22e202a7ce6a",
@@ -846,13 +846,13 @@
     "date": "18 Dec 2026"
    },
    {
-    "title": "Amazon EC2 G7 instances now available in additional Regions",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+    "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
     "date": "18 Dec 2026"
    },
    {
-    "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+    "title": "Amazon EC2 G7 instances now available in additional Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
     "date": "18 Dec 2026"
    },
    {
@@ -876,8 +876,8 @@
     "date": "18 Dec 2026"
    },
    {
-    "title": "Amazon SES now supports automatic domain verification with Domain Connect",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+    "title": "Amazon VPC IPAM policies now support Network Load Balancers",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
     "date": "18 Dec 2026"
    }
   ],
@@ -887,84 +887,8 @@
    "date": "18 Dec 2026"
   },
   "fails": 0,
-  "pending": [
-   {
-    "title": "Amazon EC2 G7 instances now available in additional Regions",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
-    "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions. G7…"
-   },
-   {
-    "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
-    "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference perform…"
-   },
-   {
-    "title": "AWS Lambda durable functions now supports stopping executions in bulk",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
-    "summary": "AWS Lambda durable functions now supports stopping durable executions in bulk. When a bug or operational incident results in the need to stop multiple durable executions, you can now stop a set of executions with a singl…"
-   },
-   {
-    "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
-    "summary": "Amazon Connect Customer Global Resiliency now moves queued customer first callbacks to your linked AWS Region during a region switch. End users who chose a callback instead of waiting on hold get their callback, regardle…"
-   },
-   {
-    "title": "Amazon SES now supports automatic domain verification with Domain Connect",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
-    "summary": "Amazon Simple Email Service (SES) now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf. Previou…"
-   },
-   {
-    "title": "AWS WAF introduces granular IP category labels for anonymization sources",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
-    "summary": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be i…"
-   },
-   {
-    "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
-    "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the December 2026 Monthly Recommended Patch (MRP) for Oracle Database version 19c and 26ai. The December 2026 MRP is applied on top of the October 2…"
-   },
-   {
-    "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
-    "summary": "Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use …"
-   },
-   {
-    "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
-    "summary": "Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests p…"
-   },
-   {
-    "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
-    "summary": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments u…"
-   },
-   {
-    "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
-    "summary": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of your data, and applications in all three Regions read and write to one s…"
-   },
-   {
-    "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
-    "summary": "Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view. You can run a trigger before or after the operation, once for each m…"
-   },
-   {
-    "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
-    "summary": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports in-place major version upgrades from Db2 11.5 to Db2 12.1.5 and later.​ ​​​You can upgrade by modifying the DB instance using the AWS Management Consol…"
-   },
-   {
-    "title": "Amazon VPC IPAM policies now support Network Load Balancers",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
-    "summary": "Amazon Virtual Private Cloud (VPC) IP Address Manager (IPAM) policies now let you control which public IPv4 addresses your internet-facing Network Load Balancers (NLBs) use. You can now centrally configure and enforce IP…"
-   },
-   {
-    "title": "AWS Interconnect - last mile launches partner discovery service",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/",
-    "summary": "Today, AWS announced a discovery service for AWS Interconnect - last mile. You can now see which last mile providers can connect your location to AWS, without contacting them one by one. You can also compare their instal…"
-   }
-  ],
-  "digest_date": "18 Dec 2026"
+  "pending": [],
+  "digest_date": "19 Dec 2026"
  },
  "apple-dev-releases": {
   "seen": [
