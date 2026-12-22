@@ -375,7 +375,6 @@
  },
  "aws-security": {
   "seen": [
-   "62bedc357987cfe52bfd7c4beb3a8bd56539119e",
    "3d78b0e36d08266270b4a2c36a0931843f9bfe04",
    "e510f190e832c9d295ed8fe8fd9e4327d0c825a4",
    "3feda3473804f04743f3e3d721ff77b2a66534d7",
@@ -401,6 +400,8 @@
    "5ee6f2d56d479eaa419ede797e0b1c8df129dfe1",
    "f08fd54035984affbd3e93ec4d132a9c01ee8f72",
    "63b7fb6ef9682af4e36b40a70f1b8a0b15ae466d",
+   "5931c625c35232ff2280076120e371dcaf715293",
+   "62bedc357987cfe52bfd7c4beb3a8bd56539119e",
    "e81362c00ed482c70f5cb588e981b967d9fc9da2",
    "471b8a55f905a6997b7ba012273a1553373dd6c9",
    "6eca7f8d234e86659ea0d8e5f4fbe56e266ee52a",
@@ -515,20 +516,25 @@
   ],
   "recent": [
    {
-    "title": "CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server",
-    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/",
-    "date": "21 Dec 2026"
+    "title": "CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library",
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-238-aws/",
+    "date": "22 Dec 2026"
    }
   ],
   "latest": {
-   "title": "CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server",
-   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/",
-   "date": "21 Dec 2026"
+   "title": "CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library",
+   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-238-aws/",
+   "date": "22 Dec 2026"
   },
   "fails": 0
  },
  "aws-whats-new": {
   "seen": [
+   "60689d0ba66e68d2024e27a8d161948145011ada",
+   "a3e2e96804b62b0926266fac7b851355b35a0576",
+   "eea413ce37b5f11c9f39f81b907e465eb34c14bb",
+   "89ff05efd8ca66fea65181de94098fd976cdd3cb",
+   "171e0a621ee8429c126eedc06d0de2cf8e3bb628",
    "6d24884156d46512c4b2560f32ff247093d36327",
    "4706543c8dabc1bca4cfe4b8f8508edf030f517b",
    "5e4d1ba2535a2056f8f8288955668ec9b371d4ab",
@@ -557,16 +563,16 @@
    "0c17227a2f456d0ad570cb7d2c19230817a4de86",
    "8425e3345920f11894a28c1a084d5f5f94fb3b4c",
    "e0e39c91a47519e5a4c355b36a07b5e18db7a868",
-   "232d8e8d72621d51d7406ee1f505bddce0e911e0",
    "1dfdd0500fbfd036692ae8a2370a13cf2187b2f9",
+   "232d8e8d72621d51d7406ee1f505bddce0e911e0",
    "97181a067cfcb2073b945aa7e9b103558e7e764e",
    "f285c6436cdbc8c92fe64f8100056c1460b8b66b",
    "b80baed817d7a775dd8763b75be7cde6c9e72d82",
    "f0e0c68621422bab2e6665363bfb8ad9d9e48299",
    "117e69f651e6b851f328fbd3487f62e40c7acae0",
    "df255589dda3cf5097fba28cb0a05477832a9677",
-   "0b842dea79a20115fd683bedeb3e115ecf68bc85",
    "6fab1f14d0efd90ca03d9158c408cef775487e8d",
+   "0b842dea79a20115fd683bedeb3e115ecf68bc85",
    "72e20b28dfa688d92930c24c284a9c8c1af496e9",
    "bc04c991c7d58dfc4357dfd3175bdc080a95392f",
    "5670539351a6db1bde96b70e1cbaf1b913e3cae2",
@@ -823,14 +829,34 @@
    "b1e24734819b8442154aa6da6228dbda9657016f",
    "37c2475c2a609cf1dd04939aba52b07d5b4a8c00",
    "0d2157f1c463d7d992e6eb7371519a20f0ed9588",
-   "b858784192128dbc8ba48e2a3858f16fb2475916",
-   "7ccf6b03523294b5f308ca26add4391707736005",
-   "c71718e379912f65ec350fd43eeccff3a1bf04da",
-   "0ef3f159d46f9258b0ca08f918de4ed71ce52921",
-   "41103a102724ab982da9176567c6a550c7a4e63e",
-   "642f22f2aca90883bc5fe23c991e8ff88068a99e"
+   "b858784192128dbc8ba48e2a3858f16fb2475916"
   ],
   "recent": [
+   {
+    "title": "Amazon Cognito now supports shared managed login branding",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+    "date": "22 Dec 2026"
+   },
+   {
+    "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+    "date": "22 Dec 2026"
+   },
+   {
+    "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+    "date": "22 Dec 2026"
+   },
+   {
+    "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+    "date": "22 Dec 2026"
+   },
+   {
+    "title": "AWS Organizations now protects primary email with multi-party approval",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
+    "date": "22 Dec 2026"
+   },
    {
     "title": "Amazon VPC now supports custom rule limits for individual security groups",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
@@ -855,44 +881,51 @@
     "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
     "date": "21 Dec 2026"
-   },
-   {
-    "title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
-    "date": "21 Dec 2026"
-   },
-   {
-    "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
-    "date": "21 Dec 2026"
-   },
-   {
-    "title": "Amazon Connect Customer simplifies Cases APIs for faster integration",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
-    "date": "21 Dec 2026"
-   },
-   {
-    "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
-    "date": "21 Dec 2026"
-   },
-   {
-    "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
-    "date": "21 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Amazon VPC now supports custom rule limits for individual security groups",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
-   "date": "21 Dec 2026"
+   "title": "Amazon Cognito now supports shared managed login branding",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+   "date": "22 Dec 2026"
   },
   "fails": 0,
-  "pending": [],
+  "pending": [
+   {
+    "title": "Amazon Cognito now supports shared managed login branding",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+    "summary": "Amazon Cognito now supports assigning one managed login branding style and one set of terms documents to multiple application clients (app clients) in a user pool. Amazon Cognito helps you add sign-up, sign-in, and acces…"
+   },
+   {
+    "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+    "summary": "Amazon S3 Files is now available in the AWS European Sovereign Cloud. S3 Files delivers a shared file system that connects any AWS compute resource directly with your data in Amazon S3. That means file-based applications…"
+   },
+   {
+    "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+    "summary": "Amazon Relational Database Service (RDS) for PostgreSQL announces Amazon RDS Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202. Amazon RDS Extended Support provides up to thre…"
+   },
+   {
+    "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+    "summary": "Amazon Relational Database Service (Amazon RDS) Custom for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support…"
+   },
+   {
+    "title": "AWS Organizations now protects primary email with multi-party approval",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
+    "summary": "AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations’s management account. Until now, only the root user could change this email address, so whoever held the …"
+   }
+  ],
   "digest_date": "22 Dec 2026"
  },
  "apple-dev-releases": {
   "seen": [
+   "https://developer.apple.com/news/releases/release-20261222f/",
+   "https://developer.apple.com/news/releases/release-20261222e/",
+   "https://developer.apple.com/news/releases/release-20261222d/",
+   "https://developer.apple.com/news/releases/release-20261222c/",
+   "https://developer.apple.com/news/releases/release-20261222b/",
+   "https://developer.apple.com/news/releases/release-20261222a/",
    "https://developer.apple.com/news/releases/release-20261221k/",
    "https://developer.apple.com/news/releases/release-20261221j/",
    "https://developer.apple.com/news/releases/release-20261221i/",
@@ -1080,15 +1113,15 @@
   ],
   "recent": [
    {
-    "title": "iOS 27.3.1 (24C101)",
-    "link": "https://developer.apple.com/news/releases/release-20261221k/",
-    "date": "21 Dec 2026"
+    "title": "iOS 27.4 beta 1 v2 (24D5036l)",
+    "link": "https://developer.apple.com/news/releases/release-20261222f/",
+    "date": "22 Dec 2026"
    }
   ],
   "latest": {
-   "title": "iOS 27.3.1 (24C101)",
-   "link": "https://developer.apple.com/news/releases/release-20261221k/",
-   "date": "21 Dec 2026"
+   "title": "iOS 27.4 beta 1 v2 (24D5036l)",
+   "link": "https://developer.apple.com/news/releases/release-20261222f/",
+   "date": "22 Dec 2026"
   },
   "fails": 0
  },
@@ -2196,6 +2229,7 @@
  },
  "customerio-android": {
   "seen": [
+   "tag:github.com,2008:Repository/355691391/5.4.0",
    "tag:github.com,2008:Repository/355691391/5.3.0",
    "tag:github.com,2008:Repository/355691391/5.2.1",
    "tag:github.com,2008:Repository/355691391/5.2.0",
@@ -2219,20 +2253,21 @@
   ],
   "recent": [
    {
-    "title": "5.3.0",
-    "link": "https://github.com/customerio/customerio-android/releases/tag/5.3.0",
-    "date": "11 Dec 2026"
+    "title": "5.4.0",
+    "link": "https://github.com/customerio/customerio-android/releases/tag/5.4.0",
+    "date": "22 Dec 2026"
    }
   ],
   "latest": {
-   "title": "5.3.0",
-   "link": "https://github.com/customerio/customerio-android/releases/tag/5.3.0",
-   "date": "11 Dec 2026"
+   "title": "5.4.0",
+   "link": "https://github.com/customerio/customerio-android/releases/tag/5.4.0",
+   "date": "22 Dec 2026"
   },
   "fails": 0
  },
  "customerio-ios": {
   "seen": [
+   "tag:github.com,2008:Repository/355691505/5.7.0",
    "tag:github.com,2008:Repository/355691505/5.6.2",
    "tag:github.com,2008:Repository/355691505/5.6.1",
    "tag:github.com,2008:Repository/355691505/5.6.0",
@@ -2270,15 +2305,15 @@
   ],
   "recent": [
    {
-    "title": "5.6.2",
-    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.6.2",
-    "date": "17 Dec 2026"
+    "title": "5.7.0",
+    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.7.0",
+    "date": "22 Dec 2026"
    }
   ],
   "latest": {
-   "title": "5.6.2",
-   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.6.2",
-   "date": "17 Dec 2026"
+   "title": "5.7.0",
+   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.7.0",
+   "date": "22 Dec 2026"
   },
   "fails": 0
  }
