@@ -539,6 +539,7 @@
    "171e0a621ee8429c126eedc06d0de2cf8e3bb628",
    "6d24884156d46512c4b2560f32ff247093d36327",
    "4706543c8dabc1bca4cfe4b8f8508edf030f517b",
+   "f18b57c7e6cb631f9b769a05ae2edab7f8353225",
    "5e4d1ba2535a2056f8f8288955668ec9b371d4ab",
    "b68922e109ba0668b20d033e8d1147a82422a98c",
    "422a0464064b801aef45e6619196e10accb34710",
@@ -828,8 +829,7 @@
    "748a70f6726698d7048854827cf1517d265097ff",
    "4d72ce4f6e7fcaffeb631f76d8a584c5f15661b3",
    "de01eaaf2131bb9cfcc8f89ad3ff93321348acfa",
-   "b1e24734819b8442154aa6da6228dbda9657016f",
-   "37c2475c2a609cf1dd04939aba52b07d5b4a8c00"
+   "b1e24734819b8442154aa6da6228dbda9657016f"
   ],
   "recent": [
    {
@@ -878,8 +878,8 @@
     "date": "21 Dec 2026"
    },
    {
-    "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+    "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
     "date": "21 Dec 2026"
    }
   ],
@@ -889,7 +889,13 @@
    "date": "23 Dec 2026"
   },
   "fails": 0,
-  "pending": [],
+  "pending": [
+   {
+    "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
+    "summary": "Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US). Network Security Manager features always-on security deployment automation that applies AWS WAF, and AWS Shield security…"
+   }
+  ],
   "digest_date": "23 Dec 2026"
  },
  "apple-dev-releases": {
