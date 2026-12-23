@@ -208,6 +208,7 @@
  },
  "node-releases": {
   "seen": [
+   "/blog/release/v27.0.0-alpha.0.5.0?1798042779644",
    "/blog/release/v27.0.0-alpha.0.4.0?1797528577550",
    "/blog/release/v26.15.1?1797520729512",
    "/blog/release/v27.0.0-alpha.0.3.0?1796860018349",
@@ -288,15 +289,15 @@
   ],
   "recent": [
    {
-    "title": "Node.js 27.0.0-alpha.0.4.0 (Alpha)",
-    "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0",
-    "date": "17 Dec 2026"
+    "title": "Node.js 27.0.0-alpha.0.5.0 (Alpha)",
+    "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0",
+    "date": "23 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Node.js 27.0.0-alpha.0.4.0 (Alpha)",
-   "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0",
-   "date": "17 Dec 2026"
+   "title": "Node.js 27.0.0-alpha.0.5.0 (Alpha)",
+   "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0",
+   "date": "23 Dec 2026"
   },
   "fails": 0
  },
@@ -1216,21 +1217,21 @@
    "tag:developer.android.com,2026-12-17:/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
    "tag:developer.android.com,2026-12-17:/blog/posts/time-based-garbage-collection-triggering",
    "tag:developer.android.com,2026-12-16:/blog/posts/notes-from-google-play-2026",
-   "tag:developer.android.com,2026-12-15:/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
    "tag:developer.android.com,2026-12-15:/blog/posts/jetpack-compose-performance-skill-ai-agent",
+   "tag:developer.android.com,2026-12-15:/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
    "tag:developer.android.com,2026-12-15:/blog/posts/androidx-biometric-libraries-jetpack-compose-android",
    "tag:developer.android.com,2026-12-10:/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today",
-   "tag:developer.android.com,2026-12-09:/blog/posts/migrate-views-ui-to-jetpack-compose",
    "tag:developer.android.com,2026-12-09:/blog/posts/opinionated-build-guidance-for-large-projects",
+   "tag:developer.android.com,2026-12-09:/blog/posts/migrate-views-ui-to-jetpack-compose",
    "tag:developer.android.com,2026-12-08:/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
    "tag:developer.android.com,2026-12-07:/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
    "tag:developer.android.com,2026-12-04:/blog/posts/the-first-beta-of-android-18",
    "tag:developer.android.com,2026-12-03:/blog/posts/android-17-qpr-2-is-live-in-aosp",
    "tag:developer.android.com,2026-12-02:/blog/posts/vulkan-high-performance-android-gaming",
    "tag:developer.android.com,2026-11-19:/blog/posts/android-developer-verification-2027",
-   "tag:developer.android.com,2026-11-18:/blog/posts/google-play-adaptive-quality-standards",
    "tag:developer.android.com,2026-11-18:/blog/posts/elevating-game-quality-foldables-large-screens-google-play",
    "tag:developer.android.com,2026-11-18:/blog/posts/jetpack-compose-november-2026-release",
+   "tag:developer.android.com,2026-11-18:/blog/posts/google-play-adaptive-quality-standards",
    "tag:developer.android.com,2026-11-17:/blog/posts/ship-smarter-keep-rules-unblock-dex-optimization",
    "tag:developer.android.com,2026-11-16:/blog/posts/beyond-the-app-google-play-buyer-reach",
    "tag:developer.android.com,2026-11-11:/blog/posts/smileid-camerax-android-identity-verification",
@@ -2210,6 +2211,8 @@
  },
  "customerio-android": {
   "seen": [
+   "tag:github.com,2008:Repository/355691391/5.4.2",
+   "tag:github.com,2008:Repository/355691391/5.4.1",
    "tag:github.com,2008:Repository/355691391/5.4.0",
    "tag:github.com,2008:Repository/355691391/5.3.0",
    "tag:github.com,2008:Repository/355691391/5.2.1",
@@ -2234,15 +2237,15 @@
   ],
   "recent": [
    {
-    "title": "5.4.0",
-    "link": "https://github.com/customerio/customerio-android/releases/tag/5.4.0",
-    "date": "22 Dec 2026"
+    "title": "5.4.2",
+    "link": "https://github.com/customerio/customerio-android/releases/tag/5.4.2",
+    "date": "23 Dec 2026"
    }
   ],
   "latest": {
-   "title": "5.4.0",
-   "link": "https://github.com/customerio/customerio-android/releases/tag/5.4.0",
-   "date": "22 Dec 2026"
+   "title": "5.4.2",
+   "link": "https://github.com/customerio/customerio-android/releases/tag/5.4.2",
+   "date": "23 Dec 2026"
   },
   "fails": 0
  },
