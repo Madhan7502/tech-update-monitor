@@ -530,6 +530,8 @@
  },
  "aws-whats-new": {
   "seen": [
+   "3c5252afacf6c5a1fed692be5b01c32065de7f2c",
+   "8d509094c492b60eaa436fdc4db4444b8c332cb3",
    "60689d0ba66e68d2024e27a8d161948145011ada",
    "a3e2e96804b62b0926266fac7b851355b35a0576",
    "eea413ce37b5f11c9f39f81b907e465eb34c14bb",
@@ -827,11 +829,19 @@
    "4d72ce4f6e7fcaffeb631f76d8a584c5f15661b3",
    "de01eaaf2131bb9cfcc8f89ad3ff93321348acfa",
    "b1e24734819b8442154aa6da6228dbda9657016f",
-   "37c2475c2a609cf1dd04939aba52b07d5b4a8c00",
-   "0d2157f1c463d7d992e6eb7371519a20f0ed9588",
-   "b858784192128dbc8ba48e2a3858f16fb2475916"
+   "37c2475c2a609cf1dd04939aba52b07d5b4a8c00"
   ],
   "recent": [
+   {
+    "title": "AWS Account Management now supports self-service account reopening",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+    "date": "23 Dec 2026"
+   },
+   {
+    "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+    "date": "22 Dec 2026"
+   },
    {
     "title": "Amazon Cognito now supports shared managed login branding",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
@@ -871,52 +881,16 @@
     "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
     "date": "21 Dec 2026"
-   },
-   {
-    "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
-    "date": "21 Dec 2026"
-   },
-   {
-    "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
-    "date": "21 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Amazon Cognito now supports shared managed login branding",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
-   "date": "22 Dec 2026"
+   "title": "AWS Account Management now supports self-service account reopening",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+   "date": "23 Dec 2026"
   },
   "fails": 0,
-  "pending": [
-   {
-    "title": "Amazon Cognito now supports shared managed login branding",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
-    "summary": "Amazon Cognito now supports assigning one managed login branding style and one set of terms documents to multiple application clients (app clients) in a user pool. Amazon Cognito helps you add sign-up, sign-in, and acces…"
-   },
-   {
-    "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
-    "summary": "Amazon S3 Files is now available in the AWS European Sovereign Cloud. S3 Files delivers a shared file system that connects any AWS compute resource directly with your data in Amazon S3. That means file-based applications…"
-   },
-   {
-    "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
-    "summary": "Amazon Relational Database Service (RDS) for PostgreSQL announces Amazon RDS Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202. Amazon RDS Extended Support provides up to thre…"
-   },
-   {
-    "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
-    "summary": "Amazon Relational Database Service (Amazon RDS) Custom for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support…"
-   },
-   {
-    "title": "AWS Organizations now protects primary email with multi-party approval",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
-    "summary": "AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations’s management account. Until now, only the root user could change this email address, so whoever held the …"
-   }
-  ],
-  "digest_date": "22 Dec 2026"
+  "pending": [],
+  "digest_date": "23 Dec 2026"
  },
  "apple-dev-releases": {
   "seen": [
@@ -1127,6 +1101,7 @@
  },
  "apple-dev-news": {
   "seen": [
+   "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
    "https://developer.apple.com/news/?id=35iax50x",
    "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
    "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
@@ -1207,15 +1182,15 @@
   ],
   "recent": [
    {
-    "title": "Dive into agentic coding",
-    "link": "https://developer.apple.com/news/?id=35iax50x",
-    "date": "18 Dec 2026"
+    "title": "High frequency: Inside the ever-evolving world of *Wuthering Waves*",
+    "link": "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
+    "date": "23 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Dive into agentic coding",
-   "link": "https://developer.apple.com/news/?id=35iax50x",
-   "date": "18 Dec 2026"
+   "title": "High frequency: Inside the ever-evolving world of *Wuthering Waves*",
+   "link": "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
+   "date": "23 Dec 2026"
   },
   "fails": 0
  },
