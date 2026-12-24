@@ -531,10 +531,13 @@
  },
  "aws-whats-new": {
   "seen": [
+   "3eb1adfcfcbadc2436ccd7d46e636c6c73d36d2f",
+   "0d9b1bfb263dcb9804ad31f85d0da01533bcb066",
    "12609dcc644ae9a2c9598ada321a4077a2eaa52a",
    "b5936d09022d49224e6bcdfc59cbdb65c85ea216",
    "cbc3ad4aa61d0980e22dd0417ee9062853271c7c",
    "7ad82912e67951a9b03ff7fa72aaeb70f6d46176",
+   "dcb20b91c08aafa541fa34984f5ae2b5c78c9eda",
    "77d7cfa955e45e67ca3829992a5eb6e43a7806b0",
    "3c5252afacf6c5a1fed692be5b01c32065de7f2c",
    "8d509094c492b60eaa436fdc4db4444b8c332cb3",
@@ -573,9 +576,9 @@
    "003dd78ce5baa56ab851ea19f19a0b31b4d0fddb",
    "10b26cf3d86490ada873e11b562bc6ef94a7cfd5",
    "e28d1f92dcddaadacd185313952361dd2cab66f0",
-   "0c17227a2f456d0ad570cb7d2c19230817a4de86",
    "d95ba80f7dd6052e7d31f8d1847e7bcedbdcd432",
    "5300d7742cf9a67f311bbd37058e6587f7cb4ab3",
+   "0c17227a2f456d0ad570cb7d2c19230817a4de86",
    "8425e3345920f11894a28c1a084d5f5f94fb3b4c",
    "e0e39c91a47519e5a4c355b36a07b5e18db7a868",
    "1dfdd0500fbfd036692ae8a2370a13cf2187b2f9",
@@ -827,12 +830,19 @@
    "04e555953405083feb2836bb5744932cf4010ab4",
    "f82b6a73d7963aa2dcc57fa4665f9f895fa9fe01",
    "cfed43f4a5379759e8a9a32ae32cd06f60f7a11a",
-   "ad888ce29bb4e1de4cc3b13aa35875711a943d3f",
-   "3ddf3191777c0543ebaa706c71a5da44bfb6a5c1",
-   "5e572f9a5e41dd283a793052533ac15a33ae08dd",
-   "20962687458db91bbeb71fb2c384a24f61f7c71c"
+   "ad888ce29bb4e1de4cc3b13aa35875711a943d3f"
   ],
   "recent": [
+   {
+    "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+    "date": "23 Dec 2026"
+   },
+   {
+    "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
+    "date": "23 Dec 2026"
+   },
    {
     "title": "New AWS experience now places builders in four additional AWS Regions",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
@@ -854,6 +864,11 @@
     "date": "23 Dec 2026"
    },
    {
+    "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+    "date": "23 Dec 2026"
+   },
+   {
     "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
     "date": "23 Dec 2026"
@@ -867,26 +882,11 @@
     "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
     "date": "22 Dec 2026"
-   },
-   {
-    "title": "Amazon Cognito now supports shared managed login branding",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
-    "date": "22 Dec 2026"
-   },
-   {
-    "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
-    "date": "22 Dec 2026"
-   },
-   {
-    "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
-    "date": "22 Dec 2026"
    }
   ],
   "latest": {
-   "title": "New AWS experience now places builders in four additional AWS Regions",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+   "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
    "date": "23 Dec 2026"
   },
   "fails": 0,
@@ -950,6 +950,21 @@
     "title": "Amazon SES now supports hybrid post-quantum TLS key exchange",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
     "summary": "Amazon Simple Email Service (SES) now supports hybrid post-quantum key exchange using ML-KEM for TLS 1.3 connections to SES endpoints. This helps protect your email and API traffic against \"harvest now, decrypt later\" at…"
+   },
+   {
+    "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+    "summary": "Amazon Elastic Container Service (Amazon ECS) Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances. If you have FIPS requirements, …"
+   },
+   {
+    "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
+    "summary": "AWS announces in-place upgrades for Windows 11 Bring Your Own License (BYOL) WorkSpaces, so customers can move to a newer Windows version in place. Users keep their apps and data during the upgrade. The benefit for custo…"
+   },
+   {
+    "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+    "summary": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference. Customers with European data residency requirement…"
    }
   ],
   "digest_date": "23 Dec 2026"
