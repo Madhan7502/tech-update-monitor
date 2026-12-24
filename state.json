@@ -531,6 +531,7 @@
  },
  "aws-whats-new": {
   "seen": [
+   "b38fa64e2ce6e84774f4887c325b92367b1ef378",
    "3eb1adfcfcbadc2436ccd7d46e636c6c73d36d2f",
    "0d9b1bfb263dcb9804ad31f85d0da01533bcb066",
    "12609dcc644ae9a2c9598ada321a4077a2eaa52a",
@@ -829,10 +830,14 @@
    "a950a772af1cd368d95757547e643fee4632263a",
    "04e555953405083feb2836bb5744932cf4010ab4",
    "f82b6a73d7963aa2dcc57fa4665f9f895fa9fe01",
-   "cfed43f4a5379759e8a9a32ae32cd06f60f7a11a",
-   "ad888ce29bb4e1de4cc3b13aa35875711a943d3f"
+   "cfed43f4a5379759e8a9a32ae32cd06f60f7a11a"
   ],
   "recent": [
+   {
+    "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+    "date": "24 Dec 2026"
+   },
    {
     "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
@@ -877,20 +882,21 @@
     "title": "AWS Account Management now supports self-service account reopening",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
     "date": "23 Dec 2026"
-   },
-   {
-    "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
-    "date": "22 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
-   "date": "23 Dec 2026"
+   "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+   "date": "24 Dec 2026"
   },
   "fails": 0,
-  "pending": [],
+  "pending": [
+   {
+    "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+    "summary": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4…"
+   }
+  ],
   "digest_date": "24 Dec 2026"
  },
  "apple-dev-releases": {
