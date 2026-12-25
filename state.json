@@ -532,6 +532,7 @@
  "aws-whats-new": {
   "seen": [
    "b38fa64e2ce6e84774f4887c325b92367b1ef378",
+   "a808dc97fd94ec7c3af3055a4afdee1c671bdb72",
    "3eb1adfcfcbadc2436ccd7d46e636c6c73d36d2f",
    "0d9b1bfb263dcb9804ad31f85d0da01533bcb066",
    "12609dcc644ae9a2c9598ada321a4077a2eaa52a",
@@ -582,8 +583,8 @@
    "0c17227a2f456d0ad570cb7d2c19230817a4de86",
    "8425e3345920f11894a28c1a084d5f5f94fb3b4c",
    "e0e39c91a47519e5a4c355b36a07b5e18db7a868",
-   "232d8e8d72621d51d7406ee1f505bddce0e911e0",
    "1dfdd0500fbfd036692ae8a2370a13cf2187b2f9",
+   "232d8e8d72621d51d7406ee1f505bddce0e911e0",
    "97181a067cfcb2073b945aa7e9b103558e7e764e",
    "f285c6436cdbc8c92fe64f8100056c1460b8b66b",
    "b80baed817d7a775dd8763b75be7cde6c9e72d82",
@@ -829,13 +830,17 @@
    "647d7df44ca53ba5d73f1722f943f64eddd3ea06",
    "a950a772af1cd368d95757547e643fee4632263a",
    "04e555953405083feb2836bb5744932cf4010ab4",
-   "f82b6a73d7963aa2dcc57fa4665f9f895fa9fe01",
-   "cfed43f4a5379759e8a9a32ae32cd06f60f7a11a"
+   "f82b6a73d7963aa2dcc57fa4665f9f895fa9fe01"
   ],
   "recent": [
    {
     "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+    "date": "24 Dec 2026"
+   },
+   {
+    "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
     "date": "24 Dec 2026"
    },
    {
@@ -877,11 +882,6 @@
     "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
     "date": "23 Dec 2026"
-   },
-   {
-    "title": "AWS Account Management now supports self-service account reopening",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
-    "date": "23 Dec 2026"
    }
   ],
   "latest": {
@@ -895,6 +895,11 @@
     "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
     "summary": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4…"
+   },
+   {
+    "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+    "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for Mi…"
    }
   ],
   "digest_date": "24 Dec 2026"
