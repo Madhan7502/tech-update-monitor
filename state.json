@@ -532,6 +532,8 @@
  },
  "aws-whats-new": {
   "seen": [
+   "6daf699d73de2267209addf588bd7c73e2f8f339",
+   "947806933099818edb47adca5e3a3ef53d455f8b",
    "b38fa64e2ce6e84774f4887c325b92367b1ef378",
    "a808dc97fd94ec7c3af3055a4afdee1c671bdb72",
    "3eb1adfcfcbadc2436ccd7d46e636c6c73d36d2f",
@@ -829,11 +831,19 @@
    "6ce591c256ebb4b99b439eccf229dd7984a29d2e",
    "bbf90530db20f48dd012173061b75f76b1c9ffc7",
    "647d7df44ca53ba5d73f1722f943f64eddd3ea06",
-   "a950a772af1cd368d95757547e643fee4632263a",
-   "04e555953405083feb2836bb5744932cf4010ab4",
-   "f82b6a73d7963aa2dcc57fa4665f9f895fa9fe01"
+   "a950a772af1cd368d95757547e643fee4632263a"
   ],
   "recent": [
+   {
+    "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+    "date": "28 Dec 2026"
+   },
+   {
+    "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+    "date": "28 Dec 2026"
+   },
    {
     "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
@@ -873,26 +883,16 @@
     "title": "Amazon EC2 C9g instances are now available in additional regions",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
     "date": "23 Dec 2026"
-   },
-   {
-    "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
-    "date": "23 Dec 2026"
-   },
-   {
-    "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
-    "date": "23 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
-   "date": "24 Dec 2026"
+   "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+   "date": "28 Dec 2026"
   },
   "fails": 0,
   "pending": [],
-  "digest_date": "25 Dec 2026"
+  "digest_date": "28 Dec 2026"
  },
  "apple-dev-releases": {
   "seen": [
@@ -2207,6 +2207,7 @@
  },
  "customerio-android": {
   "seen": [
+   "tag:github.com,2008:Repository/355691391/5.5.0",
    "tag:github.com,2008:Repository/355691391/5.4.2",
    "tag:github.com,2008:Repository/355691391/5.4.1",
    "tag:github.com,2008:Repository/355691391/5.4.0",
@@ -2233,20 +2234,22 @@
   ],
   "recent": [
    {
-    "title": "5.4.2",
-    "link": "https://github.com/customerio/customerio-android/releases/tag/5.4.2",
-    "date": "23 Dec 2026"
+    "title": "5.5.0",
+    "link": "https://github.com/customerio/customerio-android/releases/tag/5.5.0",
+    "date": "28 Dec 2026"
    }
   ],
   "latest": {
-   "title": "5.4.2",
-   "link": "https://github.com/customerio/customerio-android/releases/tag/5.4.2",
-   "date": "23 Dec 2026"
+   "title": "5.5.0",
+   "link": "https://github.com/customerio/customerio-android/releases/tag/5.5.0",
+   "date": "28 Dec 2026"
   },
   "fails": 0
  },
  "customerio-ios": {
   "seen": [
+   "tag:github.com,2008:Repository/355691505/5.8.1",
+   "tag:github.com,2008:Repository/355691505/5.8.0",
    "tag:github.com,2008:Repository/355691505/5.7.0",
    "tag:github.com,2008:Repository/355691505/5.6.2",
    "tag:github.com,2008:Repository/355691505/5.6.1",
@@ -2285,15 +2288,15 @@
   ],
   "recent": [
    {
-    "title": "5.7.0",
-    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.7.0",
-    "date": "22 Dec 2026"
+    "title": "5.8.1",
+    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.8.1",
+    "date": "28 Dec 2026"
    }
   ],
   "latest": {
-   "title": "5.7.0",
-   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.7.0",
-   "date": "22 Dec 2026"
+   "title": "5.8.1",
+   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.8.1",
+   "date": "28 Dec 2026"
   },
   "fails": 0
  }
