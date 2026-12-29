@@ -586,9 +586,9 @@
    "5300d7742cf9a67f311bbd37058e6587f7cb4ab3",
    "8425e3345920f11894a28c1a084d5f5f94fb3b4c",
    "e0e39c91a47519e5a4c355b36a07b5e18db7a868",
-   "232d8e8d72621d51d7406ee1f505bddce0e911e0",
-   "1dfdd0500fbfd036692ae8a2370a13cf2187b2f9",
    "97181a067cfcb2073b945aa7e9b103558e7e764e",
+   "1dfdd0500fbfd036692ae8a2370a13cf2187b2f9",
+   "232d8e8d72621d51d7406ee1f505bddce0e911e0",
    "f285c6436cdbc8c92fe64f8100056c1460b8b66b",
    "b80baed817d7a775dd8763b75be7cde6c9e72d82",
    "f0e0c68621422bab2e6665363bfb8ad9d9e48299",
@@ -1210,6 +1210,7 @@
  },
  "android-dev-blog": {
   "seen": [
+   "tag:developer.android.com,2026-12-29:/blog/posts/securing-androids-network-connections-for-the-quantum-era",
    "tag:developer.android.com,2026-12-17:/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
    "tag:developer.android.com,2026-12-17:/blog/posts/time-based-garbage-collection-triggering",
    "tag:developer.android.com,2026-12-16:/blog/posts/notes-from-google-play-2026",
@@ -1263,15 +1264,15 @@
   ],
   "recent": [
    {
-    "title": "Meet the developers shaping the next wave of Android XR apps",
-    "link": "https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
-    "date": "17 Dec 2026"
+    "title": "Securing Android's network connections for the quantum era",
+    "link": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
+    "date": "29 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Meet the developers shaping the next wave of Android XR apps",
-   "link": "https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
-   "date": "17 Dec 2026"
+   "title": "Securing Android's network connections for the quantum era",
+   "link": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
+   "date": "29 Dec 2026"
   },
   "fails": 0
  },
@@ -2207,6 +2208,7 @@
  },
  "customerio-android": {
   "seen": [
+   "tag:github.com,2008:Repository/355691391/5.5.1",
    "tag:github.com,2008:Repository/355691391/5.5.0",
    "tag:github.com,2008:Repository/355691391/5.4.2",
    "tag:github.com,2008:Repository/355691391/5.4.1",
@@ -2234,15 +2236,15 @@
   ],
   "recent": [
    {
-    "title": "5.5.0",
-    "link": "https://github.com/customerio/customerio-android/releases/tag/5.5.0",
-    "date": "28 Dec 2026"
+    "title": "5.5.1",
+    "link": "https://github.com/customerio/customerio-android/releases/tag/5.5.1",
+    "date": "29 Dec 2026"
    }
   ],
   "latest": {
-   "title": "5.5.0",
-   "link": "https://github.com/customerio/customerio-android/releases/tag/5.5.0",
-   "date": "28 Dec 2026"
+   "title": "5.5.1",
+   "link": "https://github.com/customerio/customerio-android/releases/tag/5.5.1",
+   "date": "29 Dec 2026"
   },
   "fails": 0
  },
