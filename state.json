@@ -532,6 +532,9 @@
  },
  "aws-whats-new": {
   "seen": [
+   "f940c5809bba6e4c72960f8955fc599bdeba4e89",
+   "d9b446801a0a40ebfc6bed529a288bf821292b5f",
+   "92ed7a0effe598505ef8e32632c4ce6615a06787",
    "6daf699d73de2267209addf588bd7c73e2f8f339",
    "947806933099818edb47adca5e3a3ef53d455f8b",
    "b38fa64e2ce6e84774f4887c325b92367b1ef378",
@@ -828,12 +831,24 @@
    "38000f92cbdbe24ca831b3099c7e153960dc23cd",
    "5a2ad7dc20e4b4d298b97877b318a7bab8621249",
    "441c541bddbd866147bb0258b459863ef860a297",
-   "6ce591c256ebb4b99b439eccf229dd7984a29d2e",
-   "bbf90530db20f48dd012173061b75f76b1c9ffc7",
-   "647d7df44ca53ba5d73f1722f943f64eddd3ea06",
-   "a950a772af1cd368d95757547e643fee4632263a"
+   "6ce591c256ebb4b99b439eccf229dd7984a29d2e"
   ],
   "recent": [
+   {
+    "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+    "date": "29 Dec 2026"
+   },
+   {
+    "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
+    "date": "29 Dec 2026"
+   },
+   {
+    "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+    "date": "29 Dec 2026"
+   },
    {
     "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
@@ -868,30 +883,31 @@
     "title": "New AWS experience now places builders in four additional AWS Regions",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
     "date": "23 Dec 2026"
-   },
-   {
-    "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
-    "date": "23 Dec 2026"
-   },
-   {
-    "title": "Amazon EC2 M9g instances are now available in additional regions",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
-    "date": "23 Dec 2026"
-   },
-   {
-    "title": "Amazon EC2 C9g instances are now available in additional regions",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
-    "date": "23 Dec 2026"
    }
   ],
   "latest": {
-   "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
-   "date": "28 Dec 2026"
+   "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+   "date": "29 Dec 2026"
   },
   "fails": 0,
-  "pending": [],
+  "pending": [
+   {
+    "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+    "summary": "Amazon EC2 now allows customers to stamp their organization path onto Amazon Machine Images (AMIs), and use that path in Allowed AMIs to allowlist AMIs from an organization or organizational units (OUs). This makes it ea…"
+   },
+   {
+    "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
+    "summary": "Amazon Connect Customer now lets contact center administrators disable After Contact Work (ACW) for individual agents, so an agent moves straight to the next contact as soon as one ends and the contact center runs leaner…"
+   },
+   {
+    "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+    "summary": "Amazon Relational Database Service (Amazon RDS) Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment. You can use this to enc…"
+   }
+  ],
   "digest_date": "28 Dec 2026"
  },
  "apple-dev-releases": {
@@ -2208,6 +2224,7 @@
  },
  "customerio-android": {
   "seen": [
+   "tag:github.com,2008:Repository/355691391/5.5.2",
    "tag:github.com,2008:Repository/355691391/5.5.1",
    "tag:github.com,2008:Repository/355691391/5.5.0",
    "tag:github.com,2008:Repository/355691391/5.4.2",
@@ -2236,20 +2253,21 @@
   ],
   "recent": [
    {
-    "title": "5.5.1",
-    "link": "https://github.com/customerio/customerio-android/releases/tag/5.5.1",
+    "title": "5.5.2",
+    "link": "https://github.com/customerio/customerio-android/releases/tag/5.5.2",
     "date": "29 Dec 2026"
    }
   ],
   "latest": {
-   "title": "5.5.1",
-   "link": "https://github.com/customerio/customerio-android/releases/tag/5.5.1",
+   "title": "5.5.2",
+   "link": "https://github.com/customerio/customerio-android/releases/tag/5.5.2",
    "date": "29 Dec 2026"
   },
   "fails": 0
  },
  "customerio-ios": {
   "seen": [
+   "tag:github.com,2008:Repository/355691505/5.8.2",
    "tag:github.com,2008:Repository/355691505/5.8.1",
    "tag:github.com,2008:Repository/355691505/5.8.0",
    "tag:github.com,2008:Repository/355691505/5.7.0",
@@ -2290,15 +2308,15 @@
   ],
   "recent": [
    {
-    "title": "5.8.1",
-    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.8.1",
-    "date": "28 Dec 2026"
+    "title": "5.8.2",
+    "link": "https://github.com/customerio/customerio-ios/releases/tag/5.8.2",
+    "date": "29 Dec 2026"
    }
   ],
   "latest": {
-   "title": "5.8.1",
-   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.8.1",
-   "date": "28 Dec 2026"
+   "title": "5.8.2",
+   "link": "https://github.com/customerio/customerio-ios/releases/tag/5.8.2",
+   "date": "29 Dec 2026"
   },
   "fails": 0
  }
