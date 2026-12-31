@@ -208,6 +208,7 @@
  },
  "node-releases": {
   "seen": [
+   "/blog/release/v27.0.0-alpha.0.6.0?1798639215949",
    "/blog/release/v27.0.0-alpha.0.5.0?1798042779644",
    "/blog/release/v27.0.0-alpha.0.4.0?1797528577550",
    "/blog/release/v26.15.1?1797520729512",
@@ -289,15 +290,15 @@
   ],
   "recent": [
    {
-    "title": "Node.js 27.0.0-alpha.0.5.0 (Alpha)",
-    "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0",
-    "date": "23 Dec 2026"
+    "title": "Node.js 27.0.0-alpha.0.6.0 (Alpha)",
+    "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0",
+    "date": "30 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Node.js 27.0.0-alpha.0.5.0 (Alpha)",
-   "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0",
-   "date": "23 Dec 2026"
+   "title": "Node.js 27.0.0-alpha.0.6.0 (Alpha)",
+   "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0",
+   "date": "30 Dec 2026"
   },
   "fails": 0
  },
@@ -593,9 +594,9 @@
    "5300d7742cf9a67f311bbd37058e6587f7cb4ab3",
    "8425e3345920f11894a28c1a084d5f5f94fb3b4c",
    "e0e39c91a47519e5a4c355b36a07b5e18db7a868",
-   "232d8e8d72621d51d7406ee1f505bddce0e911e0",
-   "1dfdd0500fbfd036692ae8a2370a13cf2187b2f9",
    "97181a067cfcb2073b945aa7e9b103558e7e764e",
+   "1dfdd0500fbfd036692ae8a2370a13cf2187b2f9",
+   "232d8e8d72621d51d7406ee1f505bddce0e911e0",
    "f285c6436cdbc8c92fe64f8100056c1460b8b66b",
    "b80baed817d7a775dd8763b75be7cde6c9e72d82",
    "f0e0c68621422bab2e6665363bfb8ad9d9e48299",
@@ -894,14 +895,8 @@
    "date": "29 Dec 2026"
   },
   "fails": 0,
-  "pending": [
-   {
-    "title": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/",
-    "summary": "Amazon WorkSpaces Personal now supports AWS Identity and Access Management (IAM) roles, so a WorkSpace, or every WorkSpace in a directory, can access AWS services without long-term access keys stored on the desktop. Prev…"
-   }
-  ],
-  "digest_date": "30 Dec 2026"
+  "pending": [],
+  "digest_date": "31 Dec 2026"
  },
  "apple-dev-releases": {
   "seen": [
