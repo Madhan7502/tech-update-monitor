@@ -536,6 +536,7 @@
  },
  "aws-whats-new": {
   "seen": [
+   "c235b3acfbb13d3fc398c6a0a8a26a5a056689bd",
    "f940c5809bba6e4c72960f8955fc599bdeba4e89",
    "d9b446801a0a40ebfc6bed529a288bf821292b5f",
    "f8f1341b130c3a1955cb32e3e36bf86ff41e5fd1",
@@ -594,9 +595,9 @@
    "5300d7742cf9a67f311bbd37058e6587f7cb4ab3",
    "8425e3345920f11894a28c1a084d5f5f94fb3b4c",
    "e0e39c91a47519e5a4c355b36a07b5e18db7a868",
+   "232d8e8d72621d51d7406ee1f505bddce0e911e0",
    "97181a067cfcb2073b945aa7e9b103558e7e764e",
    "1dfdd0500fbfd036692ae8a2370a13cf2187b2f9",
-   "232d8e8d72621d51d7406ee1f505bddce0e911e0",
    "f285c6436cdbc8c92fe64f8100056c1460b8b66b",
    "b80baed817d7a775dd8763b75be7cde6c9e72d82",
    "f0e0c68621422bab2e6665363bfb8ad9d9e48299",
@@ -834,10 +835,14 @@
    "dfeaef37b9bc071123f8ef0a11f1695814fba6f3",
    "576e65e2bd914c374f8695156ef411a14be88b6e",
    "38000f92cbdbe24ca831b3099c7e153960dc23cd",
-   "5a2ad7dc20e4b4d298b97877b318a7bab8621249",
-   "441c541bddbd866147bb0258b459863ef860a297"
+   "5a2ad7dc20e4b4d298b97877b318a7bab8621249"
   ],
   "recent": [
+   {
+    "title": "Amazon Connect Customer now supports proficiency levels from 0 to 10",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/",
+    "date": "31 Dec 2026"
+   },
    {
     "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
@@ -882,20 +887,21 @@
     "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
     "date": "23 Dec 2026"
-   },
-   {
-    "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
-    "date": "23 Dec 2026"
    }
   ],
   "latest": {
-   "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
-   "date": "29 Dec 2026"
+   "title": "Amazon Connect Customer now supports proficiency levels from 0 to 10",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/",
+   "date": "31 Dec 2026"
   },
   "fails": 0,
-  "pending": [],
+  "pending": [
+   {
+    "title": "Amazon Connect Customer now supports proficiency levels from 0 to 10",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/",
+    "summary": "Amazon Connect Customer now supports agent proficiency levels from 0 to 10, up from 1 to 5. With agent proficiency-based routing, contact centers can match each contact to an agent with the right level of expertise in a …"
+   }
+  ],
   "digest_date": "31 Dec 2026"
  },
  "apple-dev-releases": {
